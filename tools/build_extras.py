@@ -317,6 +317,12 @@ SOURCES = [("01-system-layers", "System layers", "10 layers"), ("02-instruments"
            ("07-ceo", "CEO", "1 owner, 1 engine"), ("08-decision-gates", "Decision gates", "8 gates"), ("09-reports", "Reports", "5 pages"), ("10-formulas", "Formulas", "20 formulas")]
 
 
+def anchor(n, name):
+    """The heading link GitHub creates for a formula."""
+    keep = "".join(c for c in f"{n}. {name}".lower() if c.isalnum() or c in " -")
+    return keep.replace(" ", "-")
+
+
 def table(head, rows):
     out = ["| " + " | ".join(head) + " |", "|" + "|".join("---:" if h == "#" else "---" for h in head) + "|"]
     return "\n".join(out + ["| " + " | ".join(str(c) for c in r) + " |" for r in rows])
@@ -361,7 +367,7 @@ def sources():
     num = {f["name"]: i for i, f in enumerate(FORMULAS, 1)}
     write(4, "04-engines", "Eight quantitative engines", "The engines run after validation and before any analyst starts. The full engine is not deployed. The formulas listed here work in the walkthrough code.\n\n" + "\n\n".join(
         f"## Engine {e['id']}: {e['name']}\n\n**Question:** {e['question']}\n\n- **Input:** {e['input']}\n- **Covers:** {e['scope']}\n- **Formulas:** "
-        + (", ".join(f"[{num[f['name']]}. {f['name']}](10-formulas.md)" for f in FORMULAS if f["engine"] == e["id"]) or "None yet. Its rules still need to be defined.") for e in S["engines"]))
+        + (", ".join(f"[{num[f['name']]}. {f['name']}](10-formulas.md#{anchor(num[f['name']], f['name'])})" for f in FORMULAS if f["engine"] == e["id"]) or "None yet. Its rules still need to be defined.") for e in S["engines"]))
 
     parts = ["Each analyst is an AI research role with one clear question. It works alone, sees only validated data and seals its report before anyone else reads it."]
     for d in S["departments"]:

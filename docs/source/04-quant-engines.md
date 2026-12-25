@@ -12,7 +12,7 @@ The engines run after validation and before any analyst starts. The full engine 
 
 - **Input:** Prices
 - **Covers:** Returns, Z-scores, correlations, distributions
-- **Formulas:** [1. Logarithmic return](10-formulas.md), [2. Z-score](10-formulas.md), [3. Robust Z-score](10-formulas.md), [4. Pearson correlation](10-formulas.md)
+- **Formulas:** [1. Logarithmic return](10-formulas.md#1-logarithmic-return), [2. Z-score](10-formulas.md#2-z-score), [3. Robust Z-score](10-formulas.md#3-robust-z-score), [4. Pearson correlation](10-formulas.md#4-pearson-correlation)
 
 ## Engine 2: Volatility
 
@@ -20,7 +20,7 @@ The engines run after validation and before any analyst starts. The full engine 
 
 - **Input:** Prices
 - **Covers:** ATR, EWMA, GARCH, volatility regimes
-- **Formulas:** [5. Average True Range (ATR)](10-formulas.md), [6. EWMA volatility](10-formulas.md), [7. GARCH(1,1)](10-formulas.md), [8. Annualized volatility](10-formulas.md)
+- **Formulas:** [5. Average True Range (ATR)](10-formulas.md#5-average-true-range-atr), [6. EWMA volatility](10-formulas.md#6-ewma-volatility), [7. GARCH(1,1)](10-formulas.md#7-garch11), [8. Annualized volatility](10-formulas.md#8-annualized-volatility)
 
 ## Engine 3: Derivatives
 
@@ -28,7 +28,7 @@ The engines run after validation and before any analyst starts. The full engine 
 
 - **Input:** Futures and options data
 - **Covers:** Funding, basis, open interest, options skew
-- **Formulas:** [9. Open-interest change](10-formulas.md), [10. Futures basis](10-formulas.md), [11. Options risk reversal](10-formulas.md)
+- **Formulas:** [9. Open-interest change](10-formulas.md#9-open-interest-change), [10. Futures basis](10-formulas.md#10-futures-basis), [11. Options risk reversal](10-formulas.md#11-options-risk-reversal)
 
 ## Engine 4: Microstructure
 
@@ -36,7 +36,7 @@ The engines run after validation and before any analyst starts. The full engine 
 
 - **Input:** Order books and trades
 - **Covers:** Order imbalance, CVD, depth, taker volume
-- **Formulas:** [12. Volume delta and CVD](10-formulas.md), [13. Order-book imbalance](10-formulas.md), [14. Microprice](10-formulas.md), [15. VWAP](10-formulas.md), [16. Relative volume](10-formulas.md)
+- **Formulas:** [12. Volume delta and CVD](10-formulas.md#12-volume-delta-and-cvd), [13. Order-book imbalance](10-formulas.md#13-order-book-imbalance), [14. Microprice](10-formulas.md#14-microprice), [15. VWAP](10-formulas.md#15-vwap), [16. Relative volume](10-formulas.md#16-relative-volume)
 
 ## Engine 5: Regime Detection
 
@@ -52,7 +52,7 @@ The engines run after validation and before any analyst starts. The full engine 
 
 - **Input:** All tested features
 - **Covers:** Bayesian, logistic, calibrated classification
-- **Formulas:** [17. Bayesian updating](10-formulas.md), [18. Logistic regression](10-formulas.md)
+- **Formulas:** [17. Bayesian updating](10-formulas.md#17-bayesian-updating), [18. Logistic regression](10-formulas.md#18-logistic-regression)
 
 ## Engine 7: Simulation
 
@@ -60,7 +60,7 @@ The engines run after validation and before any analyst starts. The full engine 
 
 - **Input:** Volatility and price
 - **Covers:** Monte Carlo, bootstrap, scenario analysis
-- **Formulas:** [19. Monte Carlo simulation](10-formulas.md)
+- **Formulas:** [19. Monte Carlo simulation](10-formulas.md#19-monte-carlo-simulation)
 
 ## Engine 8: Model Validation
 
@@ -68,7 +68,7 @@ The engines run after validation and before any analyst starts. The full engine 
 
 - **Input:** Past forecasts and outcomes
 - **Covers:** Walk-forward, Brier score, calibration
-- **Formulas:** [20. Brier score](10-formulas.md)
+- **Formulas:** [20. Brier score](10-formulas.md#20-brier-score)
 
 ---
 
