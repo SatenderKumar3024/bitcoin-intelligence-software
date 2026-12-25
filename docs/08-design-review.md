@@ -4,7 +4,7 @@
 
 ![Readiness of twelve components](images/08-readiness.svg)
 
-This review compares the V1.0 modules with what is needed to run them. BIS-01 to BIS-06 were read in full. BIS-07 has not been supplied.
+This review compares the V1.0 modules with what is needed to run them. It is based on BIS-01 to BIS-06, with a focus on their rules, formulas, gates and handoffs. BIS-07 has not been supplied.
 
 ## What V1.0 settled
 
