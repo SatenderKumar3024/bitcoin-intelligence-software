@@ -1,4 +1,4 @@
-[← 8. Decision gates](08-decision-gates.md) · **Source 9 of 13** · [10. Formulas →](10-formulas.md)
+[← 8. Decision gates](08-decision-gates.md) · **Source 9 of 15** · [10. Formulas →](10-formulas.md)
 
 # 9. Reports
 
@@ -44,4 +44,4 @@ The walkthrough prints the page outline. The [sample report](../sample-report/RE
 
 ---
 
-[← 8. Decision gates](08-decision-gates.md) · **Source 9 of 13** · [10. Formulas →](10-formulas.md)
+[← 8. Decision gates](08-decision-gates.md) · **Source 9 of 15** · [10. Formulas →](10-formulas.md)

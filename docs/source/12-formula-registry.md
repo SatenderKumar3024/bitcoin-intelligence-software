@@ -1,4 +1,4 @@
-[← 11. Evidence records](11-evidence-records.md) · **Source 12 of 13** · [13. Tests →](13-tests.md)
+[← 11. Evidence records](11-evidence-records.md) · **Source 12 of 15** · [13. Tests →](13-tests.md)
 
 # 12. Formula registry
 
@@ -196,4 +196,4 @@ Functions named under Code are in [`models.py`](../../bis_walkthrough/models.py)
 
 ---
 
-[← 11. Evidence records](11-evidence-records.md) · **Source 12 of 13** · [13. Tests →](13-tests.md)
+[← 11. Evidence records](11-evidence-records.md) · **Source 12 of 15** · [13. Tests →](13-tests.md)

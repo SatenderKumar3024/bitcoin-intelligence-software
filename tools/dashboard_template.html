@@ -68,6 +68,12 @@ label{display:block;font-weight:600;margin-top:10px}input[type=range]{width:100%
 details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 16px;margin-bottom:8px}summary{padding:12px 0;font-weight:650;cursor:pointer}details p{margin:0 0 10px}details code{color:var(--ink);background:var(--soft);padding:6px 9px;border-radius:6px;display:inline-block;margin-bottom:10px}
 input[type=search]{font:inherit;width:100%;max-width:420px;padding:10px 12px;border:1.5px solid var(--line);border-radius:9px;background:var(--card);color:var(--ink);margin:6px 0}
 .ins{border-top:1px solid var(--line);padding:7px 0;font-size:.88rem;color:var(--muted)}.ins b{display:block;color:var(--ink);overflow-wrap:anywhere}.ins.core b{color:var(--orange)}
+.view{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}.view img{display:block;width:100%;height:auto;margin:auto;border-radius:8px}.view img.a4{max-width:760px}
+.view h3{margin:0;font-size:1.05rem;flex:1 1 220px}
+.flow{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.flow button{width:100%;height:100%;text-align:left;border-color:var(--c);padding:10px 12px}.flow b{color:var(--c)}.flow small{display:block;color:var(--muted)}
+.flow [aria-pressed=true]{box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 32%,transparent);background:var(--soft)}
+.note{border-left:5px solid #f0a030;background:var(--card);border-radius:8px;padding:16px 20px;margin-top:12px}.note p{margin:0 0 8px;max-width:75ch}.note a{color:var(--blue);font-weight:650}
 footer{margin-top:44px;background:var(--navy);color:var(--pale);padding:22px 0;font-size:.92rem}footer a{color:#fff}
 @media(max-width:900px){.stats{grid-template-columns:repeat(3,1fr)}.sim,.three,.two{grid-template-columns:minmax(0,1fr)}.four{grid-template-columns:1fr 1fr}.panel{position:static;order:-1}}
 @media(max-width:520px){.io,.four{grid-template-columns:1fr}}
@@ -81,8 +87,14 @@ footer{margin-top:44px;background:var(--navy);color:var(--pale);padding:22px 0;f
 <p class="stage">V1.0 architecture. Not deployed. Every market number on this page is made up.</p>
 <ul class="stats" id="stats"></ul>
 </div></header>
-<nav aria-label="Sections"><div class="wrap"><a href="#session">Session replay</a><a href="#modules">Seven modules</a><a href="#team">Research team</a><a href="#gates">Decision gates</a><a href="#model">Order book model</a><a href="#formulas">20 formulas</a><a href="#instruments">80 instruments</a><a href="#roadmap">Roadmap</a><a href="https://github.com/SatenderKumar3024/bitcoin-intelligence-software">GitHub</a></div></nav>
+<nav aria-label="Sections"><div class="wrap"><a href="#pages">See the pages</a><a href="#session">Session replay</a><a href="#modules">Seven modules</a><a href="#flow">23 steps</a><a href="#team">Research team</a><a href="#gates">Decision gates</a><a href="#model">Order book model</a><a href="#formulas">20 formulas</a><a href="#instruments">80 instruments</a><a href="#roadmap">Roadmap</a><a href="#rights">Copyright</a><a href="https://github.com/SatenderKumar3024/bitcoin-intelligence-software">GitHub</a></div></nav>
 <main class="wrap">
+<section id="pages">
+<h2>See the pages</h2>
+<p class="sub">Choose a set, then move through it. Everything opens here.</p>
+<div class="row" id="sets" role="group" aria-label="Page set"></div>
+<div class="view"><div class="row"><h3 id="vt" aria-live="polite"></h3><span class="count" id="vc"></span><button id="vp">Back</button><button id="vn">Next</button></div><img id="vi" alt=""></div>
+</section>
 <section id="session">
 <h2>Watch one session run</h2>
 <p class="sub">Choose what happens to the data, then press Play. The black box shows the recorded output of the walkthrough in this repository.</p>
@@ -92,6 +104,7 @@ footer{margin-top:44px;background:var(--navy);color:var(--pale);padding:22px 0;f
 <div class="sim"><ol class="stack" id="stack"></ol><div class="panel" id="panel"></div></div>
 </section>
 <section id="modules"><h2>Seven modules in three stages</h2><p class="sub">A person unlocks each stage. Open a module to see what it does and what it must never do.</p><div class="three" id="mods"></div></section>
+<section id="flow"><h2>The 23 steps of Stage 03</h2><p class="sub">BIS-07 runs T00 to T22 in order. Press Play, or choose a step.</p><div class="row"><button id="fplay" class="go">Play</button><span id="fnow" class="count" aria-live="polite"></span></div><ol class="flow" id="flist2"></ol></section>
 <section id="team"><h2>The research team</h2><p class="sub">Nine AI roles work alone, then three managers challenge them. Labels show each view in the selected scenario. They come from placeholder rules, not market signals.</p><div class="three" id="depts"></div></section>
 <section id="gates"><h2>Eight decision gates</h2><p class="sub" id="gatesub"></p><div class="four" id="gatelist"></div></section>
 <section id="model"><h2>Try the order-book model</h2><p class="sub">Move the sliders to see how one real BIS formula behaves.</p>
@@ -101,13 +114,14 @@ footer{margin-top:44px;background:var(--navy);color:var(--pale);padding:22px 0;f
 <section id="formulas"><h2>20 formulas</h2><p class="sub">Open one to see what it means, with a calculated example.</p><div class="two" id="flist"></div></section>
 <section id="instruments"><h2>80 instruments</h2><p class="sub">Master 60 covers crypto and Macro 20 covers the wider market. Orange marks the Core 20 quick scan.</p><label for="find">Find an instrument</label><input id="find" type="search" placeholder="Try gold, Ether or yield"><p class="count" id="found" aria-live="polite"></p><div class="three" id="ilist"></div></section>
 <section id="roadmap"><h2>Roadmap</h2><p class="sub">Ten steps remain, in four phases. No dates are set.</p><div class="four" id="phases"></div></section>
+<section id="rights"><h2>Copyright and permission</h2><div class="note"><p><strong>© 2026 Satender Kumar. All rights reserved.</strong></p><p>This page is for viewing. The design, diagrams, text and code are not open source. You need written permission to download, copy, change or use them.</p><p>To ask, email <a href="mailto:khushyanil@gmail.com?subject=BIS%20permission%20request">khushyanil@gmail.com</a> with your name, what you want to use, and why.</p></div></section>
 </main>
-<footer><div class="wrap">Research architecture, not financial advice. No trading accuracy has been established. BIS does not size positions or place trades.</div></footer>
+<footer><div class="wrap">© 2026 Satender Kumar. All rights reserved. Research architecture, not financial advice. No trading accuracy has been established. BIS does not size positions or place trades.</div></footer>
 <script>
-const S=/*SYSTEM*/null,R=/*RUNS*/null,I=/*ICONS*/null,F=/*FORMULAS*/null,N=/*INSTRUMENTS*/null,M=/*MODULES*/null;
+const S=/*SYSTEM*/null,R=/*RUNS*/null,I=/*ICONS*/null,F=/*FORMULAS*/null,N=/*INSTRUMENTS*/null,M=/*MODULES*/null,W=/*FLOW*/null,G=/*GALLERY*/null;
 const $=id=>document.getElementById(id);
 const el=(t,x,c)=>{const n=document.createElement(t);if(x!=null)n.textContent=x;if(c)n.className=c;return n};
-const names={"default":"Clean data, strict policy","qualitative":"Clean data, flexible policy","stale":"Old order book","wrong-metric":"Wrong metric","conflict":"Prices disagree","calibrated-fixture":"Pretend model"};
+const names={"default":"Clean data","strict":"Model required","stale":"Old order book","wrong-metric":"Wrong metric","conflict":"Prices disagree","calibrated-fixture":"Pretend model"};
 const label={done:["Done","g"],partial:["Partly built","o"],designed:["Designed","b"],pending:["Pending","s"]};
 const tone={bullish:"g",bearish:"r",neutral:"s","insufficient data":"o"};
 let run="default",step=0,timer=null;
@@ -122,7 +136,7 @@ S.layers.forEach(l=>{const li=el("li"),b=el("button",null,"layer"),i=el("span",n
 function stop(){clearInterval(timer);timer=null;$("play").textContent="Play"}
 function draw(){
  const r=R[run],c=S.commands[step],l=S.layers[c.layer-1],p=$("panel");
- document.querySelectorAll(".scen").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===run));
+ document.querySelectorAll("#scen button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===run));
  $("about").textContent=r.about+".";$("count").textContent="Command "+c.id+" of 12";
  $("prev").disabled=!step;$("next").disabled=step===11;
  [...$("stack").children].forEach((li,i)=>{const n=i+1;li.className=n<l.id?"past":n===l.id?"now":"";
@@ -130,16 +144,16 @@ function draw(){
  p.replaceChildren(el("code",c.command),el("h3",l.name));
  const s=label[l.status];p.append(el("span","Build status: "+s[0],"tag "+s[1]));
  const io=el("div",null,"io");[["Takes in",l.input],["Does",l.process],["Passes on",l.output]].forEach(([a,b])=>{const d=el("div");d.append(el("b",a),el("span",b));io.append(d)});p.append(io);
- const log=el("pre",null,"log");r.steps[step].forEach(x=>log.append(el("span",x+"\n",/FINAL|Proposal/.test(x)?"key":/FAIL|REJECTED|CONFLICT|unavailable|Missing/.test(x)?"bad":/PASS/.test(x)?"ok":"")));p.append(log);
+ const log=el("pre",null,"log");r.steps[step].forEach(x=>log.append(el("span",x+"\n",/FINAL|Proposal/.test(x)?"key":/LIMITED/.test(x)?"key":/FAIL|REJECTED|CONFLICT|unavailable|Missing/.test(x)?"bad":/PASS/.test(x)?"ok":"")));p.append(log);
  if(step>=8){const o=el("div",null,"out"),v=step===8?r.proposal:r.decision;["BUY","STAND ASIDE","SELL"].forEach(d=>o.append(el("div",d,d===v&&step>8?"hit "+d.split(" ")[0]:"")));
   p.append(o);if(step===8)p.append(el("p","The CEO engine proposes "+v+". Nothing is released until the gates run.","sub"))}
  team(r);
 }
 function team(r){let n=0;$("depts").replaceChildren(...S.departments.map((d,i)=>{const c=el("div",null,"card");c.append(el("h3",d.id+". "+d.name));
- d.analysts.forEach(a=>{const v=r.views[n++],x=el("div",null,"an");x.append(el("b",a.code+" "+a.name),el("span",a.scope+". "),el("span",v,"tag "+tone[v]));c.append(x)});
+ d.analysts.forEach(a=>{const v=r.views[n++],x=el("div",null,"an");x.append(el("b",a.code+" "+a.name),el("span",a.scope+". Formulas: "+a.formulas+". "),el("span",v,"tag "+tone[v]));c.append(x)});
  const m=el("div",null,"mgr");m.append(el("b",d.manager+" "),el("span",r.managers[i],"tag "+tone[r.managers[i]]));c.append(m);return c}));
- const f=r.gates.filter(g=>!g.passed).length;$("gatesub").textContent="Scenario \""+names[run]+"\": "+(f?f+" gate"+(f>1?"s":"")+" failed, so the decision is STAND ASIDE.":run==="qualitative"?"every gate passed, one with limitations. The BUY is conditional and its probability is not validated.":"every gate passed, but only because the probability model is pretend.");
- $("gatelist").replaceChildren(...S.gates.map((g,i)=>{const q=r.gates[i],c=el("div",null,"card gate"+(q.passed?"":" fail"));c.append(el("h3",g.code+" "+g.name),el("span",q.status==="PASS"?"Pass":q.passed?"Pass with limitations":"Fail","tag "+(q.passed?"g":"r")),el("p",g.question),el("p",q.status==="PASS"?"":q.reason,q.passed?"o":"r"));return c}))}
+ const f=r.gates.filter(g=>!g.passed).length;$("gatesub").textContent="Scenario \""+names[run]+"\": "+(f?f+" gate"+(f>1?"s":"")+" failed, so the decision is STAND ASIDE.":run==="default"?"no gate failed. G06 is limited, so the BUY is conditional and its probability is not validated.":"every gate passed, but only because the probability model is pretend.");
+ $("gatelist").replaceChildren(...S.gates.map((g,i)=>{const q=r.gates[i],c=el("div",null,"card gate"+(q.passed?"":" fail"));c.append(el("h3",g.code+" "+g.name),el("span",q.status==="PASS"?"Pass":q.passed?"Limited":"Fail","tag "+(q.status==="PASS"?"g":q.passed?"o":"r")),el("p",g.question),el("p",q.status==="PASS"?"":q.reason,q.passed?"o":"r"));return c}))}
 $("prev").onclick=()=>{stop();step--;draw()};$("next").onclick=()=>{stop();step++;draw()};
 $("play").onclick=()=>{if(timer)return stop();if(step===11)step=0;draw();$("play").textContent="Pause";timer=setInterval(()=>{if(step>=11)return stop();step++;draw();if(step===11)stop()},2600)};
 function book(){const b=+$("bid").value,a=+$("ask").value,o=(b-a)/(b+a),w=b/(a+b)*100;$("bidv").textContent=b;$("askv").textContent=a;$("obi").textContent=(o>0?"+":"")+o.toFixed(3);
@@ -147,12 +161,21 @@ function book(){const b=+$("bid").value,a=+$("ask").value,o=(b-a)/(b+a),w=b/(a+b
  $("obit").textContent=(o>0?"Bids are larger.":o<0?"Asks are larger.":"The book is balanced.")+" This is not a buy or sell signal by itself, because orders can be cancelled or moved."}
 $("bid").oninput=$("ask").oninput=book;
 [...new Set(S.roadmap.map(x=>x.phase))].forEach(ph=>{const c=el("div",null,"card"),u=el("ul",null,"steps");c.append(el("h3",ph));S.roadmap.filter(x=>x.phase===ph).forEach(x=>{const li=el("li"),d=el("span",x.name);d.append(el("small",label[x.status][0],label[x.status][1]));li.append(el("b",x.id),d);u.append(li)});c.append(u);$("phases").append(c)});
-S.stages.forEach(s=>{const c=el("div",null,"card");c.append(el("h3","Stage 0"+s.id+": "+s.name),el("p",s.unlock));M.filter(m=>m.stage===s.id).forEach(m=>{const d=el("details",null,"mod");d.append(el("summary",m.code+" "+m.name),el("p",m.job));if(!m.supplied)d.append(el("p","The BIS-07 file has not been added to this repository.","o"));[["Takes in",[m.takes]],["Makes",[m.makes]],["Does",m.steps],["Never",m.never]].forEach(([a,b])=>{const u=el("ul");b.forEach(x=>u.append(el("li",x)));d.append(el("b",a),u)});c.append(d)});$("mods").append(c)});
+S.stages.forEach(s=>{const c=el("div",null,"card");c.append(el("h3","Stage 0"+s.id+": "+s.name),el("p",s.unlock));M.filter(m=>m.stage===s.id).forEach(m=>{const d=el("details",null,"mod");d.append(el("summary",m.code+" "+m.name),el("p",m.job));[["Takes in",[m.takes]],["Makes",[m.makes]],["Does",m.steps],["Never",m.never]].forEach(([a,b])=>{const u=el("ul");b.forEach(x=>u.append(el("li",x)));d.append(el("b",a),u)});c.append(d)});$("mods").append(c)});
 const half=Math.ceil(F.length/2);[F.slice(0,half),F.slice(half)].forEach((part,c)=>{const col=el("div");part.forEach((f,i)=>{const d=el("details");d.append(el("summary",(c*half+i+1)+". "+f.name),el("code",f.plain),el("p",f.means),el("p","Example: "+f.example));col.append(d)});$("flist").append(col)});
 const core=new Set(N.core_20.flatMap(g=>g.symbols));
 function inst(){const q=$("find").value.trim().toLowerCase();let n=0;$("ilist").replaceChildren(...[...N.master_60,...N.macro_20].map(g=>{const m=g.items.filter(x=>(x.symbol+" "+x.name+" "+g.name).toLowerCase().includes(q));n+=m.length;if(!m.length)return null;
  const c=el("div",null,"card");c.append(el("h3",g.name));m.forEach(x=>{const r=el("div",null,"ins"+(core.has(x.symbol)?" core":""));r.append(el("b",x.symbol+(core.has(x.symbol)?" (Core)":"")),x.name);c.append(r)});return c}).filter(Boolean));$("found").textContent=n+" of 80 shown"}
-$("find").oninput=inst;inst();book();draw();
+let set=Object.keys(G)[0],at=0;
+Object.keys(G).forEach(k=>{const b=el("button",k+" ("+G[k].length+")","scen");b.dataset.s=k;b.onclick=()=>{set=k;at=0;page()};$("sets").append(b)});
+function page(){const [f,n]=G[set][at],i=$("vi");document.querySelectorAll("#sets button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.s===set));i.src=f;i.alt=n;i.className=set==="Sample report"?"a4":"";$("vt").textContent=n;$("vc").textContent=(at+1)+" of "+G[set].length;$("vp").disabled=!at;$("vn").disabled=at===G[set].length-1}
+$("vp").onclick=()=>{at--;page()};$("vn").onclick=()=>{at++;page()};
+let fs=0,ft=null;const fc=Object.fromEntries(W.phases.map(p=>[p.name,p.color]));
+W.steps.forEach((s,i)=>{const li=el("li"),b=el("button");li.style.setProperty("--c","var(--"+fc[s.phase]+")");b.append(el("b",s.code+" "),el("span",s.short),el("small",s.module+(s.makes?" · makes "+s.makes:"")));b.onclick=()=>{fstop();fs=i;fshow()};li.append(b);$("flist2").append(li)});
+function fshow(){[...$("flist2").children].forEach((l,i)=>l.firstChild.setAttribute("aria-pressed",i===fs));const s=W.steps[fs];$("fnow").textContent=s.phase+" · "+s.code+": "+s.detail+"."}
+function fstop(){clearInterval(ft);ft=null;$("fplay").textContent="Play"}
+$("fplay").onclick=()=>{if(ft)return fstop();if(fs===22)fs=0;fshow();$("fplay").textContent="Pause";ft=setInterval(()=>{if(fs>=22)return fstop();fs++;fshow()},1500)};
+$("find").oninput=inst;inst();page();fshow();book();draw();
 </script>
 </body>
 </html>

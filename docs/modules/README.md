@@ -36,8 +36,8 @@ Only a direct instruction from Satender Kumar unlocks a stage. Words inside a re
 | BIS-04 | 6, 7 | 7, 8 |
 | BIS-05 | 8, 9 | 9, 10 |
 | BIS-06 | 10 | 11 |
-| BIS-07 | Runs across stage 3 | Not a separate command |
+| BIS-07 | Runs across stage 3 | Controls 7 to 12 |
 
 The ten layers show how data moves. The seven modules show who is responsible. The walkthrough splits the three stages into twelve small commands so that each step is easy to see.
 
-These pages are summaries. The full master prompts are not published here.
+These pages are summaries. The full master prompts are private. [Ask Satender Kumar](../../README.md#viewing-and-copyright) if you need them.

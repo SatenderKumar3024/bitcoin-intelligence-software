@@ -1,4 +1,4 @@
-[← 12. Formula registry](12-formula-registry.md) · **Source 13 of 13** · [Source index →](README.md)
+[← 12. Formula registry](12-formula-registry.md) · **Source 13 of 15** · [14. Master workflow →](14-master-workflow.md)
 
 # 13. Tests
 
@@ -34,4 +34,4 @@ P01 Intelligence recovery, P02 Snapshot consistency, P03 Numerical accuracy, P04
 
 ---
 
-[← 12. Formula registry](12-formula-registry.md) · **Source 13 of 13** · [Source index →](README.md)
+[← 12. Formula registry](12-formula-registry.md) · **Source 13 of 15** · [14. Master workflow →](14-master-workflow.md)

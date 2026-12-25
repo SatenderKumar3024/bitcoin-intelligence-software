@@ -1,0 +1,54 @@
+{
+ "_note": "Stage 03 as defined in BIS-07: the 23 master steps, readiness checks, recovery routes and system states. Short summaries, not the prompt itself.",
+ "phases": [
+  {"name": "Prepare", "color": "blue", "job": "Confirm permission and bring the evidence up to date"},
+  {"name": "Analyze", "color": "purple", "job": "Nine analysts, then three managers"},
+  {"name": "Decide", "color": "indigo", "job": "Decide, look at the market once more, then freeze"},
+  {"name": "Publish", "color": "teal", "job": "Build, inspect and deliver the report"},
+  {"name": "Keep", "color": "orange", "job": "Store the record for later scoring"}
+ ],
+ "steps": [
+  {"code": "T00", "phase": "Prepare", "module": "BIS-07", "short": "Verify authorization", "detail": "Confirm that Satender Kumar authorized Stage 03, and for what scope", "makes": ""},
+  {"code": "T01", "phase": "Prepare", "module": "BIS-07", "short": "Recover the run", "detail": "Find the active research run and the approved module versions", "makes": ""},
+  {"code": "T02", "phase": "Prepare", "module": "BIS-07", "short": "Recover A, B and Q1", "detail": "Open both repositories and the calculated snapshot", "makes": ""},
+  {"code": "T03", "phase": "Prepare", "module": "BIS-07", "short": "Check readiness", "detail": "Check evidence, times and the ten readiness items", "makes": ""},
+  {"code": "T04", "phase": "Prepare", "module": "BIS-02", "short": "Refresh what expired", "detail": "Fetch only decision-critical data that is out of date", "makes": ""},
+  {"code": "T05", "phase": "Prepare", "module": "BIS-03", "short": "Recompute what changed", "detail": "Recalculate only the affected features", "makes": "Q1 revision"},
+  {"code": "T06", "phase": "Analyze", "module": "BIS-04", "short": "Run nine analysts", "detail": "Complete nine separate specialist assessments", "makes": "9 reports"},
+  {"code": "T07", "phase": "Analyze", "module": "BIS-04", "short": "Run three managers", "detail": "Each manager reviews and challenges three reports", "makes": "3 reviews"},
+  {"code": "T08", "phase": "Analyze", "module": "BIS-07", "short": "Seal I1", "detail": "Combine and seal the institutional intelligence", "makes": "I1"},
+  {"code": "T09", "phase": "Decide", "module": "BIS-05", "short": "Run the CEO engine", "detail": "Weigh all the evidence and propose one decision", "makes": ""},
+  {"code": "T10", "phase": "Decide", "module": "BIS-05", "short": "Validate the decision", "detail": "Check the recommendation, the price levels and the eight gates", "makes": ""},
+  {"code": "T11", "phase": "Decide", "module": "BIS-07", "short": "Seal D1", "detail": "Seal the executive decision record", "makes": "D1"},
+  {"code": "T12", "phase": "Decide", "module": "BIS-07", "short": "Final market review", "detail": "Take one limited look at whether the decision still applies", "makes": ""},
+  {"code": "T13", "phase": "Decide", "module": "BIS-07", "short": "Revalidate if needed", "detail": "If something material changed, redo only the affected work", "makes": ""},
+  {"code": "T14", "phase": "Decide", "module": "BIS-07", "short": "Freeze Q2", "detail": "Freeze the snapshot that the report must match", "makes": "Q2"},
+  {"code": "T15", "phase": "Publish", "module": "BIS-06", "short": "Build the PDF", "detail": "Generate the six-page report from Q2", "makes": "PDF draft"},
+  {"code": "T16", "phase": "Publish", "module": "BIS-06", "short": "Check the numbers", "detail": "Compare every repeated value across the six pages", "makes": ""},
+  {"code": "T17", "phase": "Publish", "module": "BIS-06", "short": "Inspect the pages", "detail": "Open the real file and look at each page", "makes": ""},
+  {"code": "T18", "phase": "Publish", "module": "BIS-06", "short": "Fix page faults", "detail": "Correct layout problems without touching the decision", "makes": ""},
+  {"code": "T19", "phase": "Publish", "module": "BIS-06", "short": "Run P01 to P08", "detail": "Apply the eight publication gates", "makes": ""},
+  {"code": "T20", "phase": "Publish", "module": "BIS-07", "short": "Deliver the report", "detail": "Hand the verified report to Satender Kumar", "makes": "Final PDF"},
+  {"code": "T21", "phase": "Keep", "module": "BIS-07", "short": "Archive", "detail": "Store the records that the owner has authorized", "makes": "Archive"},
+  {"code": "T22", "phase": "Keep", "module": "BIS-07", "short": "Save the final state", "detail": "Record where the run ended, so it can be resumed", "makes": ""}
+ ],
+ "readiness": ["Stage 03 is authorized", "The research run is identified", "Repository A is accessible or classified", "Repository B is accessible or classified", "Q1 is accessible and applicable", "Instrument and venue are verified", "The research horizon is set", "Material source limits are known", "The required modules are available", "Reporting capability is assessed"],
+ "recovery": [
+  {"problem": "A source fails", "fix": "Use an approved backup source", "to": "BIS-02"},
+  {"problem": "A file cannot be read", "fix": "Retry that extraction another way", "to": "Source module"},
+  {"problem": "A value fails validation", "fix": "Quarantine or reconcile that value", "to": "BIS-03"},
+  {"problem": "A calculation is wrong", "fix": "Recalculate that feature", "to": "BIS-03"},
+  {"problem": "An analyst report fails", "fix": "Repeat that analyst's work", "to": "BIS-04"},
+  {"problem": "A manager review fails", "fix": "Redo that department's conclusion", "to": "BIS-04"},
+  {"problem": "The decision is inconsistent", "fix": "Return that part for correction", "to": "BIS-05"},
+  {"problem": "A page is drawn wrongly", "fix": "Redraw that page or chart", "to": "BIS-06"},
+  {"problem": "Storage fails", "fix": "Keep the file and disclose the limit", "to": "BIS-07"}
+ ],
+ "changes": [
+  ["Nonmaterial", "Nothing important changed", "Keep the decision", "green"],
+  ["Material", "The view or plan may change", "Redo the affected steps", "orange"],
+  ["Invalidation", "A stated condition was broken", "Withdraw or reassess the plan", "red"],
+  ["Unverifiable", "It cannot be confirmed", "Record it; follow the policy", "slate"]
+ ],
+ "states": ["INITIALIZED", "COLLECTING MANUAL RESEARCH", "MANUAL INPUTS LOCKED", "INDEPENDENT RESEARCH ACTIVE", "DATA VALIDATION ACTIVE", "QUANTITATIVE COMPUTING ACTIVE", "Q1 READY", "AWAITING FINAL AUTHORIZATION", "STAGE 03 AUTHORIZED", "REPOSITORY RECOVERY ACTIVE", "TARGETED REFRESH ACTIVE", "SPECIALIST INTELLIGENCE ACTIVE", "DEPARTMENTAL REVIEW ACTIVE", "I1 READY", "CEO DECISION ACTIVE", "D1 VALIDATED", "FINAL MARKET REVIEW ACTIVE", "Q2 FROZEN", "PDF RENDERING ACTIVE", "PUBLICATION VALIDATION ACTIVE", "REPORT PUBLISHED", "ARCHIVED", "PARTIAL", "BLOCKED", "FAILED"]
+}

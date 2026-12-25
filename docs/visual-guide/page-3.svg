@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 726" width="1000" height="726" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
 <title id="t">Inside the team</title><desc id="d">Eight analysts are bullish and one is neutral. All three managers are bullish, so the CEO engine proposes BUY.</desc>
 <style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
-<rect x="1" y="1" width="998" height="698" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<rect x="1" y="1" width="998" height="724" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
 <rect x="1" y="1" width="998" height="82" rx="16" fill="#182643" stroke="#182643" stroke-width="1.5"/>
 <text x="32" y="38" font-size="24" fill="#ffffff" font-weight="750" text-anchor="start">Inside the team</text>
 <text x="32" y="64" font-size="14" fill="#c3cce2" font-weight="400" text-anchor="start">Recorded result of the walkthrough with clean, made-up data.</text>
@@ -89,5 +89,6 @@
 <rect x="32" y="522" width="936" height="130" rx="10" fill="#312e81" stroke="#312e81" stroke-width="1.5"/>
 <text x="500" y="556" font-size="15" fill="#dbdaf8" font-weight="700" text-anchor="middle">CEO INTELLIGENCE ENGINE</text>
 <text x="500" y="592" font-size="26" fill="#ffffff" font-weight="750" text-anchor="middle">Proposal: BUY</text>
-<text x="500" y="624" font-size="15" fill="#dbdaf8" font-weight="400" text-anchor="middle">This is only a proposal. The next page shows why it is not released.</text>
+<text x="500" y="624" font-size="15" fill="#dbdaf8" font-weight="400" text-anchor="middle">This is only a proposal. The next page shows the eight checks it must face.</text>
+<text x="500.0" y="714" font-size="12" fill="#56607a" font-weight="500" text-anchor="middle">© 2026 Satender Kumar · Bitcoin Intelligence Software · All rights reserved</text>
 </svg>

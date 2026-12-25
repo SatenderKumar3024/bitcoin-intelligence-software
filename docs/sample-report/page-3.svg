@@ -13,7 +13,7 @@
 <rect x="44" y="1071" width="706" height="1" rx="0" fill="#C9A44C" stroke="none" stroke-width="1.5"/>
 <text x="44" y="1091" font-size="10" fill="#556276" font-weight="400" text-anchor="start">Bitcoin Intelligence Software — BIS · Prepared by Satender Kumar</text>
 <text x="750" y="1091" font-size="10" fill="#556276" font-weight="600" text-anchor="end">BIS-20300105-R01 · Page 3 of 6</text>
-<text x="44" y="1106" font-size="10" fill="#556276" font-weight="400" text-anchor="start">Conditional research intelligence. Final trading authority remains with the System Owner.</text>
+<text x="44" y="1106" font-size="10" fill="#556276" font-weight="400" text-anchor="start">© 2026 Satender Kumar. All rights reserved. Conditional research; final trading authority remains with the System Owner.</text>
 <rect x="44" y="96" width="172" height="52" rx="6" fill="#FFF4D8" stroke="#C9A44C" stroke-width="1.2"/>
 <text x="56" y="115" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">Reference price</text>
 <text x="56" y="137" font-size="16" fill="#14243A" font-weight="750" text-anchor="start">$100,000</text>
@@ -25,7 +25,7 @@
 <text x="412" y="137" font-size="16" fill="#14243A" font-weight="750" text-anchor="start">24 hours</text>
 <rect x="578" y="96" width="172" height="52" rx="6" fill="#FFF4D8" stroke="#CDD6E1" stroke-width="1.2"/>
 <text x="590" y="115" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">Readiness</text>
-<text x="590" y="137" font-size="16" fill="#8A5510" font-weight="750" text-anchor="start">NOT READY</text>
+<text x="590" y="137" font-size="16" fill="#8A5510" font-weight="750" text-anchor="start">AWAITING</text>
 <rect x="44" y="164" width="4" height="17" rx="0" fill="#C9A44C" stroke="none" stroke-width="1.5"/>
 <text x="56" y="178" font-size="14" fill="#14243A" font-weight="700" text-anchor="start">Direction by timeframe</text>
 <text x="750" y="178" font-size="10.5" fill="#556276" font-weight="400" text-anchor="end">Only hourly candles exist in this sample</text>

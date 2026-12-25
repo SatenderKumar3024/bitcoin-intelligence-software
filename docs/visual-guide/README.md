@@ -2,7 +2,7 @@
 
 # How BIS works, in five pages
 
-Read from top to bottom. The moving lines show where the evidence goes. [Open the PDF](BIS-Visual-Guide.pdf) to print or share it.
+Read from top to bottom. The moving lines show where the evidence goes.
 
 ## Page 1: The big picture
 
@@ -24,7 +24,7 @@ Eight analysts are bullish and one is neutral. Every manager agrees, so the CEO 
 
 ## Page 4: The eight gates
 
-Seven gates pass. G06 fails because the strict policy needs a validated probability model, so the answer is STAND ASIDE.
+Seven gates pass. G06 is LIMITED because no probability model has been validated, so the result is a conditional BUY. One old order book would turn it into STAND ASIDE.
 
 ![Page 4: The eight gates](page-4.svg)
 
@@ -34,7 +34,7 @@ Each forecast is saved, scored and used to test better models. Ten steps remain 
 
 ![Page 5: After the decision](page-5.svg)
 
-Every number comes from the walkthrough in this repository and is made up. Run it yourself with `python -m bis_walkthrough`.
+Every number comes from the walkthrough and is made up. Watch it run on the [live dashboard](https://satenderkumar3024.github.io/bitcoin-intelligence-software/#session).
 
 ---
 

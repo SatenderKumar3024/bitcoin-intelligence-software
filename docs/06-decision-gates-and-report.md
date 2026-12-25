@@ -15,20 +15,20 @@ BIS can return **STAND ASIDE** even when several analysts favour a direction.
 | G03 Mathematical Integrity | Are the calculations verified? | A number that cannot be recalculated |
 | G04 Institutional Independence | Did analysts work apart, with no double counting? | One analyst saw another's report |
 | G05 Contradictions & Regime | Are conflicts settled? | Two spot prices disagree without explanation |
-| G06 Predictive Probability | Is there a validated, calibrated model? | None exists yet |
+| G06 Predictive Probability | Is there a validated, calibrated model? | A percentage from an untested model |
 | G07 Technical Readiness | Are entry, invalidation and targets in order? | A BUY with its stop above the entry |
 | G08 Executive Consistency | Does the decision match the evidence? | The report omits missing data |
 
-## The choice behind G06
+## What happens without a probability model
 
-BIS-05 lets the system owner choose what happens without a validated probability model:
+No model has been validated yet. BIS-07 says this must not block a sound conditional call by itself.
 
-| Policy | Result | Try it |
+| Setting | G06 | Result |
 |---|---|---|
-| **Strict** | G06 fails: STAND ASIDE | `python -m bis_walkthrough` |
-| **Flexible** | G06 passes with limitations. A conditional BUY or SELL is possible, marked "probability not validated" | `python -m bis_walkthrough --policy qualitative` |
+| **V1.0 default** | LIMITED | A conditional BUY or SELL is possible, marked "probability not validated" |
+| **Owner requires a model** | FAIL | STAND ASIDE |
 
-The walkthrough and the sample report use the strict policy. A number is never invented under either one.
+The sample report uses the default. A number is never invented under either setting.
 
 ## The six-page report
 

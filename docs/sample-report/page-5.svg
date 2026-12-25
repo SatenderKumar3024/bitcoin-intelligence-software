@@ -13,17 +13,18 @@
 <rect x="44" y="1071" width="706" height="1" rx="0" fill="#C9A44C" stroke="none" stroke-width="1.5"/>
 <text x="44" y="1091" font-size="10" fill="#556276" font-weight="400" text-anchor="start">Bitcoin Intelligence Software — BIS · Prepared by Satender Kumar</text>
 <text x="750" y="1091" font-size="10" fill="#556276" font-weight="600" text-anchor="end">BIS-20300105-R01 · Page 5 of 6</text>
-<text x="44" y="1106" font-size="10" fill="#556276" font-weight="400" text-anchor="start">Conditional research intelligence. Final trading authority remains with the System Owner.</text>
-<rect x="44" y="98" width="706" height="92" rx="8" fill="#FFF4D8" stroke="#8A5510" stroke-width="2"/>
-<text x="64" y="128" font-size="12" fill="#8A5510" font-weight="600" text-anchor="start">Final executive recommendation</text>
-<text x="64" y="168" font-size="34" fill="#8A5510" font-weight="750" text-anchor="start">STAND ASIDE</text>
-<text x="420" y="126" font-size="12.5" fill="#14243A" font-weight="400" text-anchor="start">G06 fails under the strict policy: there is no</text>
-<text x="420" y="144" font-size="12.5" fill="#14243A" font-weight="400" text-anchor="start">validated probability model. The BUY plan below is</text>
-<text x="420" y="162" font-size="12.5" fill="#14243A" font-weight="400" text-anchor="start">conditional and was not released.</text>
+<text x="44" y="1106" font-size="10" fill="#556276" font-weight="400" text-anchor="start">© 2026 Satender Kumar. All rights reserved. Conditional research; final trading authority remains with the System Owner.</text>
+<rect x="44" y="98" width="706" height="92" rx="8" fill="#E8F5EE" stroke="#087F5B" stroke-width="2"/>
+<text x="64" y="128" font-size="12" fill="#087F5B" font-weight="600" text-anchor="start">Final executive recommendation</text>
+<text x="64" y="168" font-size="34" fill="#087F5B" font-weight="750" text-anchor="start">BUY</text>
+<text x="150" y="166" font-size="16" fill="#087F5B" font-weight="700" text-anchor="start">CONDITIONAL</text>
+<text x="420" y="126" font-size="12.5" fill="#14243A" font-weight="400" text-anchor="start">Research, not an order. The entry is not confirmed</text>
+<text x="420" y="144" font-size="12.5" fill="#14243A" font-weight="400" text-anchor="start">yet, and no model has validated its probability,</text>
+<text x="420" y="162" font-size="12.5" fill="#14243A" font-weight="400" text-anchor="start">so gate G06 is LIMITED.</text>
 <rect x="44" y="208" width="349" height="440" rx="9" fill="#FFFFFF" stroke="#087F5B" stroke-width="1.8"/>
 <rect x="44" y="208" width="349" height="38" rx="9" fill="#087F5B" stroke="none" stroke-width="1.5"/>
 <text x="60" y="234" font-size="20" fill="#FFFFFF" font-weight="750" text-anchor="start">BUY</text>
-<text x="377" y="232" font-size="11" fill="#FFFFFF" font-weight="650" text-anchor="end">CONDITIONAL · NOT RELEASED</text>
+<text x="377" y="232" font-size="11" fill="#FFFFFF" font-weight="650" text-anchor="end">PRIMARY PLAN · CONDITIONAL</text>
 <rect x="401" y="208" width="349" height="440" rx="9" fill="#FFFFFF" stroke="#C62828" stroke-width="1.8"/>
 <rect x="401" y="208" width="349" height="38" rx="9" fill="#C62828" stroke="none" stroke-width="1.5"/>
 <text x="417" y="234" font-size="20" fill="#FFFFFF" font-weight="750" text-anchor="start">SELL</text>
@@ -125,7 +126,7 @@
 <text x="539.5" y="882" font-size="13.5" fill="#556276" font-weight="700" text-anchor="middle">Not measured</text>
 <rect x="614.0" y="838" width="136" height="58" rx="6" fill="#EEF3F8" stroke="#CDD6E1" stroke-width="1"/>
 <text x="682.0" y="860" font-size="11" fill="#556276" font-weight="400" text-anchor="middle">Readiness</text>
-<text x="682.0" y="882" font-size="13.5" fill="#8A5510" font-weight="700" text-anchor="middle">Not ready</text>
+<text x="682.0" y="882" font-size="13.5" fill="#8A5510" font-weight="700" text-anchor="middle">Awaiting trigger</text>
 <text x="44" y="928" font-size="11" fill="#556276" font-weight="400" text-anchor="start">The entry zone, stop and targets use fixed ATR multiples as placeholders: 0.25 for the zone, 1.5 for the stop, 3 and 5</text>
 <text x="44" y="944" font-size="11" fill="#556276" font-weight="400" text-anchor="start">for the targets. They show how the page works and are not tested trading settings. BIS does not calculate position</text>
 <text x="44" y="960" font-size="11" fill="#556276" font-weight="400" text-anchor="start">size, leverage or margin.</text>

@@ -4,8 +4,9 @@ Run from the repository root:  python tools/build_visuals.py
 """
 
 import json
+import re
 import sys
-from html import escape
+from html import escape, unescape
 from pathlib import Path
 from textwrap import wrap
 
@@ -26,6 +27,7 @@ COLOR = {"blue": "#2f5be0", "purple": "#6d38d6", "teal": "#23796f", "orange": "#
          "indigo": "#312e81", "slate": "#4a5670", "green": "#23803d", "red": "#bd2c2c"}
 TINT = {"blue": "#eaf0ff", "purple": "#f2ecff", "teal": "#e6f4f2", "orange": "#fdf1e3",
         "indigo": "#ebebfa", "slate": "#eef1f6", "green": "#e7f5ea", "red": "#fdecec"}
+COPYRIGHT = "© 2026 Satender Kumar · Bitcoin Intelligence Software · All rights reserved"
 STATUS = {"done": ("green", "Done"), "partial": ("orange", "Partly built"),
           "designed": ("blue", "Designed"), "pending": ("slate", "Pending")}
 ICON = {
@@ -42,8 +44,11 @@ ICON = {
 
 
 class Svg:
+    FOOT = 26  # strip for the copyright line
+
     def __init__(self, name, w, h, title, desc, dark=False):
-        self.name, self.dark = name, dark
+        h += self.FOOT
+        self.name, self.dark, self.w, self.h = name, dark, w, h
         self.parts = [
             f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-labelledby="t d" font-family="{FONT}">',
             f'<title id="t">{escape(title)}</title><desc id="d">{escape(desc)}</desc>',
@@ -93,6 +98,8 @@ class Svg:
         self.text(x - w + 21, y, label, 13, COLOR[color], 650)
 
     def save(self, folder="images"):
+        if self.FOOT:
+            self.text(self.w / 2, self.h - 12, COPYRIGHT, 12, PALE if self.dark else MUTED, 500, "middle")
         path = ROOT / "docs" / folder / f"{self.name}.svg"
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text("\n".join([*self.parts, "</svg>"]) + "\n", encoding="utf-8")
@@ -100,7 +107,7 @@ class Svg:
 
 def glance():
     v = Svg("00-dashboard", 1000, 610, "Bitcoin Intelligence Software at a glance",
-            "Seven modules, nine analysts, three managers, 80 instruments, eight engines, 23 workflow steps, two repositories, six report pages and a market open 24/7. In the demo's strict policy, the answer is stand aside.", True)
+            "Seven modules, nine analysts, three managers, 80 instruments, eight engines, 23 workflow steps, two repositories, six report pages and a market open 24/7. The answer is always BUY, SELL or STAND ASIDE.", True)
     v.text(36, 54, "BITCOIN INTELLIGENCE SOFTWARE", 27, WHITE, 750)
     v.text(36, 82, "SATENDER KUMAR · SYSTEM OWNER & CEO", 14, PALE, 600)
     v.text(964, 54, "V1.0 architecture", 15, "#f7c98b", 650, "end")
@@ -125,13 +132,11 @@ def glance():
             v.parts.append(f'<rect class="lit" style="animation-delay:{when - 9:.2f}s" x="{x - 3}" y="{y - 3}" width="136" height="50" rx="12" fill="none" stroke="#ffd089" stroke-width="4"/>')
             v.text(x + 65, y + 28, word, 14, WHITE, 700, "middle")
     v.pulse(path, "#ffd089", 9)
-    for x, name, icon, color, stroke in ((36, "BUY", "up", "#1d5a35", "#3f9a5f"), (350, "STAND ASIDE", "flat", "#4a5670", "#ffd089"), (664, "SELL", "down", "#7a2424", "#c35555")):
-        v.rect(x, 434, 300, 62, color, stroke, sw=3 if name == "STAND ASIDE" else 1.5)
+    for x, name, icon, color, stroke in ((36, "BUY", "up", "#1d5a35", "#3f9a5f"), (350, "STAND ASIDE", "flat", "#4a5670", "#8ea2d6"), (664, "SELL", "down", "#7a2424", "#c35555")):
+        v.rect(x, 434, 300, 62, color, stroke)
         v.icon(icon, x + 22, 453, WHITE)
         v.text(x + 58, 471, name, 17, WHITE, 700)
-    v.parts.append('<rect class="beat" x="346" y="430" width="308" height="70" rx="13" fill="none" stroke="#ffd089" stroke-width="2"/>')
-    v.text(628, 471, "demo result", 14, "#ffd089", 650, "end")
-    v.text(500, 528, "Demo result under the strict policy: no validated probability model, so no BUY or SELL.", 15, WHITE, 500, "middle")
+    v.text(500, 528, "One critical gate failure is enough to turn any proposal into STAND ASIDE.", 15, WHITE, 500, "middle")
     v.text(500, 576, "Evidence-driven · Mathematically supported · Human-controlled", 14, PALE, 500, "middle")
     v.save()
 
@@ -216,7 +221,7 @@ def architecture():
         v.rect(x, gy, 148, 31, TINT["orange" if locked else "slate"], COLOR["orange"] if locked else LINE, 7)
         v.text(x + 74, gy + 21, f"{g['code']} {g['short']}", 13, COLOR["orange"] if locked else INK, 650, "middle")
     side(S["layers"][8], y + 44)
-    v.text(748, y + 98, "G06 depends on your policy", 13, COLOR["orange"], 650)
+    v.text(748, y + 98, "No model: G06 is LIMITED", 13, COLOR["orange"], 650)
     link(y + 122, "slate", 9)
     y += 146
     for i, (name, icon, color) in enumerate((("BUY", "up", "green"), ("STAND ASIDE", "flat", "slate"), ("SELL", "down", "red"))):
@@ -376,7 +381,7 @@ def gates():
         v.text(x + 16, y + 31, f"{g['code']} {g['name']}", 13, COLOR["orange"] if lock else INK, 700)
         v.lines(x + 16, y + 56, g["question"], 27)
         if lock:
-            v.text(x + 16, y + 110, "Depends on your policy", 13, COLOR["orange"], 700)
+            v.text(x + 16, y + 110, "No model yet: LIMITED", 13, COLOR["orange"], 700)
         if i % 4 < 3:
             v.arrow(f"M{x + 222} {y + 63}H{x + 235}")
     v.arrow("M853 234V246H145V256")
@@ -460,11 +465,20 @@ def roadmap():
     v.save()
 
 
+def gallery():
+    """Every picture in docs/, grouped for the dashboard viewer."""
+    title = lambda p: unescape(re.search(r"<title[^>]*>(.*?)</title>", p.read_text(encoding="utf-8")).group(1))
+    out = {}
+    for name, folder in (("Sample report", "sample-report"), ("How it works", "visual-guide"), ("All diagrams", "images")):
+        out[name] = [[f"{folder}/{p.name}", title(p)] for p in sorted((ROOT / "docs" / folder).glob("*.svg"))]
+    return out
+
+
 def dashboard():
     """Embed the config and real walkthrough output in one offline page."""
     runs = {}
-    cases = [(n, n, a, "strict") for n, a in SCENARIOS.items()]
-    cases.insert(1, ("qualitative", "default", "Clean data, but the owner allows a conditional call without a probability", "qualitative"))
+    cases = [(n, n, a, "qualitative") for n, a in SCENARIOS.items()]
+    cases.insert(1, ("strict", "default", "Clean data, but the owner has chosen to require a validated probability", "strict"))
     for name, scenario, about, policy in cases:
         steps = []
         for s, _, lines in run_session(scenario, policy):
@@ -475,13 +489,13 @@ def dashboard():
     template = (ROOT / "tools" / "dashboard_template.html").read_text(encoding="utf-8")
     for key, value in (("SYSTEM", S), ("RUNS", runs), ("ICONS", ICON),
                        ("FORMULAS", [{k: f[k] for k in ("name", "group", "plain", "means")} | {"example": example(f)} for f in FORMULAS]),
-                       ("INSTRUMENTS", load_config("instruments")), ("MODULES", load_config("modules")["modules"])):
+                       ("INSTRUMENTS", load_config("instruments")), ("MODULES", load_config("modules")["modules"]), ("FLOW", load_config("workflow")), ("GALLERY", gallery())):
         template = template.replace(f"/*{key}*/null", json.dumps(value, ensure_ascii=False).replace("</", "<\\/"))
     (ROOT / "docs" / "index.html").write_text(template, encoding="utf-8")
 
 
 if __name__ == "__main__":
-    for build in (glance, architecture, session, data, engines, organization, gates, learning, readiness, roadmap, dashboard):
+    for build in (glance, architecture, session, data, engines, organization, gates, learning, readiness, roadmap):
         build()
     import build_extras
     import build_report
@@ -489,4 +503,5 @@ if __name__ == "__main__":
     build_report.build()
     import build_v1
     build_v1.build()
+    dashboard()
     print("Built the diagrams, dashboard, visual guide, sample report and source files")

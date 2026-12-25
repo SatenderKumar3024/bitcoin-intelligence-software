@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 806" width="1000" height="806" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Repair only what broke</title><desc id="d">Nine kinds of failure, the repair for each and the module it returns to, followed by the retry limit and four kinds of market change.</desc>
+<style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
+<rect x="1" y="1" width="998" height="804" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<text x="32" y="46" font-size="25" fill="#16203a" font-weight="750" text-anchor="start">Repair only what broke</text>
+<text x="32" y="74" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">A local fault goes back to one module. It never restarts the whole run.</text>
+<text x="46" y="112" font-size="13" fill="#56607a" font-weight="750" text-anchor="start">WHAT WENT WRONG</text>
+<text x="344" y="112" font-size="13" fill="#56607a" font-weight="750" text-anchor="start">THE REPAIR</text>
+<text x="762" y="112" font-size="13" fill="#56607a" font-weight="750" text-anchor="start">WHO REPAIRS IT</text>
+<rect x="32" y="124" width="264" height="36" rx="8" fill="#fdecec" stroke="#bd2c2c" stroke-width="1.2"/>
+<text x="46" y="147" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">A source fails</text>
+<path d="M296 142H328" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M296 142H328" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="330" y="124" width="384" height="36" rx="8" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="344" y="147" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Use an approved backup source</text>
+<path d="M714 142H746" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M714 142H746" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="748" y="124" width="220" height="36" rx="8" fill="#f2ecff" stroke="#6d38d6" stroke-width="1.5"/>
+<text x="762" y="147" font-size="14" fill="#6d38d6" font-weight="750" text-anchor="start">BIS-02</text>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="3.6s" begin="-3.60s" repeatCount="indefinite" path="M296 142H746"/></circle>
+<rect x="32" y="168" width="264" height="36" rx="8" fill="#fdecec" stroke="#bd2c2c" stroke-width="1.2"/>
+<text x="46" y="191" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">A file cannot be read</text>
+<path d="M296 186H328" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M296 186H328" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="330" y="168" width="384" height="36" rx="8" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="344" y="191" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Retry that extraction another way</text>
+<path d="M714 186H746" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M714 186H746" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="748" y="168" width="220" height="36" rx="8" fill="#eef1f6" stroke="#4a5670" stroke-width="1.5"/>
+<text x="762" y="191" font-size="14" fill="#4a5670" font-weight="750" text-anchor="start">Source module</text>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="3.6s" begin="-3.20s" repeatCount="indefinite" path="M296 186H746"/></circle>
+<rect x="32" y="212" width="264" height="36" rx="8" fill="#fdecec" stroke="#bd2c2c" stroke-width="1.2"/>
+<text x="46" y="235" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">A value fails validation</text>
+<path d="M296 230H328" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M296 230H328" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="330" y="212" width="384" height="36" rx="8" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="344" y="235" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Quarantine or reconcile that value</text>
+<path d="M714 230H746" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M714 230H746" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="748" y="212" width="220" height="36" rx="8" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="762" y="235" font-size="14" fill="#23796f" font-weight="750" text-anchor="start">BIS-03</text>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="3.6s" begin="-2.80s" repeatCount="indefinite" path="M296 230H746"/></circle>
+<rect x="32" y="256" width="264" height="36" rx="8" fill="#fdecec" stroke="#bd2c2c" stroke-width="1.2"/>
+<text x="46" y="279" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">A calculation is wrong</text>
+<path d="M296 274H328" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M296 274H328" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="330" y="256" width="384" height="36" rx="8" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="344" y="279" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Recalculate that feature</text>
+<path d="M714 274H746" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M714 274H746" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="748" y="256" width="220" height="36" rx="8" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="762" y="279" font-size="14" fill="#23796f" font-weight="750" text-anchor="start">BIS-03</text>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="3.6s" begin="-2.40s" repeatCount="indefinite" path="M296 274H746"/></circle>
+<rect x="32" y="300" width="264" height="36" rx="8" fill="#fdecec" stroke="#bd2c2c" stroke-width="1.2"/>
+<text x="46" y="323" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">An analyst report fails</text>
+<path d="M296 318H328" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M296 318H328" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="330" y="300" width="384" height="36" rx="8" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="344" y="323" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Repeat that analyst&#x27;s work</text>
+<path d="M714 318H746" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M714 318H746" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="748" y="300" width="220" height="36" rx="8" fill="#fdf1e3" stroke="#b4610f" stroke-width="1.5"/>
+<text x="762" y="323" font-size="14" fill="#b4610f" font-weight="750" text-anchor="start">BIS-04</text>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="3.6s" begin="-2.00s" repeatCount="indefinite" path="M296 318H746"/></circle>
+<rect x="32" y="344" width="264" height="36" rx="8" fill="#fdecec" stroke="#bd2c2c" stroke-width="1.2"/>
+<text x="46" y="367" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">A manager review fails</text>
+<path d="M296 362H328" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M296 362H328" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="330" y="344" width="384" height="36" rx="8" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="344" y="367" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Redo that department&#x27;s conclusion</text>
+<path d="M714 362H746" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M714 362H746" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="748" y="344" width="220" height="36" rx="8" fill="#fdf1e3" stroke="#b4610f" stroke-width="1.5"/>
+<text x="762" y="367" font-size="14" fill="#b4610f" font-weight="750" text-anchor="start">BIS-04</text>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="3.6s" begin="-1.60s" repeatCount="indefinite" path="M296 362H746"/></circle>
+<rect x="32" y="388" width="264" height="36" rx="8" fill="#fdecec" stroke="#bd2c2c" stroke-width="1.2"/>
+<text x="46" y="411" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">The decision is inconsistent</text>
+<path d="M296 406H328" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M296 406H328" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="330" y="388" width="384" height="36" rx="8" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="344" y="411" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Return that part for correction</text>
+<path d="M714 406H746" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M714 406H746" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="748" y="388" width="220" height="36" rx="8" fill="#ebebfa" stroke="#312e81" stroke-width="1.5"/>
+<text x="762" y="411" font-size="14" fill="#312e81" font-weight="750" text-anchor="start">BIS-05</text>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="3.6s" begin="-1.20s" repeatCount="indefinite" path="M296 406H746"/></circle>
+<rect x="32" y="432" width="264" height="36" rx="8" fill="#fdecec" stroke="#bd2c2c" stroke-width="1.2"/>
+<text x="46" y="455" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">A page is drawn wrongly</text>
+<path d="M296 450H328" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M296 450H328" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="330" y="432" width="384" height="36" rx="8" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="344" y="455" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Redraw that page or chart</text>
+<path d="M714 450H746" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M714 450H746" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="748" y="432" width="220" height="36" rx="8" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="762" y="455" font-size="14" fill="#2f5be0" font-weight="750" text-anchor="start">BIS-06</text>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="3.6s" begin="-0.80s" repeatCount="indefinite" path="M296 450H746"/></circle>
+<rect x="32" y="476" width="264" height="36" rx="8" fill="#fdecec" stroke="#bd2c2c" stroke-width="1.2"/>
+<text x="46" y="499" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">Storage fails</text>
+<path d="M296 494H328" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M296 494H328" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="330" y="476" width="384" height="36" rx="8" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="344" y="499" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Keep the file and disclose the limit</text>
+<path d="M714 494H746" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M714 494H746" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="748" y="476" width="220" height="36" rx="8" fill="#eef1f6" stroke="#4a5670" stroke-width="1.5"/>
+<text x="762" y="499" font-size="14" fill="#4a5670" font-weight="750" text-anchor="start">BIS-07</text>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="3.6s" begin="-0.40s" repeatCount="indefinite" path="M296 494H746"/></circle>
+<text x="32" y="552" font-size="17" fill="#16203a" font-weight="750" text-anchor="start">Retries have a limit</text>
+<rect x="32" y="564" width="219" height="62" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="46" y="590" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="start">1. Main method</text>
+<text x="46" y="611" font-size="13" fill="#16203a" font-weight="400" text-anchor="start">Try it</text>
+<path d="M251 595H269" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M251 595H269" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="271" y="564" width="219" height="62" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="285" y="590" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="start">2. One retry</text>
+<text x="285" y="611" font-size="13" fill="#16203a" font-weight="400" text-anchor="start">If it may be a brief fault</text>
+<path d="M490 595H508" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M490 595H508" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="510" y="564" width="219" height="62" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="524" y="590" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="start">3. Backup</text>
+<text x="524" y="611" font-size="13" fill="#16203a" font-weight="400" text-anchor="start">Try an approved alternative</text>
+<path d="M729 595H747" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M729 595H747" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="749" y="564" width="219" height="62" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="763" y="590" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="start">4. Stop</text>
+<text x="763" y="611" font-size="13" fill="#16203a" font-weight="400" text-anchor="start">Record what is missing</text>
+<text x="32" y="664" font-size="17" fill="#16203a" font-weight="750" text-anchor="start">If the market moves before the report is frozen (T12 and T13)</text>
+<rect x="32" y="676" width="219" height="86" rx="10" fill="#e7f5ea" stroke="#23803d" stroke-width="1.5"/>
+<text x="46" y="701" font-size="15" fill="#23803d" font-weight="750" text-anchor="start">Nonmaterial</text>
+<text x="46" y="723" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Nothing important changed</text>
+<text x="46" y="745" font-size="13" fill="#16203a" font-weight="650" text-anchor="start">Keep the decision</text>
+<rect x="271" y="676" width="219" height="86" rx="10" fill="#fdf1e3" stroke="#b4610f" stroke-width="1.5"/>
+<text x="285" y="701" font-size="15" fill="#b4610f" font-weight="750" text-anchor="start">Material</text>
+<text x="285" y="723" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">The view or plan may change</text>
+<text x="285" y="745" font-size="13" fill="#16203a" font-weight="650" text-anchor="start">Redo the affected steps</text>
+<rect x="510" y="676" width="219" height="86" rx="10" fill="#fdecec" stroke="#bd2c2c" stroke-width="1.5"/>
+<text x="524" y="701" font-size="15" fill="#bd2c2c" font-weight="750" text-anchor="start">Invalidation</text>
+<text x="524" y="723" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">A stated condition was broken</text>
+<text x="524" y="745" font-size="13" fill="#16203a" font-weight="650" text-anchor="start">Withdraw or reassess the plan</text>
+<rect x="749" y="676" width="219" height="86" rx="10" fill="#eef1f6" stroke="#4a5670" stroke-width="1.5"/>
+<text x="763" y="701" font-size="15" fill="#4a5670" font-weight="750" text-anchor="start">Unverifiable</text>
+<text x="763" y="723" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">It cannot be confirmed</text>
+<text x="763" y="745" font-size="13" fill="#16203a" font-weight="650" text-anchor="start">Record it; follow the policy</text>
+<text x="500.0" y="794" font-size="12" fill="#56607a" font-weight="500" text-anchor="middle">© 2026 Satender Kumar · Bitcoin Intelligence Software · All rights reserved</text>
+</svg>

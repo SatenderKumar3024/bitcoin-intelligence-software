@@ -1,4 +1,4 @@
-[← 10. Formulas](10-formulas.md) · **Source 11 of 13** · [12. Formula registry →](12-formula-registry.md)
+[← 10. Formulas](10-formulas.md) · **Source 11 of 15** · [12. Formula registry →](12-formula-registry.md)
 
 # 11. Evidence records
 
@@ -37,4 +37,4 @@ In the walkthrough these records are short-lived Python objects. Permanent stora
 
 ---
 
-[← 10. Formulas](10-formulas.md) · **Source 11 of 13** · [12. Formula registry →](12-formula-registry.md)
+[← 10. Formulas](10-formulas.md) · **Source 11 of 15** · [12. Formula registry →](12-formula-registry.md)

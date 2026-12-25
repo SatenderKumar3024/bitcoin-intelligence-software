@@ -25,7 +25,7 @@ The V1.0 blueprint proposed 13 folders. This repository keeps its existing layou
 
 | Blueprint folder | Where to find it | State |
 |---|---|---|
-| 01 Master prompts | [Module pages](modules/README.md) | Summaries; full prompts are not published |
+| 01 Master prompts | [Module pages](modules/README.md) | Summaries of all seven; full prompts are private |
 | 02 System architecture | [Guide 1](01-architecture.md) | Done; the 12-page PDF is not here |
 | 03 TradingView | [Instruments](source/02-instruments.md) | Watchlists done; Pine Script is not here |
 | 04 Data sources | [Integrations](source/03-integration-groups.md) | Done; test records are not here |
@@ -35,6 +35,6 @@ The V1.0 blueprint proposed 13 folders. This repository keeps its existing layou
 | 08 CEO decision engine | [CEO](source/07-ceo.md), [gates](source/08-decision-gates.md) | Done |
 | 09 Report templates | [Sample report](sample-report/README.md) | Done |
 | 10 Testing and audits | [Tests](source/13-tests.md) | List done; original audits are not here |
-| 11 Workflow | [Guide 2](02-session-workflow.md) | Partial; BIS-07 is not here |
+| 11 Workflow | [Guide 2](02-session-workflow.md) | Done, with all [23 BIS-07 steps](source/14-master-workflow.md) |
 | 12 Development history | This page | Done; the original five-expert prompt is not here |
 | 13 Performance research | [Guide 7](07-storage-and-learning.md) | Nothing to record until live forecasts exist |

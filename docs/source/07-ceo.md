@@ -1,4 +1,4 @@
-[← 6. Department managers](06-department-managers.md) · **Source 7 of 13** · [8. Decision gates →](08-decision-gates.md)
+[← 6. Department managers](06-department-managers.md) · **Source 7 of 15** · [8. Decision gates →](08-decision-gates.md)
 
 # 7. CEO
 
@@ -31,4 +31,4 @@ BIS-05 does not allow invented weights. Until a fusion model is validated, evide
 
 ---
 
-[← 6. Department managers](06-department-managers.md) · **Source 7 of 13** · [8. Decision gates →](08-decision-gates.md)
+[← 6. Department managers](06-department-managers.md) · **Source 7 of 15** · [8. Decision gates →](08-decision-gates.md)

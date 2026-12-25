@@ -13,7 +13,7 @@
 <rect x="44" y="1071" width="706" height="1" rx="0" fill="#C9A44C" stroke="none" stroke-width="1.5"/>
 <text x="44" y="1091" font-size="10" fill="#556276" font-weight="400" text-anchor="start">Bitcoin Intelligence Software — BIS · Prepared by Satender Kumar</text>
 <text x="750" y="1091" font-size="10" fill="#556276" font-weight="600" text-anchor="end">BIS-20300105-R01 · Page 6 of 6</text>
-<text x="44" y="1106" font-size="10" fill="#556276" font-weight="400" text-anchor="start">Conditional research intelligence. Final trading authority remains with the System Owner.</text>
+<text x="44" y="1106" font-size="10" fill="#556276" font-weight="400" text-anchor="start">© 2026 Satender Kumar. All rights reserved. Conditional research; final trading authority remains with the System Owner.</text>
 <text x="44" y="112" font-size="12" fill="#14243A" font-weight="650" text-anchor="start">BTC/USD · H1 · 60 closed sample candles · New York time</text>
 <rect x="98" y="128" width="520" height="440" rx="0" fill="#FFFFFF" stroke="#CDD6E1" stroke-width="1"/>
 <path d="M98 511.4H618" stroke="#DDE3EB" stroke-width="1"/>
@@ -229,7 +229,7 @@
 <text x="459.4866666666667" y="662" font-size="9.5" fill="#556276" font-weight="400" text-anchor="middle">04 Jan 22:00</text>
 <rect x="44" y="686" width="4" height="17" rx="0" fill="#C9A44C" stroke="none" stroke-width="1.5"/>
 <text x="56" y="700" font-size="14" fill="#14243A" font-weight="700" text-anchor="start">Eight validation gates</text>
-<text x="750" y="700" font-size="10.5" fill="#556276" font-weight="400" text-anchor="end">Real results from the walkthrough, strict policy</text>
+<text x="750" y="700" font-size="10.5" fill="#556276" font-weight="400" text-anchor="end">Real results from the walkthrough</text>
 <rect x="44" y="712" width="172" height="50" rx="6" fill="#E8F5EE" stroke="#087F5B" stroke-width="1.2"/>
 <text x="54" y="732" font-size="12" fill="#14243A" font-weight="700" text-anchor="start">G01 Evidence</text>
 <text x="54" y="751" font-size="11.5" fill="#087F5B" font-weight="750" text-anchor="start">PASS</text>
@@ -245,9 +245,9 @@
 <rect x="44" y="770" width="172" height="50" rx="6" fill="#E8F5EE" stroke="#087F5B" stroke-width="1.2"/>
 <text x="54" y="790" font-size="12" fill="#14243A" font-weight="700" text-anchor="start">G05 Contradiction</text>
 <text x="54" y="809" font-size="11.5" fill="#087F5B" font-weight="750" text-anchor="start">PASS</text>
-<rect x="222" y="770" width="172" height="50" rx="6" fill="#FCEBEC" stroke="#C62828" stroke-width="2.4"/>
+<rect x="222" y="770" width="172" height="50" rx="6" fill="#FFF4D8" stroke="#8A5510" stroke-width="1.2"/>
 <text x="232" y="790" font-size="12" fill="#14243A" font-weight="700" text-anchor="start">G06 Probability</text>
-<text x="232" y="809" font-size="11.5" fill="#C62828" font-weight="750" text-anchor="start">FAIL</text>
+<text x="232" y="809" font-size="11.5" fill="#8A5510" font-weight="750" text-anchor="start">LIMITED</text>
 <rect x="400" y="770" width="172" height="50" rx="6" fill="#E8F5EE" stroke="#087F5B" stroke-width="1.2"/>
 <text x="410" y="790" font-size="12" fill="#14243A" font-weight="700" text-anchor="start">G07 Technical</text>
 <text x="410" y="809" font-size="11.5" fill="#087F5B" font-weight="750" text-anchor="start">PASS</text>
@@ -256,15 +256,16 @@
 <text x="588" y="809" font-size="11.5" fill="#087F5B" font-weight="750" text-anchor="start">PASS</text>
 <rect x="44" y="842" width="706" height="206" rx="9" fill="#0B1F35" stroke="#C9A44C" stroke-width="2"/>
 <text x="64" y="874" font-size="12" fill="#E8D08A" font-weight="600" text-anchor="start">Final executive decision</text>
-<text x="64" y="914" font-size="34" fill="#FFFFFF" font-weight="750" text-anchor="start">STAND ASIDE</text>
+<text x="64" y="914" font-size="34" fill="#FFFFFF" font-weight="750" text-anchor="start">BUY</text>
+<text x="150" y="912" font-size="15" fill="#E8D08A" font-weight="650" text-anchor="start">CONDITIONAL · AWAITING CONFIRMATION</text>
 <text x="64" y="948" font-size="11.5" fill="#C5D0E0" font-weight="400" text-anchor="start">Reason</text>
-<text x="172" y="948" font-size="12" fill="#FFFFFF" font-weight="650" text-anchor="start">No validated probability model (G06)</text>
+<text x="172" y="948" font-size="12" fill="#FFFFFF" font-weight="650" text-anchor="start">Bullish evidence in 3 departments</text>
 <text x="64" y="972" font-size="11.5" fill="#C5D0E0" font-weight="400" text-anchor="start">Horizon</text>
 <text x="172" y="972" font-size="12" fill="#FFFFFF" font-weight="650" text-anchor="start">24 hours</text>
 <text x="64" y="996" font-size="11.5" fill="#C5D0E0" font-weight="400" text-anchor="start">Reference price</text>
 <text x="172" y="996" font-size="12" fill="#FFFFFF" font-weight="650" text-anchor="start">100,000</text>
 <text x="64" y="1020" font-size="11.5" fill="#C5D0E0" font-weight="400" text-anchor="start">Confirmation</text>
-<text x="172" y="1020" font-size="12" fill="#FFFFFF" font-weight="650" text-anchor="start">Pending</text>
+<text x="172" y="1020" font-size="12" fill="#FFFFFF" font-weight="650" text-anchor="start">Pending, not yet an entry</text>
 <text x="420" y="948" font-size="11.5" fill="#C5D0E0" font-weight="400" text-anchor="start">Conditional zone</text>
 <text x="528" y="948" font-size="12" fill="#FFFFFF" font-weight="650" text-anchor="start">99,903 to 100,097</text>
 <text x="420" y="972" font-size="11.5" fill="#C5D0E0" font-weight="400" text-anchor="start">Stop reference</text>

@@ -30,17 +30,17 @@
 
 ## The team
 
-| Code | Mandate | Reports to |
-|---|---|---|
-| A01 | Global Macroeconomics & Cross-Asset Intelligence | MA, Chief Global Macro Strategist |
-| A02 | Institutional Capital Flows & Liquidity Intelligence | MA, Chief Global Macro Strategist |
-| A03 | News, Events, Geopolitics & Sentiment Intelligence | MA, Chief Global Macro Strategist |
-| B04 | Blockchain, On-Chain & Supply-Demand Intelligence | MB, Chief Crypto Intelligence Strategist |
-| B05 | Futures, Options & Derivatives Intelligence | MB, Chief Crypto Intelligence Strategist |
-| B06 | Order Flow, Liquidity & Market Microstructure Intelligence | MB, Chief Crypto Intelligence Strategist |
-| C07 | Quantitative Finance, Statistics & Probability Intelligence | MC, Chief Quantitative Trading Strategist |
-| C08 | Multi-Timeframe Technical & Price-Action Intelligence | MC, Chief Quantitative Trading Strategist |
-| C09 | Volume Profile, Auction-Market & Market-Structure Intelligence | MC, Chief Quantitative Trading Strategist |
+| Code | Mandate | Main formulas | Reports to |
+|---|---|---|---|
+| A01 | Global Macroeconomics & Cross-Asset Intelligence | F01-F07, F11-F14, F28-F32, F36, F37 | MA, Chief Global Macro Strategist |
+| A02 | Institutional Capital Flows & Liquidity Intelligence | F28-F35, F37-F39 | MA, Chief Global Macro Strategist |
+| A03 | News, Events, Geopolitics & Sentiment Intelligence | Event study: surprise, abnormal return | MA, Chief Global Macro Strategist |
+| B04 | Blockchain, On-Chain & Supply-Demand Intelligence | F33-F35, F66-F70 | MB, Chief Crypto Intelligence Strategist |
+| B05 | Futures, Options & Derivatives Intelligence | F40-F53 | MB, Chief Crypto Intelligence Strategist |
+| B06 | Order Flow, Liquidity & Market Microstructure Intelligence | F26, F27, F54-F62 | MB, Chief Crypto Intelligence Strategist |
+| C07 | Quantitative Finance, Statistics & Probability Intelligence | F01-F22, F28-F32, F71-F87 | MC, Chief Quantitative Trading Strategist |
+| C08 | Multi-Timeframe Technical & Price-Action Intelligence | F01-F07, F15-F19, F23-F27 | MC, Chief Quantitative Trading Strategist |
+| C09 | Volume Profile, Auction-Market & Market-Structure Intelligence | F26, F27, F63-F65 | MC, Chief Quantitative Trading Strategist |
 
 ---
 

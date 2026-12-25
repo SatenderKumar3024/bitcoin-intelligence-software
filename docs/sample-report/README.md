@@ -4,11 +4,9 @@
 
 This is what a finished BIS report looks like. It follows the BIS-06 layout. **Every price and result is made up**, and nothing here is a market view.
 
-[Open the PDF](BIS-Sample-Report.pdf)
-
 Notice three things:
 
-- Eight of nine analysts are bullish, and the decision is still STAND ASIDE under the strict policy.
+- The result is a **conditional** BUY. The entry is not confirmed, and the probability is marked NOT VALIDATED.
 - Missing timeframes say UNAVAILABLE. The SELL card has no invented prices.
 - The alignment score and analyst support are never shown as a chance of winning.
 

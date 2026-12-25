@@ -28,7 +28,7 @@ The versions come from the V1.0 blueprint. Matching them to the ten steps is a s
 |---:|---|---|---|
 | 1 | Connect and validate MotherDuck | Pending | A record written in one session is read back unchanged in a later one |
 | 2 | Finalize indicator and registry checks | Partly built | The remaining Quant Terminal v1.1 checks pass, and the Pine Script and results are committed |
-| 3 | Assemble the seven master modules | Partly built | All seven V1.0 modules are present and their codes do not clash |
+| 3 | Assemble the seven master modules | Done | All seven V1.0 modules are written. Their [code clashes](docs/08-design-review.md) move to V1.0.1 |
 
 ## Phase 2: Engine
 

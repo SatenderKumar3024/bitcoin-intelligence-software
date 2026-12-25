@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 566" width="1000" height="566" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
 <title id="t">The eight decision gates</title><desc id="d">A proposal must pass eight gates. Any critical failure leads to stand aside or investigate.</desc>
 <style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
-<rect x="1" y="1" width="998" height="538" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<rect x="1" y="1" width="998" height="564" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
 <text x="32" y="46" font-size="25" fill="#16203a" font-weight="750" text-anchor="start">Eight gates between a proposal and a decision</text>
 <text x="32" y="74" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">Agreement between analysts is not enough. The evidence must survive every required gate.</text>
 <rect x="20" y="94" width="960" height="306" rx="10" fill="#eef1f6" stroke="#d5dae6" stroke-width="1.5"/>
@@ -39,7 +39,7 @@
 <text x="286" y="289" font-size="13" fill="#b4610f" font-weight="700" text-anchor="start">G06 Predictive Probability</text>
 <text x="286" y="314" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">Is there a validated,</text>
 <text x="286" y="333" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">calibrated model?</text>
-<text x="286" y="368" font-size="13" fill="#b4610f" font-weight="700" text-anchor="start">Depends on your policy</text>
+<text x="286" y="368" font-size="13" fill="#b4610f" font-weight="700" text-anchor="start">No model yet: LIMITED</text>
 <path d="M492 321H505" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M492 321H505" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
 <rect x="506" y="258" width="222" height="126" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
@@ -65,4 +65,5 @@
 <rect x="506" y="432" width="460" height="76" rx="10" fill="#fdecec" stroke="#bd2c2c" stroke-width="1.5"/>
 <text x="736" y="464" font-size="17" fill="#bd2c2c" font-weight="700" text-anchor="middle">A critical gate fails</text>
 <text x="736" y="488" font-size="14" fill="#bd2c2c" font-weight="400" text-anchor="middle">STAND ASIDE or investigate</text>
+<text x="500.0" y="554" font-size="12" fill="#56607a" font-weight="500" text-anchor="middle">© 2026 Satender Kumar · Bitcoin Intelligence Software · All rights reserved</text>
 </svg>

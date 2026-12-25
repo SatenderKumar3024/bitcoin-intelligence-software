@@ -1,4 +1,4 @@
-[← 9. Reports](09-reports.md) · **Source 10 of 13** · [11. Evidence records →](11-evidence-records.md)
+[← 9. Reports](09-reports.md) · **Source 10 of 15** · [11. Evidence records →](11-evidence-records.md)
 
 # 10. Formulas
 
@@ -293,4 +293,4 @@ Want every formula? See the [registry](12-formula-registry.md).
 
 ---
 
-[← 9. Reports](09-reports.md) · **Source 10 of 13** · [11. Evidence records →](11-evidence-records.md)
+[← 9. Reports](09-reports.md) · **Source 10 of 15** · [11. Evidence records →](11-evidence-records.md)

@@ -21,8 +21,8 @@ SYSTEM = load_config("system")
 RULES = load_config("metrics")["metrics"]
 
 
-def finish(scenario):
-    for session, _, _ in run_session(scenario):
+def finish(scenario, policy="qualitative"):
+    for session, _, _ in run_session(scenario, policy):
         pass
     return session
 
@@ -117,6 +117,33 @@ class V1Rules(unittest.TestCase):
         self.assertAlmostEqual(models.average_true_range(flat + [wide], 2), (2 + 10) / 2)
 
 
+class Workflow07(unittest.TestCase):
+    def test_master_sequence_is_complete(self):
+        flow = load_config("workflow")
+        self.assertEqual([s["code"] for s in flow["steps"]], [f"T{i:02}" for i in range(23)])
+        self.assertEqual((len(flow["readiness"]), len(flow["recovery"]), len(flow["changes"]), len(flow["states"])), (10, 9, 4, 25))
+        names = [p["name"] for p in flow["phases"]]
+        order = [names.index(s["phase"]) for s in flow["steps"]]
+        self.assertEqual(order, sorted(order))
+        self.assertEqual([s["makes"] for s in flow["steps"] if s["makes"] in ("I1", "D1", "Q2")], ["I1", "D1", "Q2"])
+
+    def test_every_research_formula_has_an_analyst(self):
+        used = set()
+        for d in SYSTEM["departments"]:
+            for a in d["analysts"]:
+                for first, last in re.findall(r"F(\d\d)(?:-F(\d\d))?", a["formulas"]):
+                    used.update(range(int(first), int(last or first) + 1))
+        self.assertEqual(used, set(range(1, 88)))
+
+
+class ViewOnly(unittest.TestCase):
+    def test_no_download_files_and_owner_is_named(self):
+        self.assertEqual([p.name for p in ROOT.rglob("*") if p.suffix in (".pdf", ".zip", ".docx")], [])
+        self.assertIn("Satender Kumar. All rights reserved", (ROOT / "LICENSE").read_text(encoding="utf-8"))
+        for svg in (ROOT / "docs").rglob("*.svg"):
+            self.assertIn("© 2026 Satender Kumar", svg.read_text(encoding="utf-8"), svg.name)
+
+
 class Instruments(unittest.TestCase):
     def test_eighty_unique_and_core_is_a_subset(self):
         data = load_config("instruments")
@@ -168,7 +195,7 @@ class Firewall(unittest.TestCase):
 
 class Workflow(unittest.TestCase):
     def test_each_scenario_fails_the_expected_gates(self):
-        expected = {"default": [6], "stale": [2, 6], "wrong-metric": [1, 6], "conflict": [5, 6], "calibrated-fixture": []}
+        expected = {"default": [], "stale": [2], "wrong-metric": [1], "conflict": [5], "calibrated-fixture": []}
         self.assertEqual(set(expected), set(scenarios.SCENARIOS))
         for name, gates in expected.items():
             with self.subTest(name):
@@ -176,20 +203,22 @@ class Workflow(unittest.TestCase):
                 self.assertEqual([g["id"] for g in session.gates if not g["passed"]], gates)
                 self.assertEqual(session.decision, "STAND ASIDE" if gates else "BUY")
 
-    def test_flexible_policy_is_conditional_and_only_changes_g06(self):
-        for session, _, lines in run_session("default", "qualitative"):
+    def test_default_policy_gives_a_conditional_call(self):
+        for session, _, lines in run_session("default"):
             if "FINAL DECISION" in lines[-1]:
                 self.assertIn("probability not validated", lines[-1])
         self.assertEqual(session.decision, "BUY")
-        self.assertEqual(session.gates[5]["status"], "PASS WITH LIMITATIONS")
+        self.assertEqual(session.gates[5]["status"], "LIMITED")
         self.assertIsNone(session.ceo["directional_probability"])
-        for session, _, _ in run_session("stale", "qualitative"):
-            pass
+
+    def test_strict_policy_only_changes_g06(self):
+        session = finish("default", "strict")
+        self.assertEqual([g["code"] for g in session.gates if not g["passed"]], ["G06"])
         self.assertEqual(session.decision, "STAND ASIDE")
 
     def test_majority_cannot_overrule_a_gate(self):
-        session = finish("default")
-        self.assertEqual(sum(r["view"] == 1 for r in session.reports), 8)
+        session = finish("conflict")
+        self.assertGreaterEqual(sum(r["view"] == 1 for r in session.reports), 5)
         self.assertEqual(session.decision, "STAND ASIDE")
         self.assertIsNone(session.ceo["directional_probability"])
 
@@ -243,13 +272,13 @@ class Documentation(unittest.TestCase):
         pages = [ROOT / "README.md", ROOT / "ROADMAP.md", ROOT / "CHANGELOG.md", *(ROOT / "docs").rglob("*.md")]
         for page in pages:
             for link in re.findall(r"\]\(([^)#]+)(?:#[^)]*)?\)", page.read_text(encoding="utf-8")):
-                if "://" not in link:
+                if "://" not in link and not link.startswith("mailto:"):
                     self.assertTrue((page.parent / link).exists(), f"{page.name}: {link}")
 
     def test_visuals_are_up_to_date(self):
         generated = [p for p in (ROOT / "docs/source").glob("*.md") if p.name != "original-specification.md"]
         files = [*(ROOT / "docs").rglob("*.svg"), ROOT / "docs/index.html", *generated]
-        self.assertEqual(len(files), 20 + 5 + 6 + 1 + 14)
+        self.assertEqual(len(files), 22 + 5 + 6 + 1 + 16)
         before = {f: f.read_bytes() for f in files}
         subprocess.run([sys.executable, str(ROOT / "tools/build_visuals.py")], check=True, capture_output=True)
         for f in files:

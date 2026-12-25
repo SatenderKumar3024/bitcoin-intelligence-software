@@ -1,4 +1,4 @@
-"""python -m bis_walkthrough [--scenario NAME] [--policy strict|qualitative] [--list]"""
+"""python -m bis_walkthrough [--scenario NAME] [--policy qualitative|strict] [--list]"""
 
 import argparse
 
@@ -7,7 +7,7 @@ from .scenarios import SCENARIOS
 from .session import SYSTEM, run_session
 
 
-def render(scenario, policy="strict"):
+def render(scenario, policy="qualitative"):
     out = ["BIS WALKTHROUGH - SYNTHETIC DATA - NOT A MARKET FORECAST",
            f"Scenario: {scenario} ({SCENARIOS[scenario]})", f"Policy: {policy}"]
     for _, step, lines in run_session(scenario, policy):
@@ -20,7 +20,7 @@ def render(scenario, policy="strict"):
 def main():
     parser = argparse.ArgumentParser(prog="bis_walkthrough", description="Watch one BIS session move through ten layers.")
     parser.add_argument("--scenario", choices=SCENARIOS, default="default")
-    parser.add_argument("--policy", choices=POLICIES, default="strict", help="how G06 treats a missing probability model")
+    parser.add_argument("--policy", choices=POLICIES, default="qualitative", help="how G06 treats a missing probability model")
     parser.add_argument("--list", action="store_true", help="list the scenarios")
     args = parser.parse_args()
     if args.list:

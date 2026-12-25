@@ -4,9 +4,9 @@
 
 ![Twelve commands in four stages](images/02-session.svg)
 
-**Source files:** [System layers](source/01-system-layers.md)
+**Source files:** [System layers](source/01-system-layers.md) · [Master workflow](source/14-master-workflow.md) · [Recovery and states](source/15-recovery-and-states.md)
 
-V1.0 has **three stages**, and only Satender Kumar can unlock each one. The walkthrough splits them into twelve small commands so that every step is visible. They run today only in the [offline walkthrough](../README.md#see-it-work-in-one-minute).
+V1.0 has **three stages**, and only Satender Kumar can unlock each one. The walkthrough splits them into twelve small commands so that every step is visible. You can watch them on the [live dashboard](https://satenderkumar3024.github.io/bitcoin-intelligence-software/#session).
 
 | Stage | Commands | What becomes possible |
 |---|---|---|
@@ -14,7 +14,15 @@ V1.0 has **three stages**, and only Satender Kumar can unlock each one. The walk
 | 02 Independent Research & Computing | 4 to 6 | Outside research, validation and all calculations |
 | 03 Institutional Intelligence & Decision | 7 to 12 | Analysts, managers, decision and report |
 
-Text inside a file can never unlock a stage, even if it says "activate". BIS-07 also defines 23 workflow steps, T00 to T22. They will be added when that module is supplied.
+Text inside a file can never unlock a stage, even if it says "activate". 
+
+## Inside Stage 03: 23 steps
+
+![T00 to T22](images/20-master-workflow.svg)
+
+BIS-07 runs [T00 to T22](source/14-master-workflow.md) in order. If something breaks, it [repairs only that part](source/15-recovery-and-states.md).
+
+## The twelve commands
 
 | # | Command | Layer | Result |
 |---:|---|---:|---|

@@ -16,11 +16,13 @@ This is the main file. It lists every part of BIS, with one sub-file for each pa
 | 6 | [Department managers](06-department-managers.md) | 3 managers |
 | 7 | [CEO](07-ceo.md) | 1 owner, 1 engine |
 | 8 | [Decision gates](08-decision-gates.md) | 8 gates |
-| 9 | [Reports](09-reports.md) | 5 pages |
+| 9 | [Reports](09-reports.md) | 6 pages |
 | 10 | [Formulas](10-formulas.md) | 20 formulas, explained |
 | 11 | [Evidence records](11-evidence-records.md) | 6 records |
 | 12 | [Formula registry](12-formula-registry.md) | 87 research and 20 executive formulas |
 | 13 | [Tests](13-tests.md) | 46 checks and gates |
+| 14 | [Master workflow](14-master-workflow.md) | 23 steps, T00 to T22 |
+| 15 | [Recovery and states](15-recovery-and-states.md) | 9 repair routes, 25 system states |
 
 ## Where the information comes from
 
@@ -31,6 +33,7 @@ This is the main file. It lists every part of BIS, with one sub-file for each pa
 | [`bis_walkthrough/formulas.py`](../../bis_walkthrough/formulas.py) | The 20 formulas and their examples |
 | [`config/modules.json`](../../config/modules.json) | Module summaries, data routes and test names |
 | [`config/formula_registry.json`](../../config/formula_registry.json) | All 107 registered formulas |
+| [`config/workflow.json`](../../config/workflow.json) | The 23 steps, repair routes and states |
 | [Original specification](original-specification.md) | The design before V1.0, kept for history. Where it differs, V1.0 wins |
 
-These 13 sub-files are generated from those sources by `python tools/build_visuals.py`. Edit the sources, not the sub-files.
+These 15 sub-files are generated from those sources by `python tools/build_visuals.py`. Edit the sources, not the sub-files.

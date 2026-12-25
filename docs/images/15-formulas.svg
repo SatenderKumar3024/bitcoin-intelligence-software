@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 586" width="1000" height="586" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
 <title id="t">Twenty formulas in five groups</title><desc id="d">Price, volatility, futures and options, order flow, and probability formulas.</desc>
 <style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
-<rect x="1" y="1" width="998" height="558" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<rect x="1" y="1" width="998" height="584" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
 <text x="32" y="46" font-size="25" fill="#16203a" font-weight="750" text-anchor="start">20 formulas in five groups</text>
 <text x="32" y="74" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">They run from left to right: measure the market first, estimate the odds last.</text>
 <rect x="32" y="98" width="172" height="430" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
@@ -97,4 +97,5 @@
 <rect x="805" y="374" width="154" height="62" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
 <text x="814" y="398" font-size="15" fill="#312e81" font-weight="750" text-anchor="start">20</text>
 <text x="838" y="398" font-size="13" fill="#16203a" font-weight="650" text-anchor="start">Brier score</text>
+<text x="500.0" y="574" font-size="12" fill="#56607a" font-weight="500" text-anchor="middle">© 2026 Satender Kumar · Bitcoin Intelligence Software · All rights reserved</text>
 </svg>

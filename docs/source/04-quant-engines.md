@@ -1,4 +1,4 @@
-[← 3. Integration groups](03-integration-groups.md) · **Source 4 of 13** · [5. Specialist analysts →](05-specialist-analysts.md)
+[← 3. Integration groups](03-integration-groups.md) · **Source 4 of 15** · [5. Specialist analysts →](05-specialist-analysts.md)
 
 # 4. Quant engines
 
@@ -72,4 +72,4 @@ The engines run after validation and before any analyst starts. The full engine 
 
 ---
 
-[← 3. Integration groups](03-integration-groups.md) · **Source 4 of 13** · [5. Specialist analysts →](05-specialist-analysts.md)
+[← 3. Integration groups](03-integration-groups.md) · **Source 4 of 15** · [5. Specialist analysts →](05-specialist-analysts.md)

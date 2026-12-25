@@ -72,6 +72,8 @@ LEVELS = levels()
 
 
 class Page(Svg):
+    FOOT = 0  # A4 pages have their own footer
+
     def __init__(self, n, title, dark=False):
         super().__init__(f"page-{n}", W, H, f"Sample report page {n}: {title}", "Sample layout with made-up data. Not a market report.")
         self.n, self.on = n, WHITE if dark else TEXT
@@ -87,7 +89,7 @@ class Page(Svg):
         self.rect(44, H - 52, W - 88, 1, GOLD, "none", 0)
         self.text(44, H - 32, "Bitcoin Intelligence Software — BIS · Prepared by Satender Kumar", 10, self.soft)
         self.text(W - 44, H - 32, f"{RUN.session_id} · Page {n} of 6", 10, self.soft, 600, "end")
-        self.text(44, H - 17, "Conditional research intelligence. Final trading authority remains with the System Owner.", 10, self.soft)
+        self.text(44, H - 17, "© 2026 Satender Kumar. All rights reserved. Conditional research; final trading authority remains with the System Owner.", 10, self.soft)
 
     def section(self, y, title, note=""):
         self.rect(44, y, 4, 17, GOLD, "none", 0)
@@ -240,7 +242,7 @@ def page2():
 
 def page3():
     v = Page(3, "Market Bias & Priority Price Levels")
-    for i, (a, b) in enumerate((("Reference price", f"${PRICE:,.0f}"), ("Strategic bias", "BULLISH"), ("Horizon", "24 hours"), ("Readiness", "NOT READY"))):
+    for i, (a, b) in enumerate((("Reference price", f"${PRICE:,.0f}"), ("Strategic bias", "BULLISH"), ("Horizon", "24 hours"), ("Readiness", "AWAITING"))):
         x = 44 + i * 178
         v.rect(x, 96, 172, 52, LA if i in (0, 3) else LG if i == 1 else LB, GOLD if i == 0 else "#CDD6E1", 6, 1.2)
         v.text(x + 12, 115, a, 10.5, GRAY)
@@ -372,16 +374,17 @@ def page4():
 
 def page5():
     v = Page(5, "CEO Trading Decision & Trade Cards")
-    v.rect(44, 98, W - 88, 92, LA, AMBER, 8, 2)
-    v.text(64, 128, "Final executive recommendation", 12, AMBER, 600)
-    v.text(64, 168, RUN.decision, 34, AMBER, 750)
-    v.lines(420, 126, "G06 fails under the strict policy: there is no validated probability model. The BUY plan below is conditional and was not released.", 50, 12.5, TEXT, 18)
+    v.rect(44, 98, W - 88, 92, LG, GREEN, 8, 2)
+    v.text(64, 128, "Final executive recommendation", 12, GREEN, 600)
+    v.text(64, 168, RUN.decision, 34, GREEN, 750)
+    v.text(150, 166, "CONDITIONAL", 16, GREEN, 700)
+    v.lines(420, 126, "Research, not an order. The entry is not confirmed yet, and no model has validated its probability, so gate G06 is LIMITED.", 50, 12.5, TEXT, 18)
     e, st, t1 = SETUP["entry"], SETUP["invalidation"], SETUP["target"]
     for x, name, c, fill in ((44, "BUY", GREEN, LG), (401, "SELL", RED, LR)):
         v.rect(x, 208, 349, 440, WHITE, c, 9, 1.8)
         v.rect(x, 208, 349, 38, c, "none", 9)
         v.text(x + 16, 234, name, 20, WHITE, 750)
-        v.text(x + 333, 232, "CONDITIONAL · NOT RELEASED" if name == "BUY" else "NOT QUALIFIED", 11, WHITE, 650, "end")
+        v.text(x + 333, 232, "PRIMARY PLAN · CONDITIONAL" if name == "BUY" else "NOT QUALIFIED", 11, WHITE, 650, "end")
     v.text(60, 274, "Preferred entry", 11.5, GRAY)
     v.text(60, 306, f"{e:,.0f}", 30, TEXT, 750)
     v.text(377, 274, "Entry zone", 11.5, GRAY, 400, "end")
@@ -428,7 +431,7 @@ def page5():
                         (450, f"{models.reward_to_risk(1, p, st, t1):.2f}R", 700), (540, f"{TP2 - p:,.0f}", 400), (650, f"{models.reward_to_risk(1, p, st, TP2):.2f}R", 700)):
             v.text(x, y + 18, t, 12, TEXT, w)
     v.section(812, "Five things kept apart", "BIS-05 never mixes these into one percentage")
-    for i, (a, b, c) in enumerate((("Probability", "Not validated", AMBER), ("Evidence quality", "Sample only", GRAY), ("Conviction", "Not assessed", GRAY), ("Model uncertainty", "Not measured", GRAY), ("Readiness", "Not ready", AMBER))):
+    for i, (a, b, c) in enumerate((("Probability", "Not validated", AMBER), ("Evidence quality", "Sample only", GRAY), ("Conviction", "Not assessed", GRAY), ("Model uncertainty", "Not measured", GRAY), ("Readiness", "Awaiting trigger", AMBER))):
         x = 44 + i * 142.5
         v.rect(x, 838, 136, 58, LB, "#CDD6E1", 6, 1)
         v.text(x + 68, 860, a, 11, GRAY, 400, "middle")
@@ -465,17 +468,18 @@ def page6():
     v.text(x - 6, 640, "Volume", 9.5, GRAY, 400, "end")
     for i in range(0, 60, 12):
         v.text(x + (i + .5) * step, 662, f"{BARS[i]['open_time'].astimezone(ZoneInfo('America/New_York')):%d %b %H:%M}", 9.5, GRAY, 400, "middle")
-    v.section(686, "Eight validation gates", "Real results from the walkthrough, strict policy")
+    v.section(686, "Eight validation gates", "Real results from the walkthrough")
     for i, g in enumerate(RUN.gates):
         gx, gy = 44 + (i % 4) * 178, 712 + (i // 4) * 58
-        c, fill = (GREEN, LG) if g["passed"] else (RED, LR)
+        c, fill = {"PASS": (GREEN, LG), "LIMITED": (AMBER, LA)}.get(g["status"], (RED, LR))
         v.rect(gx, gy, 172, 50, fill, c, 6, 1.2 if g["passed"] else 2.4)
         v.text(gx + 10, gy + 20, f"{g['code']} {S['gates'][i]['short']}", 12, TEXT, 700)
         v.text(gx + 10, gy + 39, g["status"], 11.5, c, 750)
     v.rect(44, 842, W - 88, 206, NAVY, GOLD, 9, 2)
     v.text(64, 874, "Final executive decision", 12, LGOLD, 600)
     v.text(64, 914, RUN.decision, 34, WHITE, 750)
-    left = (("Reason", "No validated probability model (G06)"), ("Horizon", "24 hours"), ("Reference price", f"{PRICE:,.0f}"), ("Confirmation", "Pending"))
+    v.text(150, 912, "CONDITIONAL · AWAITING CONFIRMATION", 15, LGOLD, 650)
+    left = (("Reason", "Bullish evidence in 3 departments"), ("Horizon", "24 hours"), ("Reference price", f"{PRICE:,.0f}"), ("Confirmation", "Pending, not yet an entry"))
     right = (("Conditional zone", f"{ZONE[0]:,.0f} to {ZONE[1]:,.0f}"), ("Stop reference", f"{SETUP['invalidation']:,.0f}"), ("TP1 and TP2", f"{SETUP['target']:,.0f} and {TP2:,.0f}"), ("Probability", "NOT VALIDATED"))
     for xx, rows in ((64, left), (420, right)):
         for j, (a, b) in enumerate(rows):

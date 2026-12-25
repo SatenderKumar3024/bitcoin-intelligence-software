@@ -1,4 +1,4 @@
-[← 5. Specialist analysts](05-specialist-analysts.md) · **Source 6 of 13** · [7. CEO →](07-ceo.md)
+[← 5. Specialist analysts](05-specialist-analysts.md) · **Source 6 of 15** · [7. CEO →](07-ceo.md)
 
 # 6. Department managers
 
@@ -41,4 +41,4 @@ A manager does not average opinions. One opposing analyst is a reason to investi
 
 ---
 
-[← 5. Specialist analysts](05-specialist-analysts.md) · **Source 6 of 13** · [7. CEO →](07-ceo.md)
+[← 5. Specialist analysts](05-specialist-analysts.md) · **Source 6 of 15** · [7. CEO →](07-ceo.md)

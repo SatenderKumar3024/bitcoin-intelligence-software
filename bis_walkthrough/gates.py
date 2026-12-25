@@ -1,8 +1,8 @@
 """Layer 09: gates G01 to G08. Any failure turns the proposal into STAND ASIDE.
 
-G06 depends on the owner's policy (BIS-05, sections 36 and 44):
-  strict       a validated probability is required, so without one the gate fails
-  qualitative  a conditional call is allowed, marked "probability not validated"
+G06 without a validated model (BIS-05 section 44, BIS-07 section 22):
+  qualitative  the V1.0 default: a conditional call is allowed, marked "not validated"
+  strict       only if the owner requires a validated probability: the gate fails
 """
 
 import math
@@ -11,10 +11,10 @@ from . import load_config, models
 from .organization import RULES
 
 
-POLICIES = ("strict", "qualitative")
+POLICIES = ("qualitative", "strict")
 
 
-def run_gates(snapshot, features, reports, ceo, draft_report, policy="strict"):
+def run_gates(snapshot, features, reports, ceo, draft_report, policy="qualitative"):
     if policy not in POLICIES:
         raise ValueError(f"unknown policy: {policy}")
     accepted = snapshot.accepted
@@ -23,7 +23,7 @@ def run_gates(snapshot, features, reports, ceo, draft_report, policy="strict"):
     def gate(ok, passed, failed, limited=False):
         info = load_config("system")["gates"][len(results)]
         results.append({"id": info["id"], "code": info["code"], "name": info["name"], "passed": bool(ok),
-                        "status": "FAIL" if not ok else "PASS WITH LIMITATIONS" if limited else "PASS", "reason": passed if ok else failed})
+                        "status": "FAIL" if not ok else "LIMITED" if limited else "PASS", "reason": passed if ok else failed})
 
     bad = snapshot.failed("V01", "V02", "V03", "V04", "V05", "V13", "V14")
     gate(not bad, "sources, instruments and units are correct",
@@ -58,7 +58,7 @@ def run_gates(snapshot, features, reports, ceo, draft_report, policy="strict"):
     if policy == "qualitative" and not validated:
         gate(True, "policy allows a conditional call; probability NOT VALIDATED", "", limited=True)
     else:
-        gate(validated, "calibrated model supplied (test fixture)", "strict policy: no validated probability model")
+        gate(validated, "calibrated model supplied (test fixture)", "the owner requires a validated probability model, and none exists")
 
     s, d = ceo["setup"], ceo["direction"]
     gate(s and d * (s["target"] - s["entry"]) > 0 and d * (s["entry"] - s["invalidation"]) > 0,

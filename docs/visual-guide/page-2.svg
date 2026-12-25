@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 726" width="1000" height="726" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
 <title id="t">One number&#x27;s journey</title><desc id="d">A good reading of 650 bids and 350 asks passes the validation gates, becomes 0.300 and reaches analyst 6. A three-hour-old reading is rejected.</desc>
 <style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
-<rect x="1" y="1" width="998" height="698" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<rect x="1" y="1" width="998" height="724" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
 <rect x="1" y="1" width="998" height="82" rx="16" fill="#182643" stroke="#182643" stroke-width="1.5"/>
 <text x="32" y="38" font-size="24" fill="#ffffff" font-weight="750" text-anchor="start">One number&#x27;s journey</text>
 <text x="32" y="64" font-size="14" fill="#c3cce2" font-weight="400" text-anchor="start">Follow an order-book reading, and see what happens to a bad one.</text>
@@ -103,4 +103,5 @@
 <rect x="668" y="628" width="300" height="28" rx="7" fill="#ffffff" stroke="#23796f" stroke-width="1"/>
 <text x="682" y="647" font-size="13" fill="#23796f" font-weight="750" text-anchor="start">V15</text>
 <text x="720" y="647" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Reproducible steps</text>
+<text x="500.0" y="714" font-size="12" fill="#56607a" font-weight="500" text-anchor="middle">© 2026 Satender Kumar · Bitcoin Intelligence Software · All rights reserved</text>
 </svg>

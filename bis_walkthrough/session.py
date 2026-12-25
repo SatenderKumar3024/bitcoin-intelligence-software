@@ -14,7 +14,7 @@ class OutOfOrder(RuntimeError):
 
 
 class Session:
-    def __init__(self, scenario="default", policy="strict"):
+    def __init__(self, scenario="default", policy="qualitative"):
         self.policy = policy
         self.manual_source, self.external_source = scenarios.observations(scenario)
         self.scenario = scenario
@@ -108,7 +108,7 @@ class Session:
         return ["Record ready to archive. Its outcome stays empty until the forecast expires"]
 
 
-def run_session(scenario="default", policy="strict"):
+def run_session(scenario="default", policy="qualitative"):
     """Run all twelve commands. Yields (command details, output lines)."""
     session = Session(scenario, policy)
     for details in SYSTEM["commands"]:
