@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Storage and the learning loop</title><desc id="d">Eleven storage folders on the left. On the right, forecasts are archived, evaluated, calibrated and improved in a loop.</desc>
+<style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
+<rect x="1" y="1" width="998" height="558" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<text x="32" y="46" font-size="25" fill="#16203a" font-weight="750" text-anchor="start">How BIS remembers and improves</text>
+<text x="32" y="74" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">Every forecast is kept, then scored after it expires.</text>
+<text x="32" y="116" font-size="16" fill="#16203a" font-weight="700" text-anchor="start">Eleven storage folders</text>
+<rect x="32" y="130" width="400" height="30" rx="7" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="46" y="150" font-size="14" fill="#23796f" font-weight="750" text-anchor="start">00</text>
+<text x="82" y="150" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">System Configuration</text>
+<rect x="32" y="166" width="400" height="30" rx="7" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="46" y="186" font-size="14" fill="#23796f" font-weight="750" text-anchor="start">01</text>
+<text x="82" y="186" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">TradingView Intelligence</text>
+<rect x="32" y="202" width="400" height="30" rx="7" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="46" y="222" font-size="14" fill="#23796f" font-weight="750" text-anchor="start">02</text>
+<text x="82" y="222" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">MCP Capability Registry</text>
+<rect x="32" y="238" width="400" height="30" rx="7" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="46" y="258" font-size="14" fill="#23796f" font-weight="750" text-anchor="start">03</text>
+<text x="82" y="258" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Raw Research Data</text>
+<rect x="32" y="274" width="400" height="30" rx="7" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="46" y="294" font-size="14" fill="#23796f" font-weight="750" text-anchor="start">04</text>
+<text x="82" y="294" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Validated Research Data</text>
+<rect x="32" y="310" width="400" height="30" rx="7" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="46" y="330" font-size="14" fill="#23796f" font-weight="750" text-anchor="start">05</text>
+<text x="82" y="330" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Quantitative Intelligence</text>
+<rect x="32" y="346" width="400" height="30" rx="7" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="46" y="366" font-size="14" fill="#23796f" font-weight="750" text-anchor="start">06</text>
+<text x="82" y="366" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Nine Specialist Analysts</text>
+<rect x="32" y="382" width="400" height="30" rx="7" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="46" y="402" font-size="14" fill="#23796f" font-weight="750" text-anchor="start">07</text>
+<text x="82" y="402" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Three Department Managers</text>
+<rect x="32" y="418" width="400" height="30" rx="7" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="46" y="438" font-size="14" fill="#23796f" font-weight="750" text-anchor="start">08</text>
+<text x="82" y="438" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">CEO Decision Intelligence</text>
+<rect x="32" y="454" width="400" height="30" rx="7" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="46" y="474" font-size="14" fill="#23796f" font-weight="750" text-anchor="start">09</text>
+<text x="82" y="474" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Final Research Reports</text>
+<rect x="32" y="490" width="400" height="30" rx="7" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="46" y="510" font-size="14" fill="#23796f" font-weight="750" text-anchor="start">10</text>
+<text x="82" y="510" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Historical Performance</text>
+<rect x="490" y="130" width="226" height="96" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="603" y="172" font-size="17" fill="#2f5be0" font-weight="750" text-anchor="middle">ARCHIVE</text>
+<text x="603" y="197" font-size="13" fill="#16203a" font-weight="400" text-anchor="middle">Save before the outcome</text>
+<rect x="742" y="130" width="226" height="96" rx="10" fill="#f2ecff" stroke="#6d38d6" stroke-width="1.5"/>
+<text x="855" y="172" font-size="17" fill="#6d38d6" font-weight="750" text-anchor="middle">EVALUATE</text>
+<text x="855" y="197" font-size="13" fill="#16203a" font-weight="400" text-anchor="middle">Compare with reality</text>
+<rect x="742" y="350" width="226" height="96" rx="10" fill="#fdf1e3" stroke="#b4610f" stroke-width="1.5"/>
+<text x="855" y="392" font-size="17" fill="#b4610f" font-weight="750" text-anchor="middle">CALIBRATE</text>
+<text x="855" y="417" font-size="13" fill="#16203a" font-weight="400" text-anchor="middle">Check the probabilities</text>
+<rect x="490" y="350" width="226" height="96" rx="10" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="603" y="392" font-size="17" fill="#23796f" font-weight="750" text-anchor="middle">IMPROVE</text>
+<text x="603" y="417" font-size="13" fill="#16203a" font-weight="400" text-anchor="middle">Only if unseen data agrees</text>
+<path d="M716 178H740" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M716 178H740" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<path d="M855 226V348" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M855 226V348" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<path d="M742 398H718" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M742 398H718" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<path d="M603 350V228" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M603 350V228" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#23796f"><animateMotion dur="8s" begin="-8.00s" repeatCount="indefinite" path="M603 178H855V398H603Z"/></circle>
+<text x="729" y="282" font-size="15" fill="#16203a" font-weight="700" text-anchor="middle">Controlled improvement</text>
+<text x="729" y="304" font-size="13" fill="#56607a" font-weight="400" text-anchor="middle">BIS never rewrites itself</text>
+<text x="490" y="490" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">Measured with Brier score, log loss, balanced accuracy,</text>
+<text x="490" y="511" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">calibration, coverage and results by market regime.</text>
+</svg>

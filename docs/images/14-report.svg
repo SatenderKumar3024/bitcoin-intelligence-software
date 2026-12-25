@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">The five-page intelligence report</title><desc id="d">Five report pages in order: executive, macro, crypto, quantitative and final decision.</desc>
+<style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
+<rect x="1" y="1" width="998" height="428" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<text x="32" y="46" font-size="25" fill="#16203a" font-weight="750" text-anchor="start">The five-page report</text>
+<text x="32" y="74" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">Planned output. The system does not produce this PDF yet.</text>
+<rect x="32" y="98" width="172" height="300" rx="10" fill="#ffffff" stroke="#2f5be0" stroke-width="1.5"/>
+<rect x="32" y="98" width="172" height="44" rx="10" fill="#2f5be0" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="46" y="126" font-size="14" fill="#ffffff" font-weight="750" text-anchor="start">PAGE 01</text>
+<text x="46" y="168" font-size="15" fill="#16203a" font-weight="700" text-anchor="start">CEO Executive</text>
+<text x="46" y="187" font-size="15" fill="#16203a" font-weight="700" text-anchor="start">Intelligence</text>
+<text x="46" y="226" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Market overview,</text>
+<text x="46" y="244" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">reference price,</text>
+<text x="46" y="262" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">session identity,</text>
+<text x="46" y="280" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">data coverage, regime</text>
+<rect x="46" y="342" width="144" height="6" rx="3" fill="#eaf0ff" stroke="#eaf0ff" stroke-width="1.5"/>
+<rect x="46" y="357" width="118" height="6" rx="3" fill="#eaf0ff" stroke="#eaf0ff" stroke-width="1.5"/>
+<rect x="46" y="372" width="132" height="6" rx="3" fill="#eaf0ff" stroke="#eaf0ff" stroke-width="1.5"/>
+<path d="M204 248H221" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M204 248H221" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="223" y="98" width="172" height="300" rx="10" fill="#ffffff" stroke="#23796f" stroke-width="1.5"/>
+<rect x="223" y="98" width="172" height="44" rx="10" fill="#23796f" stroke="#23796f" stroke-width="1.5"/>
+<text x="237" y="126" font-size="14" fill="#ffffff" font-weight="750" text-anchor="start">PAGE 02</text>
+<text x="237" y="168" font-size="15" fill="#16203a" font-weight="700" text-anchor="start">Global Macro &amp;</text>
+<text x="237" y="187" font-size="15" fill="#16203a" font-weight="700" text-anchor="start">Capital</text>
+<text x="237" y="226" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Analysts 1-3 and</text>
+<text x="237" y="244" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Manager A</text>
+<rect x="237" y="342" width="144" height="6" rx="3" fill="#e6f4f2" stroke="#e6f4f2" stroke-width="1.5"/>
+<rect x="237" y="357" width="118" height="6" rx="3" fill="#e6f4f2" stroke="#e6f4f2" stroke-width="1.5"/>
+<rect x="237" y="372" width="132" height="6" rx="3" fill="#e6f4f2" stroke="#e6f4f2" stroke-width="1.5"/>
+<path d="M395 248H412" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M395 248H412" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="414" y="98" width="172" height="300" rx="10" fill="#ffffff" stroke="#6d38d6" stroke-width="1.5"/>
+<rect x="414" y="98" width="172" height="44" rx="10" fill="#6d38d6" stroke="#6d38d6" stroke-width="1.5"/>
+<text x="428" y="126" font-size="14" fill="#ffffff" font-weight="750" text-anchor="start">PAGE 03</text>
+<text x="428" y="168" font-size="15" fill="#16203a" font-weight="700" text-anchor="start">Crypto &amp;</text>
+<text x="428" y="187" font-size="15" fill="#16203a" font-weight="700" text-anchor="start">Derivatives</text>
+<text x="428" y="226" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Analysts 4-6 and</text>
+<text x="428" y="244" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Manager B</text>
+<rect x="428" y="342" width="144" height="6" rx="3" fill="#f2ecff" stroke="#f2ecff" stroke-width="1.5"/>
+<rect x="428" y="357" width="118" height="6" rx="3" fill="#f2ecff" stroke="#f2ecff" stroke-width="1.5"/>
+<rect x="428" y="372" width="132" height="6" rx="3" fill="#f2ecff" stroke="#f2ecff" stroke-width="1.5"/>
+<path d="M586 248H603" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M586 248H603" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="605" y="98" width="172" height="300" rx="10" fill="#ffffff" stroke="#b4610f" stroke-width="1.5"/>
+<rect x="605" y="98" width="172" height="44" rx="10" fill="#b4610f" stroke="#b4610f" stroke-width="1.5"/>
+<text x="619" y="126" font-size="14" fill="#ffffff" font-weight="750" text-anchor="start">PAGE 04</text>
+<text x="619" y="168" font-size="15" fill="#16203a" font-weight="700" text-anchor="start">Quantitative &amp;</text>
+<text x="619" y="187" font-size="15" fill="#16203a" font-weight="700" text-anchor="start">Technical</text>
+<text x="619" y="226" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Analysts 7-9 and</text>
+<text x="619" y="244" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Manager C</text>
+<rect x="619" y="342" width="144" height="6" rx="3" fill="#fdf1e3" stroke="#fdf1e3" stroke-width="1.5"/>
+<rect x="619" y="357" width="118" height="6" rx="3" fill="#fdf1e3" stroke="#fdf1e3" stroke-width="1.5"/>
+<rect x="619" y="372" width="132" height="6" rx="3" fill="#fdf1e3" stroke="#fdf1e3" stroke-width="1.5"/>
+<path d="M777 248H794" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M777 248H794" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="796" y="98" width="172" height="300" rx="10" fill="#ffffff" stroke="#312e81" stroke-width="1.5"/>
+<rect x="796" y="98" width="172" height="44" rx="10" fill="#312e81" stroke="#312e81" stroke-width="1.5"/>
+<text x="810" y="126" font-size="14" fill="#ffffff" font-weight="750" text-anchor="start">PAGE 05</text>
+<text x="810" y="168" font-size="15" fill="#16203a" font-weight="700" text-anchor="start">CEO Final</text>
+<text x="810" y="187" font-size="15" fill="#16203a" font-weight="700" text-anchor="start">Decision</text>
+<text x="810" y="226" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Decision, entry,</text>
+<text x="810" y="244" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">invalidation,</text>
+<text x="810" y="262" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">targets, scenarios,</text>
+<text x="810" y="280" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">evidence</text>
+<rect x="810" y="342" width="144" height="6" rx="3" fill="#ebebfa" stroke="#ebebfa" stroke-width="1.5"/>
+<rect x="810" y="357" width="118" height="6" rx="3" fill="#ebebfa" stroke="#ebebfa" stroke-width="1.5"/>
+<rect x="810" y="372" width="132" height="6" rx="3" fill="#ebebfa" stroke="#ebebfa" stroke-width="1.5"/>
+</svg>

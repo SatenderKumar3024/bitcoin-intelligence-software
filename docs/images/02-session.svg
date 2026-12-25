@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">The twelve BIS commands</title><desc id="d">Twelve commands run in four stages: collect, check, analyze and decide.</desc>
+<style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
+<rect x="1" y="1" width="998" height="558" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<text x="32" y="46" font-size="25" fill="#16203a" font-weight="750" text-anchor="start">Twelve commands, in this order</text>
+<text x="32" y="74" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">Each command unlocks the next. The walkthrough refuses to skip ahead.</text>
+<rect x="32" y="100" width="222" height="432" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="143" y="128" font-size="14" fill="#2f5be0" font-weight="750" text-anchor="middle">1 · COLLECT</text>
+<rect x="44" y="144" width="198" height="80" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="58" y="176" font-size="20" fill="#2f5be0" font-weight="750" text-anchor="start">1</text>
+<text x="88" y="170" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">INITIALIZE BIS</text>
+<text x="88" y="212" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Layer 01</text>
+<path d="M143 224V239" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M143 224V239" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="44" y="240" width="198" height="80" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="58" y="272" font-size="20" fill="#2f5be0" font-weight="750" text-anchor="start">2</text>
+<text x="88" y="266" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">INGEST PART N</text>
+<text x="88" y="308" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Layer 02</text>
+<path d="M143 320V335" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M143 320V335" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="44" y="336" width="198" height="80" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="58" y="368" font-size="20" fill="#2f5be0" font-weight="750" text-anchor="start">3</text>
+<text x="88" y="362" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">LOCK MANUAL</text>
+<text x="88" y="379" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">INPUTS</text>
+<text x="88" y="404" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Layer 02</text>
+<path d="M143 416V431" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M143 416V431" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="44" y="432" width="198" height="80" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="58" y="464" font-size="20" fill="#2f5be0" font-weight="750" text-anchor="start">4</text>
+<text x="88" y="458" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">ACTIVATE EXTERNAL</text>
+<text x="88" y="475" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">RESEARCH</text>
+<text x="88" y="500" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Layer 03</text>
+<path d="M254 184H268" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M254 184H268" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="270" y="100" width="222" height="432" rx="10" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="381" y="128" font-size="14" fill="#23796f" font-weight="750" text-anchor="middle">2 · CHECK &amp; COMPUTE</text>
+<rect x="282" y="144" width="198" height="80" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="296" y="176" font-size="20" fill="#23796f" font-weight="750" text-anchor="start">5</text>
+<text x="326" y="170" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">VALIDATE AND</text>
+<text x="326" y="187" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">CONSOLIDATE</text>
+<text x="326" y="212" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Layer 04</text>
+<path d="M381 224V239" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M381 224V239" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="282" y="240" width="198" height="80" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="296" y="272" font-size="20" fill="#23796f" font-weight="750" text-anchor="start">6</text>
+<text x="326" y="266" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">RUN QUANTITATIVE</text>
+<text x="326" y="283" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">ENGINE</text>
+<text x="326" y="308" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Layer 05</text>
+<path d="M492 184H506" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M492 184H506" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="508" y="100" width="222" height="432" rx="10" fill="#f2ecff" stroke="#6d38d6" stroke-width="1.5"/>
+<text x="619" y="128" font-size="14" fill="#6d38d6" font-weight="750" text-anchor="middle">3 · ANALYZE</text>
+<rect x="520" y="144" width="198" height="80" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="534" y="176" font-size="20" fill="#6d38d6" font-weight="750" text-anchor="start">7</text>
+<text x="564" y="170" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">ACTIVATE NINE</text>
+<text x="564" y="187" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">SPECIALISTS</text>
+<text x="564" y="212" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Layer 06</text>
+<path d="M619 224V239" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M619 224V239" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="520" y="240" width="198" height="80" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="534" y="272" font-size="20" fill="#6d38d6" font-weight="750" text-anchor="start">8</text>
+<text x="564" y="266" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">ACTIVATE THREE</text>
+<text x="564" y="283" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">MANAGERS</text>
+<text x="564" y="308" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Layer 07</text>
+<path d="M619 320V335" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M619 320V335" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="520" y="336" width="198" height="80" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="534" y="368" font-size="20" fill="#6d38d6" font-weight="750" text-anchor="start">9</text>
+<text x="564" y="362" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">ACTIVATE CEO</text>
+<text x="564" y="379" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">INTELLIGENCE</text>
+<text x="564" y="404" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Layer 08</text>
+<path d="M730 184H744" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M730 184H744" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="746" y="100" width="222" height="432" rx="10" fill="#fdf1e3" stroke="#b4610f" stroke-width="1.5"/>
+<text x="857" y="128" font-size="14" fill="#b4610f" font-weight="750" text-anchor="middle">4 · DECIDE &amp; KEEP</text>
+<rect x="758" y="144" width="198" height="80" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="772" y="176" font-size="20" fill="#b4610f" font-weight="750" text-anchor="start">10</text>
+<text x="802" y="170" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">VALIDATE FINAL</text>
+<text x="802" y="187" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">DECISION</text>
+<text x="802" y="212" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Layer 09</text>
+<path d="M857 224V239" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M857 224V239" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="758" y="240" width="198" height="80" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="772" y="272" font-size="20" fill="#b4610f" font-weight="750" text-anchor="start">11</text>
+<text x="802" y="266" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">GENERATE FIVE-</text>
+<text x="802" y="283" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">PAGE PDF</text>
+<text x="802" y="308" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Layer 10</text>
+<path d="M857 320V335" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M857 320V335" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="758" y="336" width="198" height="80" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="772" y="368" font-size="20" fill="#b4610f" font-weight="750" text-anchor="start">12</text>
+<text x="802" y="362" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">ARCHIVE SESSION</text>
+<text x="802" y="404" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Layer 10</text>
+</svg>

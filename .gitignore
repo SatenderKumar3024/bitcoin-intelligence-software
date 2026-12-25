@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# Secrets and private research must never be committed
+.env
+.env.*
+*.key
+*.pem
+/data/
+/runs/

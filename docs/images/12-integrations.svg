@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Ten integration groups feeding BIS</title><desc id="d">Ten data and computing integrations send live data into the validation firewall.</desc>
+<style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
+<rect x="1" y="1" width="998" height="558" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<text x="32" y="46" font-size="25" fill="#16203a" font-weight="750" text-anchor="start">Ten integration groups, one entrance</text>
+<text x="32" y="74" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">Every source enters through the same nine checks. None reaches an analyst directly.</text>
+<rect x="390" y="116" width="220" height="408" rx="10" fill="#182643" stroke="#182643" stroke-width="1.5"/>
+<rect x="480" y="206" width="40" height="40" rx="9" fill="#23796f" stroke="#23796f" stroke-width="1.5"/>
+<path d="M12 3l8 3v6c0 5-4 8-8 9c-4-1-8-4-8-9V6zM8.500 12l2.500 2.500l4.500-5" transform="translate(488.0 214.0) scale(1.0)" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="500" y="280" font-size="14" fill="#c3cce2" font-weight="600" text-anchor="middle">Layer 04</text>
+<text x="500" y="306" font-size="19" fill="#ffffff" font-weight="750" text-anchor="middle">Quality firewall</text>
+<text x="500" y="332" font-size="14" fill="#c3cce2" font-weight="400" text-anchor="middle">Nine checks</text>
+<text x="500" y="402" font-size="13" fill="#ffd089" font-weight="600" text-anchor="middle">MotherDuck: pending</text>
+<text x="500" y="424" font-size="13" fill="#ffd089" font-weight="600" text-anchor="middle">CoinGlass: optional</text>
+<rect x="32" y="104" width="290" height="74" rx="10" fill="#ffffff" stroke="#23796f" stroke-width="1.5"/>
+<text x="46" y="131" font-size="15" fill="#23796f" font-weight="700" text-anchor="start">1. Python, DuckDB, Parquet</text>
+<text x="46" y="151" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Mathematical computation and analytical</text>
+<text x="46" y="167" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">storage</text>
+<path d="M322 141H388" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M322 141H388" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="2.4s" begin="-2.40s" repeatCount="indefinite" path="M322 141H388"/></circle>
+<rect x="32" y="190" width="290" height="74" rx="10" fill="#ffffff" stroke="#6d38d6" stroke-width="1.5"/>
+<text x="46" y="217" font-size="15" fill="#6d38d6" font-weight="700" text-anchor="start">2. Deribit API</text>
+<text x="46" y="237" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Options chains, DVOL, implied volatility,</text>
+<text x="46" y="253" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">funding</text>
+<path d="M322 227H388" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M322 227H388" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="2.4s" begin="-2.16s" repeatCount="indefinite" path="M322 227H388"/></circle>
+<rect x="32" y="276" width="290" height="74" rx="10" fill="#ffffff" stroke="#6d38d6" stroke-width="1.5"/>
+<text x="46" y="303" font-size="15" fill="#6d38d6" font-weight="700" text-anchor="start">3. OKX and Gate APIs</text>
+<text x="46" y="323" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Funding, liquidations, order books, taker</text>
+<text x="46" y="339" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">trades</text>
+<path d="M322 313H388" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M322 313H388" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="2.4s" begin="-1.92s" repeatCount="indefinite" path="M322 313H388"/></circle>
+<rect x="32" y="362" width="290" height="74" rx="10" fill="#ffffff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="46" y="389" font-size="15" fill="#2f5be0" font-weight="700" text-anchor="start">4. FRED</text>
+<text x="46" y="409" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Federal Reserve and macroeconomic data</text>
+<path d="M322 399H388" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M322 399H388" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="2.4s" begin="-1.68s" repeatCount="indefinite" path="M322 399H388"/></circle>
+<rect x="32" y="448" width="290" height="74" rx="10" fill="#ffffff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="46" y="475" font-size="15" fill="#2f5be0" font-weight="700" text-anchor="start">5. TradingView MCP</text>
+<text x="46" y="495" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Prices, technical structure, watchlists</text>
+<path d="M322 485H388" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M322 485H388" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="2.4s" begin="-1.44s" repeatCount="indefinite" path="M322 485H388"/></circle>
+<rect x="678" y="104" width="290" height="74" rx="10" fill="#ffffff" stroke="#23796f" stroke-width="1.5"/>
+<text x="692" y="131" font-size="15" fill="#23796f" font-weight="700" text-anchor="start">6. DefiLlama API</text>
+<text x="692" y="151" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Stablecoin supply and liquidity</text>
+<path d="M678 141H612" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M678 141H612" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="2.4s" begin="-1.20s" repeatCount="indefinite" path="M678 141H612"/></circle>
+<rect x="678" y="190" width="290" height="74" rx="10" fill="#ffffff" stroke="#b4610f" stroke-width="1.5"/>
+<text x="692" y="217" font-size="15" fill="#b4610f" font-weight="700" text-anchor="start">7. Coin Metrics API</text>
+<text x="692" y="237" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Blockchain and exchange capital flows</text>
+<path d="M678 227H612" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M678 227H612" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="2.4s" begin="-0.96s" repeatCount="indefinite" path="M678 227H612"/></circle>
+<rect x="678" y="276" width="290" height="74" rx="10" fill="#ffffff" stroke="#6d38d6" stroke-width="1.5"/>
+<text x="692" y="303" font-size="15" fill="#6d38d6" font-weight="700" text-anchor="start">8. CoinGecko API</text>
+<text x="692" y="323" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Cross-exchange cryptocurrency metrics</text>
+<path d="M678 313H612" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M678 313H612" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="2.4s" begin="-0.72s" repeatCount="indefinite" path="M678 313H612"/></circle>
+<rect x="678" y="362" width="290" height="74" rx="10" fill="#ffffff" stroke="#4a5670" stroke-width="1.5"/>
+<text x="692" y="389" font-size="15" fill="#4a5670" font-weight="700" text-anchor="start">9. Exa</text>
+<text x="692" y="409" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Independent financial research</text>
+<path d="M678 399H612" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M678 399H612" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="2.4s" begin="-0.48s" repeatCount="indefinite" path="M678 399H612"/></circle>
+<rect x="678" y="448" width="290" height="74" rx="10" fill="#ffffff" stroke="#4a5670" stroke-width="1.5"/>
+<text x="692" y="475" font-size="15" fill="#4a5670" font-weight="700" text-anchor="start">10. Bigdata.com</text>
+<text x="692" y="495" font-size="12" fill="#56607a" font-weight="400" text-anchor="start">Institutional financial news and events</text>
+<path d="M678 485H612" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M678 485H612" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="2.4s" begin="-0.24s" repeatCount="indefinite" path="M678 485H612"/></circle>
+</svg>

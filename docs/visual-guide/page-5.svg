@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">After the decision</title><desc id="d">A forecast is archived, its outcome observed, scored and used for calibration. Below, ten remaining steps in four phases.</desc>
+<style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
+<rect x="1" y="1" width="998" height="698" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<rect x="1" y="1" width="998" height="82" rx="16" fill="#182643" stroke="#182643" stroke-width="1.5"/>
+<text x="32" y="38" font-size="24" fill="#ffffff" font-weight="750" text-anchor="start">After the decision</text>
+<text x="32" y="64" font-size="14" fill="#c3cce2" font-weight="400" text-anchor="start">How a forecast becomes evidence, and what is left to build.</text>
+<text x="968" y="38" font-size="14" fill="#ffd089" font-weight="700" text-anchor="end">Page 5 of 5</text>
+<text x="968" y="64" font-size="13" fill="#c3cce2" font-weight="400" text-anchor="end">Satender Kumar</text>
+<text x="500" y="684" font-size="12" fill="#56607a" font-weight="400" text-anchor="middle">Bitcoin Intelligence Software · Made-up data · Not financial advice</text>
+<rect x="32" y="108" width="172" height="162" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="46" y="140" font-size="17" fill="#2f5be0" font-weight="750" text-anchor="start">1. Save</text>
+<text x="46" y="170" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Archive the forecast</text>
+<text x="46" y="190" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">before the outcome</text>
+<text x="46" y="210" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">is known</text>
+<path d="M204 189H221" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M204 189H221" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="223" y="108" width="172" height="162" rx="10" fill="#eef1f6" stroke="#4a5670" stroke-width="1.5"/>
+<text x="237" y="140" font-size="17" fill="#4a5670" font-weight="750" text-anchor="start">2. Wait</text>
+<text x="237" y="170" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">See which barrier is</text>
+<text x="237" y="190" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">reached first, or</text>
+<text x="237" y="210" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">the time runs out</text>
+<path d="M395 189H412" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M395 189H412" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="414" y="108" width="172" height="162" rx="10" fill="#f2ecff" stroke="#6d38d6" stroke-width="1.5"/>
+<text x="428" y="140" font-size="17" fill="#6d38d6" font-weight="750" text-anchor="start">3. Score</text>
+<text x="428" y="170" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Compare the forecast</text>
+<text x="428" y="190" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">with reality using</text>
+<text x="428" y="210" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">the Brier score</text>
+<path d="M586 189H603" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M586 189H603" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="605" y="108" width="172" height="162" rx="10" fill="#fdf1e3" stroke="#b4610f" stroke-width="1.5"/>
+<text x="619" y="140" font-size="17" fill="#b4610f" font-weight="750" text-anchor="start">4. Calibrate</text>
+<text x="619" y="170" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Do 60% forecasts</text>
+<text x="619" y="190" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">come true about 60%</text>
+<text x="619" y="210" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">of the time?</text>
+<path d="M777 189H794" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M777 189H794" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="796" y="108" width="172" height="162" rx="10" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="810" y="140" font-size="17" fill="#23796f" font-weight="750" text-anchor="start">5. Improve</text>
+<text x="810" y="170" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">Change the model</text>
+<text x="810" y="190" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">only if it also wins</text>
+<text x="810" y="210" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">on unseen data</text>
+<path d="M882 270V296H118V272" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M882 270V296H118V272" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="6s" begin="-6.00s" repeatCount="indefinite" path="M882 270V296H118V272"/></circle>
+<text x="500" y="320" font-size="14" fill="#56607a" font-weight="600" text-anchor="middle">Repeat for every session, including STAND ASIDE</text>
+<text x="32" y="364" font-size="18" fill="#16203a" font-weight="750" text-anchor="start">What is left before BIS can run for real</text>
+<rect x="32" y="380" width="222" height="34" rx="10" fill="#2f5be0" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="143" y="403" font-size="15" fill="#ffffff" font-weight="750" text-anchor="middle">Foundation</text>
+<path d="M254 397H268" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M254 397H268" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="32" y="424" width="222" height="56" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="44" y="448" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="start">1</text>
+<text x="70" y="448" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">Connect and validate</text>
+<text x="70" y="465" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">MotherDuck</text>
+<rect x="32" y="488" width="222" height="56" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="44" y="512" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="start">2</text>
+<text x="70" y="512" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">Finalize indicator and</text>
+<text x="70" y="529" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">registry checks</text>
+<rect x="32" y="552" width="222" height="56" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="44" y="576" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="start">3</text>
+<text x="70" y="576" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">Create the BIS master</text>
+<text x="70" y="593" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">instructions</text>
+<rect x="270" y="380" width="222" height="34" rx="10" fill="#23796f" stroke="#23796f" stroke-width="1.5"/>
+<text x="381" y="403" font-size="15" fill="#ffffff" font-weight="750" text-anchor="middle">Engine</text>
+<path d="M492 397H506" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M492 397H506" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="270" y="424" width="222" height="56" rx="10" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="282" y="448" font-size="15" fill="#23796f" font-weight="750" text-anchor="start">4</text>
+<text x="308" y="448" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">Implement connector</text>
+<text x="308" y="465" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">routing</text>
+<rect x="270" y="488" width="222" height="56" rx="10" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="282" y="512" font-size="15" fill="#23796f" font-weight="750" text-anchor="start">5</text>
+<text x="308" y="512" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">Implement the</text>
+<text x="308" y="529" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">quantitative engine</text>
+<rect x="508" y="380" width="222" height="34" rx="10" fill="#6d38d6" stroke="#6d38d6" stroke-width="1.5"/>
+<text x="619" y="403" font-size="15" fill="#ffffff" font-weight="750" text-anchor="middle">Intelligence</text>
+<path d="M730 397H744" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M730 397H744" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="508" y="424" width="222" height="56" rx="10" fill="#f2ecff" stroke="#6d38d6" stroke-width="1.5"/>
+<text x="520" y="448" font-size="15" fill="#6d38d6" font-weight="750" text-anchor="start">6</text>
+<text x="546" y="448" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">Configure nine</text>
+<text x="546" y="465" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">specialist analysts</text>
+<rect x="508" y="488" width="222" height="56" rx="10" fill="#f2ecff" stroke="#6d38d6" stroke-width="1.5"/>
+<text x="520" y="512" font-size="15" fill="#6d38d6" font-weight="750" text-anchor="start">7</text>
+<text x="546" y="512" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">Configure three managers</text>
+<rect x="508" y="552" width="222" height="56" rx="10" fill="#f2ecff" stroke="#6d38d6" stroke-width="1.5"/>
+<text x="520" y="576" font-size="15" fill="#6d38d6" font-weight="750" text-anchor="start">8</text>
+<text x="546" y="576" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">Configure CEO</text>
+<text x="546" y="593" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">intelligence</text>
+<rect x="746" y="380" width="222" height="34" rx="10" fill="#b4610f" stroke="#b4610f" stroke-width="1.5"/>
+<text x="857" y="403" font-size="15" fill="#ffffff" font-weight="750" text-anchor="middle">Proof</text>
+<rect x="746" y="424" width="222" height="56" rx="10" fill="#fdf1e3" stroke="#b4610f" stroke-width="1.5"/>
+<text x="758" y="448" font-size="15" fill="#b4610f" font-weight="750" text-anchor="start">9</text>
+<text x="784" y="448" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">Validate historical</text>
+<text x="784" y="465" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">forecasting</text>
+<rect x="746" y="488" width="222" height="56" rx="10" fill="#fdf1e3" stroke="#b4610f" stroke-width="1.5"/>
+<text x="758" y="512" font-size="15" fill="#b4610f" font-weight="750" text-anchor="start">10</text>
+<text x="784" y="512" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">Begin controlled</text>
+<text x="784" y="529" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">research sessions</text>
+<text x="500" y="650" font-size="16" fill="#b4610f" font-weight="750" text-anchor="middle">Step 9 is the key: it can unlock Gate 6.</text>
+</svg>

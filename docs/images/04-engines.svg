@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Eight engines and the triple-barrier outcome</title><desc id="d">Eight quantitative engines, and a chart showing three illustrative price paths ending bullish, bearish or neutral.</desc>
+<style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
+<rect x="1" y="1" width="998" height="598" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<text x="32" y="46" font-size="25" fill="#16203a" font-weight="750" text-anchor="start">Eight engines, one set of numbers</text>
+<text x="32" y="74" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">Python calculates everything once. Analysts interpret; they do not recalculate.</text>
+<rect x="32" y="98" width="225" height="92" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<rect x="32" y="98" width="6" height="92" rx="3" fill="#23796f" stroke="#23796f" stroke-width="1.5"/>
+<text x="52" y="127" font-size="15" fill="#23796f" font-weight="700" text-anchor="start">1. Statistical</text>
+<text x="52" y="150" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Returns, Z-scores,</text>
+<text x="52" y="168" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">correlations, distributions</text>
+<rect x="269" y="98" width="225" height="92" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<rect x="269" y="98" width="6" height="92" rx="3" fill="#2f5be0" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="289" y="127" font-size="15" fill="#2f5be0" font-weight="700" text-anchor="start">2. Volatility</text>
+<text x="289" y="150" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">ATR, EWMA, GARCH, volatility</text>
+<text x="289" y="168" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">regimes</text>
+<rect x="506" y="98" width="225" height="92" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<rect x="506" y="98" width="6" height="92" rx="3" fill="#6d38d6" stroke="#6d38d6" stroke-width="1.5"/>
+<text x="526" y="127" font-size="15" fill="#6d38d6" font-weight="700" text-anchor="start">3. Derivatives</text>
+<text x="526" y="150" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Funding, basis, open</text>
+<text x="526" y="168" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">interest, options skew</text>
+<rect x="743" y="98" width="225" height="92" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<rect x="743" y="98" width="6" height="92" rx="3" fill="#b4610f" stroke="#b4610f" stroke-width="1.5"/>
+<text x="763" y="127" font-size="15" fill="#b4610f" font-weight="700" text-anchor="start">4. Microstructure</text>
+<text x="763" y="150" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Order imbalance, CVD, depth,</text>
+<text x="763" y="168" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">taker volume</text>
+<rect x="32" y="202" width="225" height="92" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<rect x="32" y="202" width="6" height="92" rx="3" fill="#23796f" stroke="#23796f" stroke-width="1.5"/>
+<text x="52" y="231" font-size="15" fill="#23796f" font-weight="700" text-anchor="start">5. Regime Detection</text>
+<text x="52" y="254" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Trending, ranging, high or</text>
+<text x="52" y="272" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">low volatility</text>
+<rect x="269" y="202" width="225" height="92" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<rect x="269" y="202" width="6" height="92" rx="3" fill="#2f5be0" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="289" y="231" font-size="15" fill="#2f5be0" font-weight="700" text-anchor="start">6. Probability</text>
+<text x="289" y="254" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Bayesian, logistic,</text>
+<text x="289" y="272" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">calibrated classification</text>
+<rect x="506" y="202" width="225" height="92" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<rect x="506" y="202" width="6" height="92" rx="3" fill="#6d38d6" stroke="#6d38d6" stroke-width="1.5"/>
+<text x="526" y="231" font-size="15" fill="#6d38d6" font-weight="700" text-anchor="start">7. Simulation</text>
+<text x="526" y="254" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Monte Carlo, bootstrap,</text>
+<text x="526" y="272" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">scenario analysis</text>
+<rect x="743" y="202" width="225" height="92" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<rect x="743" y="202" width="6" height="92" rx="3" fill="#b4610f" stroke="#b4610f" stroke-width="1.5"/>
+<text x="763" y="231" font-size="15" fill="#b4610f" font-weight="700" text-anchor="start">8. Model Validation</text>
+<text x="763" y="254" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Walk-forward, Brier score,</text>
+<text x="763" y="272" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">calibration</text>
+<rect x="32" y="318" width="936" height="254" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
+<text x="52" y="346" font-size="16" fill="#16203a" font-weight="700" text-anchor="start">What a forecast must define: which line is reached first?</text>
+<path d="M170 384H760" fill="none" stroke="#23803d" stroke-width="1.8" stroke-dasharray="6 5"/>
+<path d="M170 534H760" fill="none" stroke="#bd2c2c" stroke-width="1.8" stroke-dasharray="6 5"/>
+<path d="M760 368V550" fill="none" stroke="#4a5670" stroke-width="1.8" stroke-dasharray="6 5"/>
+<text x="158" y="389" font-size="13" fill="#23803d" font-weight="650" text-anchor="end">Upper barrier</text>
+<text x="158" y="539" font-size="13" fill="#bd2c2c" font-weight="650" text-anchor="end">Lower barrier</text>
+<text x="158" y="464" font-size="13" fill="#56607a" font-weight="400" text-anchor="end">Start</text>
+<text x="760" y="565" font-size="13" fill="#4a5670" font-weight="650" text-anchor="middle">Expiry</text>
+<polyline points="170,460 230,444 280,466 340,424 400,436 460,400 500,384" fill="none" stroke="#23803d" stroke-width="2.6" stroke-linejoin="round"/>
+<circle cx="500" cy="384" r="6" fill="#23803d"/>
+<circle class="pulse" r="5" fill="#23803d"><animateMotion dur="5s" begin="-5.00s" repeatCount="indefinite" path="M170,460L230,444L280,466L340,424L400,436L460,400L500,384"/></circle>
+<polyline points="170,460 220,474 290,458 350,496 420,484 490,518 560,534" fill="none" stroke="#bd2c2c" stroke-width="2.6" stroke-linejoin="round"/>
+<circle cx="560" cy="534" r="6" fill="#bd2c2c"/>
+<circle class="pulse" r="5" fill="#bd2c2c"><animateMotion dur="5s" begin="-5.00s" repeatCount="indefinite" path="M170,460L220,474L290,458L350,496L420,484L490,518L560,534"/></circle>
+<polyline points="170,460 250,470 330,450 420,466 510,444 600,464 690,450 760,458" fill="none" stroke="#4a5670" stroke-width="2.6" stroke-linejoin="round"/>
+<circle cx="760" cy="458" r="6" fill="#4a5670"/>
+<circle class="pulse" r="5" fill="#4a5670"><animateMotion dur="5s" begin="-5.00s" repeatCount="indefinite" path="M170,460L250,470L330,450L420,466L510,444L600,464L690,450L760,458"/></circle>
+<text x="786" y="389" font-size="16" fill="#23803d" font-weight="700" text-anchor="start">Bullish</text>
+<text x="786" y="463" font-size="16" fill="#4a5670" font-weight="700" text-anchor="start">Neutral</text>
+<text x="786" y="539" font-size="16" fill="#bd2c2c" font-weight="700" text-anchor="start">Bearish</text>
+<text x="948" y="346" font-size="13" fill="#56607a" font-weight="400" text-anchor="end">Illustrative paths, not a forecast</text>
+</svg>

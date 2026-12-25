@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">The eight gates</title><desc id="d">Seven gates pass and Gate 6 fails because no calibrated model exists. The final decision is stand aside.</desc>
+<style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
+<rect x="1" y="1" width="998" height="698" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<rect x="1" y="1" width="998" height="82" rx="16" fill="#182643" stroke="#182643" stroke-width="1.5"/>
+<text x="32" y="38" font-size="24" fill="#ffffff" font-weight="750" text-anchor="start">The eight gates</text>
+<text x="32" y="64" font-size="14" fill="#c3cce2" font-weight="400" text-anchor="start">The same proposal meets eight checks. One failure is enough to stop it.</text>
+<text x="968" y="38" font-size="14" fill="#ffd089" font-weight="700" text-anchor="end">Page 4 of 5</text>
+<text x="968" y="64" font-size="13" fill="#c3cce2" font-weight="400" text-anchor="end">Satender Kumar</text>
+<text x="500" y="684" font-size="12" fill="#56607a" font-weight="400" text-anchor="middle">Bitcoin Intelligence Software · Made-up data · Not financial advice</text>
+<rect x="350" y="100" width="300" height="48" rx="10" fill="#312e81" stroke="#312e81" stroke-width="1.5"/>
+<text x="500" y="130" font-size="17" fill="#ffffff" font-weight="750" text-anchor="middle">Proposal: BUY</text>
+<path d="M500 148V168" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M500 148V168" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="32" y="170" width="222" height="152" rx="10" fill="#e7f5ea" stroke="#23803d" stroke-width="1.5"/>
+<text x="48" y="200" font-size="15" fill="#16203a" font-weight="750" text-anchor="start">1. Data Integrity</text>
+<text x="48" y="225" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Are the instruments,</text>
+<text x="48" y="243" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">metrics and units correct?</text>
+<rect x="48" y="286" width="60" height="24" rx="12" fill="#e7f5ea" stroke="#23803d" stroke-width="1"/>
+<text x="78.0" y="303" font-size="12" fill="#23803d" font-weight="700" text-anchor="middle">PASS</text>
+<path d="M254 246H268" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M254 246H268" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="270" y="170" width="222" height="152" rx="10" fill="#e7f5ea" stroke="#23803d" stroke-width="1.5"/>
+<text x="286" y="200" font-size="15" fill="#16203a" font-weight="750" text-anchor="start">2. Freshness</text>
+<text x="286" y="225" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Is the data current, or</text>
+<text x="286" y="243" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">correctly labelled as a</text>
+<text x="286" y="261" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">last observation?</text>
+<rect x="286" y="286" width="60" height="24" rx="12" fill="#e7f5ea" stroke="#23803d" stroke-width="1"/>
+<text x="316.0" y="303" font-size="12" fill="#23803d" font-weight="700" text-anchor="middle">PASS</text>
+<path d="M492 246H506" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M492 246H506" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="508" y="170" width="222" height="152" rx="10" fill="#e7f5ea" stroke="#23803d" stroke-width="1.5"/>
+<text x="524" y="200" font-size="15" fill="#16203a" font-weight="750" text-anchor="start">3. Mathematical</text>
+<text x="524" y="225" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Are the calculations and</text>
+<text x="524" y="243" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">model inputs verified?</text>
+<rect x="524" y="286" width="60" height="24" rx="12" fill="#e7f5ea" stroke="#23803d" stroke-width="1"/>
+<text x="554.0" y="303" font-size="12" fill="#23803d" font-weight="700" text-anchor="middle">PASS</text>
+<path d="M730 246H744" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M730 246H744" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="746" y="170" width="222" height="152" rx="10" fill="#e7f5ea" stroke="#23803d" stroke-width="1.5"/>
+<text x="762" y="200" font-size="15" fill="#16203a" font-weight="750" text-anchor="start">4. Independence</text>
+<text x="762" y="225" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Is the analyst evidence</text>
+<text x="762" y="243" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">free of duplication and</text>
+<text x="762" y="261" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">contamination?</text>
+<rect x="762" y="286" width="60" height="24" rx="12" fill="#e7f5ea" stroke="#23803d" stroke-width="1"/>
+<text x="792.0" y="303" font-size="12" fill="#23803d" font-weight="700" text-anchor="middle">PASS</text>
+<rect x="32" y="342" width="222" height="152" rx="10" fill="#e7f5ea" stroke="#23803d" stroke-width="1.5"/>
+<text x="48" y="372" font-size="15" fill="#16203a" font-weight="750" text-anchor="start">5. Contradiction</text>
+<text x="48" y="397" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Are material conflicts</text>
+<text x="48" y="415" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">resolved or disclosed?</text>
+<rect x="48" y="458" width="60" height="24" rx="12" fill="#e7f5ea" stroke="#23803d" stroke-width="1"/>
+<text x="78.0" y="475" font-size="12" fill="#23803d" font-weight="700" text-anchor="middle">PASS</text>
+<path d="M254 418H268" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M254 418H268" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="270" y="342" width="222" height="152" rx="10" fill="#fdecec" stroke="#bd2c2c" stroke-width="3.5"/>
+<text x="286" y="372" font-size="15" fill="#16203a" font-weight="750" text-anchor="start">6. Probability</text>
+<text x="286" y="397" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Is the forecast method</text>
+<text x="286" y="415" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">validated and calibrated?</text>
+<rect x="286" y="458" width="60" height="24" rx="12" fill="#fdecec" stroke="#bd2c2c" stroke-width="1"/>
+<text x="316.0" y="475" font-size="12" fill="#bd2c2c" font-weight="700" text-anchor="middle">FAIL</text>
+<path d="M492 418H506" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M492 418H506" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="508" y="342" width="222" height="152" rx="10" fill="#e7f5ea" stroke="#23803d" stroke-width="1.5"/>
+<text x="524" y="372" font-size="15" fill="#16203a" font-weight="750" text-anchor="start">7. Technical</text>
+<text x="524" y="397" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Are entry, invalidation and</text>
+<text x="524" y="415" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">target defined?</text>
+<rect x="524" y="458" width="60" height="24" rx="12" fill="#e7f5ea" stroke="#23803d" stroke-width="1"/>
+<text x="554.0" y="475" font-size="12" fill="#23803d" font-weight="700" text-anchor="middle">PASS</text>
+<path d="M730 418H744" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M730 418H744" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="746" y="342" width="222" height="152" rx="10" fill="#e7f5ea" stroke="#23803d" stroke-width="1.5"/>
+<text x="762" y="372" font-size="15" fill="#16203a" font-weight="750" text-anchor="start">8. Report Consistency</text>
+<text x="762" y="397" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Do the conclusions match</text>
+<text x="762" y="415" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">the evidence?</text>
+<rect x="762" y="458" width="60" height="24" rx="12" fill="#e7f5ea" stroke="#23803d" stroke-width="1"/>
+<text x="792.0" y="475" font-size="12" fill="#23803d" font-weight="700" text-anchor="middle">PASS</text>
+<path d="M857 322V332H143V340" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M857 322V332H143V340" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<path d="M381 494V534" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M381 494V534" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="32" y="536" width="936" height="116" rx="10" fill="#4a5670" stroke="#4a5670" stroke-width="1.5"/>
+<text x="500" y="578" font-size="28" fill="#ffffff" font-weight="750" text-anchor="middle">STAND ASIDE</text>
+<text x="500" y="608" font-size="16" fill="#ffffff" font-weight="500" text-anchor="middle">No calibrated probability model exists, so Gate 6 fails.</text>
+<text x="500" y="633" font-size="15" fill="#dfe4ee" font-weight="400" text-anchor="middle">Eight bullish analysts cannot overrule it.</text>
+</svg>

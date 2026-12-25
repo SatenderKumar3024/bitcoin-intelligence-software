@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 830" width="1000" height="830" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">The 80 BIS instruments</title><desc id="d">Six Master 60 groups of ten and three Macro 20 groups. A dot marks the Core 20.</desc>
+<style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
+<rect x="1" y="1" width="998" height="828" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<text x="32" y="46" font-size="25" fill="#16203a" font-weight="750" text-anchor="start">80 instruments in nine groups</text>
+<text x="32" y="74" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">An orange dot marks the Core 20, the quick daily scan. Full names are in the table below.</text>
+<rect x="32" y="98" width="300" height="236" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="46" y="124" font-size="14" fill="#2f5be0" font-weight="750" text-anchor="start">Bitcoin spot and price discovery</text>
+<text x="318" y="124" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="end">10</text>
+<circle cx="50" cy="141" r="4" fill="#e08a1e"/>
+<text x="62" y="145" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">COINBASE:BTCUSD</text>
+<circle cx="50" cy="160" r="4" fill="#e08a1e"/>
+<text x="62" y="164" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BINANCE:BTCUSDT</text>
+<text x="62" y="183" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BITSTAMP:BTCUSD</text>
+<circle cx="50" cy="198" r="4" fill="#e08a1e"/>
+<text x="62" y="202" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">KRAKEN:BTCUSD</text>
+<text x="62" y="221" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">OKX:BTCUSDT</text>
+<text x="62" y="240" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BYBIT:BTCUSDT</text>
+<text x="62" y="259" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BITFINEX:BTCUSD</text>
+<text x="62" y="278" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BITGET:BTCUSDT</text>
+<text x="62" y="297" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BINANCE:BTCUSDC</text>
+<text x="62" y="316" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTO:BTCUSD</text>
+<rect x="350" y="98" width="300" height="236" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="364" y="124" font-size="14" fill="#2f5be0" font-weight="750" text-anchor="start">Futures and derivatives</text>
+<text x="636" y="124" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="end">10</text>
+<circle cx="368" cy="141" r="4" fill="#e08a1e"/>
+<text x="380" y="145" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BINANCE:BTCUSDT.P</text>
+<circle cx="368" cy="160" r="4" fill="#e08a1e"/>
+<text x="380" y="164" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BYBIT:BTCUSDT.P</text>
+<circle cx="368" cy="179" r="4" fill="#e08a1e"/>
+<text x="380" y="183" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">OKX:BTCUSDT.P</text>
+<circle cx="368" cy="198" r="4" fill="#e08a1e"/>
+<text x="380" y="202" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BINANCE:BTCUSD.P</text>
+<circle cx="368" cy="217" r="4" fill="#e08a1e"/>
+<text x="380" y="221" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">DERIBIT:BTCUSD.P</text>
+<text x="380" y="240" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BITGET:BTCUSDT.P</text>
+<text x="380" y="259" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">HTX:BTCUSDT.P</text>
+<text x="380" y="278" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BYBIT:BTCUSD.P</text>
+<text x="380" y="297" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">GATE:BTCUSDT.P</text>
+<text x="380" y="316" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">KUCOIN:BTCUSDT.P</text>
+<rect x="668" y="98" width="300" height="236" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="682" y="124" font-size="14" fill="#2f5be0" font-weight="750" text-anchor="start">Volatility and positioning</text>
+<text x="954" y="124" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="end">10</text>
+<text x="698" y="145" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BITFINEX:BVIVUST.P</text>
+<text x="698" y="164" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BITFINEX:EVIVUST.P</text>
+<text x="698" y="183" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BITFINEX:BTCUSDLONGS</text>
+<text x="698" y="202" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BITFINEX:BTCUSDSHORTS</text>
+<text x="698" y="221" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BITFINEX:ETHUSDLONGS</text>
+<text x="698" y="240" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BITFINEX:ETHUSDSHORTS</text>
+<text x="698" y="259" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">MEXC:BTCUSDT.P</text>
+<text x="698" y="278" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">KRAKEN:BTCUSD.PM</text>
+<text x="698" y="297" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BINANCE:ETHUSDT.P</text>
+<text x="698" y="316" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">DERIBIT:ETHUSD.P</text>
+<rect x="32" y="346" width="300" height="236" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="46" y="372" font-size="14" fill="#2f5be0" font-weight="750" text-anchor="start">Crypto capital and breadth</text>
+<text x="318" y="372" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="end">10</text>
+<circle cx="50" cy="389" r="4" fill="#e08a1e"/>
+<text x="62" y="393" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:TOTAL</text>
+<text x="62" y="412" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:TOTAL2</text>
+<text x="62" y="431" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:TOTAL3</text>
+<text x="62" y="450" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:TOTALES</text>
+<circle cx="50" cy="465" r="4" fill="#e08a1e"/>
+<text x="62" y="469" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:TOTAL2ES</text>
+<circle cx="50" cy="484" r="4" fill="#e08a1e"/>
+<text x="62" y="488" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:TOTAL3ES</text>
+<circle cx="50" cy="503" r="4" fill="#e08a1e"/>
+<text x="62" y="507" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:BTC.D</text>
+<text x="62" y="526" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:ETH.D</text>
+<text x="62" y="545" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:OTHERS</text>
+<text x="62" y="564" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:TOTAL3ESBTC</text>
+<rect x="350" y="346" width="300" height="236" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="364" y="372" font-size="14" fill="#2f5be0" font-weight="750" text-anchor="start">Stablecoins and liquidity</text>
+<text x="636" y="372" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="end">10</text>
+<circle cx="368" cy="389" r="4" fill="#e08a1e"/>
+<text x="380" y="393" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:STABLE.C</text>
+<text x="380" y="412" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:FIATSTABLE.C</text>
+<text x="380" y="431" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:STABLE.C.D</text>
+<text x="380" y="450" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:USDT</text>
+<text x="380" y="469" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:USDC</text>
+<circle cx="368" cy="484" r="4" fill="#e08a1e"/>
+<text x="380" y="488" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:USDT.D</text>
+<circle cx="368" cy="503" r="4" fill="#e08a1e"/>
+<text x="380" y="507" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:USDC.D</text>
+<text x="380" y="526" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:DAI</text>
+<circle cx="368" cy="541" r="4" fill="#e08a1e"/>
+<text x="380" y="545" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">KRAKEN:USDTUSD</text>
+<text x="380" y="564" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">KRAKEN:USDCUSD</text>
+<rect x="668" y="346" width="300" height="236" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="682" y="372" font-size="14" fill="#2f5be0" font-weight="750" text-anchor="start">Relative strength and risk</text>
+<text x="954" y="372" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="end">10</text>
+<circle cx="686" cy="389" r="4" fill="#e08a1e"/>
+<text x="698" y="393" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BINANCE:ETHUSDT</text>
+<circle cx="686" cy="408" r="4" fill="#e08a1e"/>
+<text x="698" y="412" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BINANCE:SOLUSDT</text>
+<text x="698" y="431" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BINANCE:BNBUSDT</text>
+<text x="698" y="450" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BINANCE:XRPUSDT</text>
+<text x="698" y="469" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BINANCE:DOGEUSDT</text>
+<circle cx="686" cy="484" r="4" fill="#e08a1e"/>
+<text x="698" y="488" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BINANCE:ETHBTC</text>
+<circle cx="686" cy="503" r="4" fill="#e08a1e"/>
+<text x="698" y="507" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">BINANCE:SOLBTC</text>
+<text x="698" y="526" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:LAYER1.C</text>
+<text x="698" y="545" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:TOTALDEFI</text>
+<text x="698" y="564" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CRYPTOCAP:MEME.C</text>
+<rect x="32" y="594" width="300" height="212" rx="10" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="46" y="620" font-size="14" fill="#23796f" font-weight="750" text-anchor="start">Monetary liquidity</text>
+<text x="318" y="620" font-size="15" fill="#23796f" font-weight="750" text-anchor="end">9</text>
+<text x="62" y="641" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">TVC:DXY</text>
+<text x="62" y="660" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">TVC:US10Y</text>
+<text x="62" y="679" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">TVC:US02Y</text>
+<text x="62" y="698" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">FRED:DFII10</text>
+<text x="62" y="717" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">FRED:WALCL</text>
+<text x="62" y="736" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">FRED:WTREGEN</text>
+<text x="62" y="755" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">FRED:RRPONTSYD</text>
+<text x="62" y="774" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">FRED:M2SL</text>
+<text x="62" y="793" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">FRED:SOFR</text>
+<rect x="350" y="594" width="300" height="212" rx="10" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="364" y="620" font-size="14" fill="#23796f" font-weight="750" text-anchor="start">Cross-asset risk</text>
+<text x="636" y="620" font-size="15" fill="#23796f" font-weight="750" text-anchor="end">7</text>
+<text x="380" y="641" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CME_MINI:NQ1!</text>
+<text x="380" y="660" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CME_MINI:ES1!</text>
+<text x="380" y="679" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CBOE:VIX</text>
+<text x="380" y="698" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">TVC:MOVE</text>
+<text x="380" y="717" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">OANDA:XAUUSD</text>
+<text x="380" y="736" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">AMEX:HYG</text>
+<text x="380" y="755" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">NASDAQ:TLT</text>
+<rect x="668" y="594" width="300" height="212" rx="10" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="682" y="620" font-size="14" fill="#23796f" font-weight="750" text-anchor="start">Institutional Bitcoin</text>
+<text x="954" y="620" font-size="15" fill="#23796f" font-weight="750" text-anchor="end">4</text>
+<text x="698" y="641" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">CME:BTC1!</text>
+<text x="698" y="660" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">NASDAQ:IBIT</text>
+<text x="698" y="679" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">NASDAQ:MSTR</text>
+<text x="698" y="698" font-size="13" fill="#16203a" font-weight="500" text-anchor="start">NASDAQ:COIN</text>
+</svg>
