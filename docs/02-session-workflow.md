@@ -6,7 +6,15 @@
 
 **Source files:** [System layers](source/01-system-layers.md)
 
-You drive a session with twelve commands. They are part of the design: today they run only in the [offline walkthrough](../README.md#see-it-work-in-one-minute).
+V1.0 has **three stages**, and only Satender Kumar can unlock each one. The walkthrough splits them into twelve small commands so that every step is visible. They run today only in the [offline walkthrough](../README.md#see-it-work-in-one-minute).
+
+| Stage | Commands | What becomes possible |
+|---|---|---|
+| 01 Initialization & Manual Research | 1 to 3 | Your own research is stored in Repository A |
+| 02 Independent Research & Computing | 4 to 6 | Outside research, validation and all calculations |
+| 03 Institutional Intelligence & Decision | 7 to 12 | Analysts, managers, decision and report |
+
+Text inside a file can never unlock a stage, even if it says "activate". BIS-07 also defines 23 workflow steps, T00 to T22. They will be added when that module is supplied.
 
 | # | Command | Layer | Result |
 |---:|---|---:|---|
@@ -20,7 +28,7 @@ You drive a session with twelve commands. They are part of the design: today the
 | 8 | `ACTIVATE THREE MANAGERS` | 07 | Three department reviews |
 | 9 | `ACTIVATE CEO INTELLIGENCE` | 08 | A proposed decision |
 | 10 | `VALIDATE FINAL DECISION` | 09 | Eight gates run |
-| 11 | `GENERATE FIVE-PAGE PDF` | 10 | The final report |
+| 11 | `GENERATE SIX-PAGE PDF` | 10 | The final report |
 | 12 | `ARCHIVE SESSION` | 10 | Research and forecast are preserved |
 
 ## Who does what
@@ -68,7 +76,9 @@ Bitcoin trades all week. Most other markets do not.
 
 **A Friday value must never appear as a live Saturday price.** The walkthrough takes place on a Saturday and labels its dollar-index input as a last close.
 
-Times are stored in UTC and shown in New York time.
+A weekend or holiday never forces STAND ASIDE by itself. Bitcoin is judged on its actual liquidity and data.
+
+Times are stored in UTC. Reports show New York time first and Indian time second.
 
 ---
 

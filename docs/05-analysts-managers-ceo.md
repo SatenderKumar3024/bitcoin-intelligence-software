@@ -10,33 +10,33 @@ These are AI research roles, not people with employment histories.
 
 ## Department A: Global Macro & Capital Intelligence
 
-| # | Analyst | Studies |
-|---:|---|---|
-| 1 | Global Macro Analyst | Federal Reserve, inflation, rates, DXY, yields, gold, cross-asset links |
-| 2 | Institutional Capital Flow Analyst | Bitcoin ETFs, stablecoin supply, institutional demand, capital rotation |
-| 3 | News & Event Intelligence Analyst | News, regulation, geopolitical risk, event-driven sentiment |
+| Code | Analyst | Studies |
+|---|---|---|
+| A01 | Global Macro Analyst | Federal Reserve, inflation, rates, DXY, yields, gold, cross-asset links |
+| A02 | Institutional Capital Flow Analyst | Bitcoin ETFs, stablecoin supply, institutional demand, capital rotation |
+| A03 | News & Event Intelligence Analyst | News, regulation, geopolitical risk, event-driven sentiment |
 
-Manager A: Chief Global Macro Strategist
+**MA:** Chief Global Macro Strategist
 
 ## Department B: Crypto & Market Microstructure
 
-| # | Analyst | Studies |
-|---:|---|---|
-| 4 | Blockchain & On-Chain Analyst | Exchange flows, activity, supply, holder behavior |
-| 5 | Futures & Options Analyst | Open interest, funding, basis, implied volatility, skew, liquidations |
-| 6 | Order Flow & Microstructure Analyst | Bookmap, taker trades, depth, absorption, imbalance |
+| Code | Analyst | Studies |
+|---|---|---|
+| B04 | Blockchain & On-Chain Analyst | Exchange flows, activity, supply, holder behavior |
+| B05 | Futures & Options Analyst | Open interest, funding, basis, implied volatility, skew, liquidations |
+| B06 | Order Flow & Microstructure Analyst | Bookmap, taker trades, depth, absorption, imbalance |
 
-Manager B: Chief Crypto Intelligence Strategist
+**MB:** Chief Crypto Intelligence Strategist
 
 ## Department C: Quantitative & Technical Intelligence
 
-| # | Analyst | Studies |
-|---:|---|---|
-| 7 | Quantitative Finance Analyst | Statistical models, volatility, regimes, calibration, machine learning |
-| 8 | Multi-Timeframe Technical Analyst | Monthly, weekly, daily, 4H, 1H and 15M structure, and invalidation |
-| 9 | Volume Profile & Auction Market Analyst | POC, value areas, VWAP, liquidity sweeps, order blocks, fair-value gaps |
+| Code | Analyst | Studies |
+|---|---|---|
+| C07 | Quantitative Finance Analyst | Statistical models, volatility, regimes, calibration, machine learning |
+| C08 | Multi-Timeframe Technical Analyst | Monthly, weekly, daily, 4H, 1H and 15M structure, and invalidation |
+| C09 | Volume Profile & Auction Market Analyst | POC, value areas, VWAP, liquidity sweeps, order blocks, fair-value gaps |
 
-Manager C: Chief Quantitative Trading Strategist
+**MC:** Chief Quantitative Trading Strategist
 
 ## Who can see what
 
@@ -47,6 +47,11 @@ Manager C: Chief Quantitative Trading Strategist
 | CEO engine | Yes | Yes | Yes | All three |
 
 Isolation stops analysts from copying each other. It does **not** make them fully independent: they share the same data and possibly the same AI model, so they can still make the same mistake.
+
+**Be honest about how it ran.** Each report must say one of these:
+
+- **True isolated execution:** each analyst really ran in a separate context.
+- **Sequential simulation:** one context played each role in turn. Isolation was limited.
 
 ## What a manager does
 
@@ -66,7 +71,7 @@ It weighs evidence quality, adjusts for correlated signals, considers the regime
 
 ## Rules used in the walkthrough
 
-The specification does not define a formula for combining views. The walkthrough uses simple placeholders so that the flow is visible:
+BIS-05 forbids invented weights, so evidence is reconciled in words until a fusion model is validated. The walkthrough uses simple placeholders so that the flow is visible:
 
 - **Analyst:** one threshold on one or two features, or "insufficient data" if an input is missing.
 - **Manager:** takes a side only if at least two analysts agree and none opposes.

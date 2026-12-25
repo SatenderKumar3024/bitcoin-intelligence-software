@@ -45,5 +45,5 @@
 <rect x="664" y="360" width="284" height="56" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
 <text x="680" y="395" font-size="18" fill="#312e81" font-weight="750" text-anchor="start">6</text>
 <text x="706" y="394" font-size="15" fill="#16203a" font-weight="650" text-anchor="start">Set entry and exit levels</text>
-<text x="500" y="458" font-size="15" fill="#312e81" font-weight="700" text-anchor="middle">Output: a proposal. Eight gates must still approve it.</text>
+<text x="500" y="458" font-size="15" fill="#312e81" font-weight="700" text-anchor="middle">Output: D1, sealed only after gates G01 to G08</text>
 </svg>

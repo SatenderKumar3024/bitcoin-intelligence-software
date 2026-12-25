@@ -61,8 +61,8 @@
 <text x="70" y="529" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">registry checks</text>
 <rect x="32" y="552" width="222" height="56" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
 <text x="44" y="576" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="start">3</text>
-<text x="70" y="576" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">Create the BIS master</text>
-<text x="70" y="593" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">instructions</text>
+<text x="70" y="576" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">Assemble the seven</text>
+<text x="70" y="593" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">master modules</text>
 <rect x="270" y="380" width="222" height="34" rx="10" fill="#23796f" stroke="#23796f" stroke-width="1.5"/>
 <text x="381" y="403" font-size="15" fill="#ffffff" font-weight="750" text-anchor="middle">Engine</text>
 <path d="M492 397H506" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
@@ -100,5 +100,5 @@
 <text x="758" y="512" font-size="15" fill="#b4610f" font-weight="750" text-anchor="start">10</text>
 <text x="784" y="512" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">Begin controlled</text>
 <text x="784" y="529" font-size="13" fill="#16203a" font-weight="600" text-anchor="start">research sessions</text>
-<text x="500" y="650" font-size="16" fill="#b4610f" font-weight="750" text-anchor="middle">Step 9 is the key: it can unlock Gate 6.</text>
+<text x="500" y="650" font-size="16" fill="#b4610f" font-weight="750" text-anchor="middle">Step 9 is the key: it can give G06 a validated model.</text>
 </svg>

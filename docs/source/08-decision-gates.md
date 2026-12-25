@@ -1,4 +1,4 @@
-[← 7. CEO](07-ceo.md) · **Source 8 of 10** · [9. Reports →](09-reports.md)
+[← 7. CEO](07-ceo.md) · **Source 8 of 13** · [9. Reports →](09-reports.md)
 
 # 8. Decision gates
 
@@ -6,16 +6,16 @@
 
 The gates run after the CEO engine proposes and before anything is released.
 
-| # | Gate | Question | Clean demo result | If it fails |
-|---:|---|---|---|---|
-| 1 | **Data Integrity** | Are the instruments, metrics and units correct? | Pass | Correct the data and run the session again |
-| 2 | **Freshness** | Is the data current, or correctly labelled as a last observation? | Pass | Refresh the data |
-| 3 | **Mathematical** | Are the calculations and model inputs verified? | Pass | Find the calculation error |
-| 4 | **Independence** | Is the analyst evidence free of duplication and contamination? | Pass | Remove the duplicate or repeat the analysis |
-| 5 | **Contradiction** | Are material conflicts resolved or disclosed? | Pass | Investigate which source is right |
-| 6 | **Probability** | Is the forecast method validated and calibrated? | **Fail** | Build and validate a model on unseen data |
-| 7 | **Technical** | Are entry, invalidation and target defined? | Pass | Define the levels, or stand aside |
-| 8 | **Report Consistency** | Do the conclusions match the evidence? | Pass | Correct the report |
+| Code | Gate | Question | Clean demo result | If it fails |
+|---|---|---|---|---|
+| G01 | **Evidence Integrity** | Are sources, instruments and units correct and traceable? | Pass | Correct the data and run the session again |
+| G02 | **Temporal Integrity** | Is the data fresh, and known before the cutoff? | Pass | Refresh the data |
+| G03 | **Mathematical Integrity** | Are the calculations verified? | Pass | Find the calculation error |
+| G04 | **Institutional Independence** | Did analysts work apart, with no double counting? | Pass | Remove the duplicate or repeat the analysis |
+| G05 | **Contradictions & Regime** | Are conflicts settled and does the regime fit? | Pass | Investigate which source is right |
+| G06 | **Predictive Probability** | Is there a validated, calibrated model? | **Fail** | Build and validate a model on unseen data |
+| G07 | **Technical Readiness** | Are entry, invalidation and targets in order? | Pass | Define the levels, or stand aside |
+| G08 | **Executive Consistency** | Does the decision match the evidence? | Pass | Correct the report |
 
 ## The rule
 
@@ -26,10 +26,21 @@ flowchart LR
     B -->|No| D[STAND ASIDE<br/>and state the reason]
 ```
 
-The walkthrough treats every gate as critical. The specification does not say which gates are critical, so this is the strictest reading.
+## G06 depends on your policy
 
-**Today:** Gate 6 fails in every honest run, because BIS has no calibrated model.
+BIS-05 leaves one choice to the system owner:
+
+| Policy | Without a validated probability model | Try it |
+|---|---|---|
+| Strict | G06 fails and the answer is STAND ASIDE | `python -m bis_walkthrough` |
+| Flexible | G06 passes with limitations. A conditional BUY or SELL may be released, marked "probability not validated" | `python -m bis_walkthrough --policy qualitative` |
+
+The walkthrough uses the strict policy unless told otherwise.
+
+## Possible results
+
+PASS, PASS WITH LIMITATIONS, FAIL, NOT EXECUTED or NOT APPLICABLE. A gate that was not run must never be shown as passed, and gate results are never averaged into one score.
 
 ---
 
-[← 7. CEO](07-ceo.md) · **Source 8 of 10** · [9. Reports →](09-reports.md)
+[← 7. CEO](07-ceo.md) · **Source 8 of 13** · [9. Reports →](09-reports.md)

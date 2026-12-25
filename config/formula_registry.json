@@ -1,0 +1,929 @@
+{
+ "research": [
+  {
+   "id": "F01",
+   "group": "Price, returns and trend",
+   "engine": 1,
+   "name": "Simple return",
+   "formula": "P(t) / P(t-1) - 1",
+   "meaning": "Percentage move between two prices",
+   "code": "percent_change"
+  },
+  {
+   "id": "F02",
+   "group": "Price, returns and trend",
+   "engine": 1,
+   "name": "Logarithmic return",
+   "formula": "ln(P(t) / P(t-1))",
+   "meaning": "A move that can be added over time",
+   "code": "log_returns"
+  },
+  {
+   "id": "F03",
+   "group": "Price, returns and trend",
+   "engine": 1,
+   "name": "Cumulative return",
+   "formula": "product of (1 + R) - 1",
+   "meaning": "Total move over many periods",
+   "code": null
+  },
+  {
+   "id": "F04",
+   "group": "Price, returns and trend",
+   "engine": 1,
+   "name": "Simple moving average",
+   "formula": "sum of P / N",
+   "meaning": "Average price of the last N bars",
+   "code": null
+  },
+  {
+   "id": "F05",
+   "group": "Price, returns and trend",
+   "engine": 1,
+   "name": "Exponential moving average",
+   "formula": "a x P(t) + (1 - a) x EMA(t-1), a = 2 / (N + 1)",
+   "meaning": "Average that favours recent prices",
+   "code": null
+  },
+  {
+   "id": "F06",
+   "group": "Price, returns and trend",
+   "engine": 1,
+   "name": "Rate of change",
+   "formula": "100 x (P(t) / P(t-N) - 1)",
+   "meaning": "Speed of the move over N bars",
+   "code": "percent_change"
+  },
+  {
+   "id": "F07",
+   "group": "Price, returns and trend",
+   "engine": 1,
+   "name": "Trend regression",
+   "formula": "ln P(t) = a + b x t + error",
+   "meaning": "Slope of the best-fit trend line",
+   "code": null
+  },
+  {
+   "id": "F08",
+   "group": "Descriptive statistics",
+   "engine": 1,
+   "name": "Arithmetic mean",
+   "formula": "sum of x / N",
+   "meaning": "The average",
+   "code": null
+  },
+  {
+   "id": "F09",
+   "group": "Descriptive statistics",
+   "engine": 1,
+   "name": "Sample variance",
+   "formula": "sum of (x - mean)^2 / (N - 1)",
+   "meaning": "Spread, squared",
+   "code": null
+  },
+  {
+   "id": "F10",
+   "group": "Descriptive statistics",
+   "engine": 1,
+   "name": "Sample standard deviation",
+   "formula": "square root of variance",
+   "meaning": "Typical distance from the average",
+   "code": null
+  },
+  {
+   "id": "F11",
+   "group": "Descriptive statistics",
+   "engine": 1,
+   "name": "Standard Z-score",
+   "formula": "(x - mean) / s",
+   "meaning": "How unusual a value is",
+   "code": "z_score"
+  },
+  {
+   "id": "F12",
+   "group": "Descriptive statistics",
+   "engine": 1,
+   "name": "Median absolute deviation",
+   "formula": "median of abs(x - median)",
+   "meaning": "Spread that ignores extremes",
+   "code": null
+  },
+  {
+   "id": "F13",
+   "group": "Descriptive statistics",
+   "engine": 1,
+   "name": "Robust Z-score",
+   "formula": "0.67448975 x (x - median) / MAD",
+   "meaning": "Unusualness, resistant to outliers",
+   "code": "robust_z_score"
+  },
+  {
+   "id": "F14",
+   "group": "Descriptive statistics",
+   "engine": 1,
+   "name": "Empirical quantiles",
+   "formula": "value below which q% of data falls",
+   "meaning": "Where a value ranks in history",
+   "code": null
+  },
+  {
+   "id": "F15",
+   "group": "Volatility and range",
+   "engine": 2,
+   "name": "Historical volatility",
+   "formula": "s(returns) x sqrt(bars per year)",
+   "meaning": "Yearly volatility",
+   "code": "annualized_volatility"
+  },
+  {
+   "id": "F16",
+   "group": "Volatility and range",
+   "engine": 2,
+   "name": "Realized variance",
+   "formula": "sum of r^2",
+   "meaning": "Movement that actually happened",
+   "code": null
+  },
+  {
+   "id": "F17",
+   "group": "Volatility and range",
+   "engine": 2,
+   "name": "True range",
+   "formula": "max(H - L, abs(H - Cprev), abs(L - Cprev))",
+   "meaning": "Size of one bar, gaps included",
+   "code": null
+  },
+  {
+   "id": "F18",
+   "group": "Volatility and range",
+   "engine": 2,
+   "name": "Average true range",
+   "formula": "((N - 1) x ATR(t-1) + TR) / N",
+   "meaning": "Typical bar size, Wilder smoothing",
+   "code": "average_true_range"
+  },
+  {
+   "id": "F19",
+   "group": "Volatility and range",
+   "engine": 2,
+   "name": "Normalized ATR",
+   "formula": "100 x ATR / close",
+   "meaning": "ATR as a percentage of price",
+   "code": null
+  },
+  {
+   "id": "F20",
+   "group": "Volatility and range",
+   "engine": 2,
+   "name": "EWMA variance",
+   "formula": "L x var(t-1) + (1 - L) x e(t-1)^2",
+   "meaning": "Volatility that favours recent moves",
+   "code": "ewma_volatility"
+  },
+  {
+   "id": "F21",
+   "group": "Volatility and range",
+   "engine": 2,
+   "name": "GARCH(1,1)",
+   "formula": "w + a x e(t-1)^2 + b x var(t-1)",
+   "meaning": "Volatility that clusters, then calms",
+   "code": "garch_variance"
+  },
+  {
+   "id": "F22",
+   "group": "Volatility and range",
+   "engine": 2,
+   "name": "Parkinson volatility",
+   "formula": "sum of ln(H / L)^2 / (4 N ln 2)",
+   "meaning": "Volatility from highs and lows",
+   "code": null
+  },
+  {
+   "id": "F23",
+   "group": "Technical and volume",
+   "engine": 2,
+   "name": "RSI",
+   "formula": "100 - 100 / (1 + avg gain / avg loss)",
+   "meaning": "Balance of recent gains and losses",
+   "code": null
+  },
+  {
+   "id": "F24",
+   "group": "Technical and volume",
+   "engine": 2,
+   "name": "MACD",
+   "formula": "EMA(fast) - EMA(slow)",
+   "meaning": "Gap between two moving averages",
+   "code": null
+  },
+  {
+   "id": "F25",
+   "group": "Technical and volume",
+   "engine": 2,
+   "name": "Bollinger Bands",
+   "formula": "SMA +/- k x standard deviation",
+   "meaning": "A band around the average",
+   "code": null
+  },
+  {
+   "id": "F26",
+   "group": "Technical and volume",
+   "engine": 2,
+   "name": "Relative volume",
+   "formula": "volume / mean of previous N bars",
+   "meaning": "Busy or quiet, compared with normal",
+   "code": "relative_volume"
+  },
+  {
+   "id": "F27",
+   "group": "Technical and volume",
+   "engine": 2,
+   "name": "VWAP",
+   "formula": "sum of (p x V) / sum of V",
+   "meaning": "Average price weighted by volume",
+   "code": "vwap"
+  },
+  {
+   "id": "F28",
+   "group": "Correlation and regression",
+   "engine": 1,
+   "name": "Pearson correlation",
+   "formula": "cov(X, Y) / (sX x sY)",
+   "meaning": "Do two markets move together?",
+   "code": "pearson"
+  },
+  {
+   "id": "F29",
+   "group": "Correlation and regression",
+   "engine": 1,
+   "name": "Spearman correlation",
+   "formula": "Pearson on ranks",
+   "meaning": "The same, using order only",
+   "code": null
+  },
+  {
+   "id": "F30",
+   "group": "Correlation and regression",
+   "engine": 1,
+   "name": "Regression beta",
+   "formula": "cov(rBTC, rX) / var(rX)",
+   "meaning": "Bitcoin's sensitivity to another market",
+   "code": null
+  },
+  {
+   "id": "F31",
+   "group": "Correlation and regression",
+   "engine": 1,
+   "name": "Multiple regression",
+   "formula": "r = a + b1 X1 + ... + bk Xk + error",
+   "meaning": "Several influences at once",
+   "code": null
+  },
+  {
+   "id": "F32",
+   "group": "Correlation and regression",
+   "engine": 1,
+   "name": "Rolling correlation",
+   "formula": "correlation over a moving window",
+   "meaning": "How a relationship changes",
+   "code": null
+  },
+  {
+   "id": "F33",
+   "group": "Macro and capital flows",
+   "engine": 1,
+   "name": "Net flow",
+   "formula": "inflows - outflows",
+   "meaning": "Money entering or leaving",
+   "code": null
+  },
+  {
+   "id": "F34",
+   "group": "Macro and capital flows",
+   "engine": 1,
+   "name": "Cumulative net flow",
+   "formula": "sum of net flows",
+   "meaning": "The running total",
+   "code": null
+  },
+  {
+   "id": "F35",
+   "group": "Macro and capital flows",
+   "engine": 1,
+   "name": "Flow normalization",
+   "formula": "net flow / reference size",
+   "meaning": "Flow compared with something meaningful",
+   "code": null
+  },
+  {
+   "id": "F36",
+   "group": "Macro and capital flows",
+   "engine": 1,
+   "name": "Real yield approximation",
+   "formula": "nominal yield - expected inflation",
+   "meaning": "Interest after inflation",
+   "code": null
+  },
+  {
+   "id": "F37",
+   "group": "Macro and capital flows",
+   "engine": 1,
+   "name": "Monetary liquidity proxy",
+   "formula": "Fed assets - Treasury cash - reverse repo",
+   "meaning": "A simplified measure of available dollars",
+   "code": null
+  },
+  {
+   "id": "F38",
+   "group": "Macro and capital flows",
+   "engine": 1,
+   "name": "Market dominance",
+   "formula": "100 x asset cap / total cap",
+   "meaning": "Share of the whole market",
+   "code": null
+  },
+  {
+   "id": "F39",
+   "group": "Macro and capital flows",
+   "engine": 1,
+   "name": "Stablecoin supply change",
+   "formula": "S(t) - S(t-N)",
+   "meaning": "Growth of digital dollars",
+   "code": "percent_change"
+  },
+  {
+   "id": "F40",
+   "group": "Futures and perpetuals",
+   "engine": 3,
+   "name": "Open-interest change",
+   "formula": "100 x (OI(t) / OI(t-1) - 1)",
+   "meaning": "Positions opened or closed",
+   "code": "percent_change"
+  },
+  {
+   "id": "F41",
+   "group": "Futures and perpetuals",
+   "engine": 3,
+   "name": "Futures basis",
+   "formula": "100 x (F / S - 1)",
+   "meaning": "Futures price against spot",
+   "code": "basis_percent"
+  },
+  {
+   "id": "F42",
+   "group": "Futures and perpetuals",
+   "engine": 3,
+   "name": "Annualized basis",
+   "formula": "(F / S - 1) x 365 / days left",
+   "meaning": "Basis as a yearly rate, dated futures only",
+   "code": null
+  },
+  {
+   "id": "F43",
+   "group": "Futures and perpetuals",
+   "engine": 3,
+   "name": "Perpetual premium",
+   "formula": "10,000 x (perp / spot - 1)",
+   "meaning": "Premium in basis points. Not funding",
+   "code": null
+  },
+  {
+   "id": "F44",
+   "group": "Futures and perpetuals",
+   "engine": 3,
+   "name": "Funding normalization",
+   "formula": "f x (24 / h) x 365",
+   "meaning": "Funding as a simple yearly rate",
+   "code": null
+  },
+  {
+   "id": "F45",
+   "group": "Futures and perpetuals",
+   "engine": 3,
+   "name": "Positioning ratio",
+   "formula": "longs / shorts",
+   "meaning": "Provider-defined long-short ratio",
+   "code": null
+  },
+  {
+   "id": "F46",
+   "group": "Futures and perpetuals",
+   "engine": 3,
+   "name": "Liquidation imbalance",
+   "formula": "(Lshort - Llong) / (Lshort + Llong)",
+   "meaning": "Which side was forced out",
+   "code": null
+  },
+  {
+   "id": "F47",
+   "group": "Options",
+   "engine": 3,
+   "name": "Put-call ratio",
+   "formula": "puts / calls",
+   "meaning": "Demand for puts against calls",
+   "code": null
+  },
+  {
+   "id": "F48",
+   "group": "Options",
+   "engine": 3,
+   "name": "25-delta risk reversal",
+   "formula": "IV(call) - IV(put)",
+   "meaning": "Which side costs more",
+   "code": "risk_reversal"
+  },
+  {
+   "id": "F49",
+   "group": "Options",
+   "engine": 3,
+   "name": "Butterfly volatility",
+   "formula": "(IV(call) + IV(put)) / 2 - IV(ATM)",
+   "meaning": "Price of extreme moves",
+   "code": null
+  },
+  {
+   "id": "F50",
+   "group": "Options",
+   "engine": 3,
+   "name": "Volatility term structure",
+   "formula": "w(T) = IV^2 x T",
+   "meaning": "Volatility across expiries",
+   "code": null
+  },
+  {
+   "id": "F51",
+   "group": "Options",
+   "engine": 3,
+   "name": "Forward implied variance",
+   "formula": "(w(T2) - w(T1)) / (T2 - T1)",
+   "meaning": "Volatility expected between two dates",
+   "code": null
+  },
+  {
+   "id": "F52",
+   "group": "Options",
+   "engine": 3,
+   "name": "Implied price movement",
+   "formula": "S x IV x sqrt(T)",
+   "meaning": "Approximate size of an expected move",
+   "code": null
+  },
+  {
+   "id": "F53",
+   "group": "Options",
+   "engine": 3,
+   "name": "Black-76 pricing and Greeks",
+   "formula": "call = e^(-rT) (F N(d1) - K N(d2))",
+   "meaning": "Option value and sensitivities",
+   "code": null
+  },
+  {
+   "id": "F54",
+   "group": "Order flow and microstructure",
+   "engine": 4,
+   "name": "Midprice",
+   "formula": "(bid + ask) / 2",
+   "meaning": "Middle of the market",
+   "code": null
+  },
+  {
+   "id": "F55",
+   "group": "Order flow and microstructure",
+   "engine": 4,
+   "name": "Bid-ask spread",
+   "formula": "ask - bid",
+   "meaning": "Cost of trading immediately",
+   "code": null
+  },
+  {
+   "id": "F56",
+   "group": "Order flow and microstructure",
+   "engine": 4,
+   "name": "Order-book imbalance",
+   "formula": "(Qbid - Qask) / (Qbid + Qask)",
+   "meaning": "Which side has more waiting orders",
+   "code": "order_book_imbalance"
+  },
+  {
+   "id": "F57",
+   "group": "Order flow and microstructure",
+   "engine": 4,
+   "name": "Microprice",
+   "formula": "(ask x Qbid + bid x Qask) / (Qbid + Qask)",
+   "meaning": "Middle price, weighted by size",
+   "code": "microprice"
+  },
+  {
+   "id": "F58",
+   "group": "Order flow and microstructure",
+   "engine": 4,
+   "name": "Volume delta",
+   "formula": "taker buys - taker sells",
+   "meaning": "Who is more aggressive",
+   "code": "cumulative_volume_delta"
+  },
+  {
+   "id": "F59",
+   "group": "Order flow and microstructure",
+   "engine": 4,
+   "name": "Cumulative volume delta",
+   "formula": "CVD(t-1) + delta(t)",
+   "meaning": "Running total of delta",
+   "code": "cumulative_volume_delta"
+  },
+  {
+   "id": "F60",
+   "group": "Order flow and microstructure",
+   "engine": 4,
+   "name": "Trade imbalance",
+   "formula": "signed volume / total volume",
+   "meaning": "Aggression from -1 to +1",
+   "code": null
+  },
+  {
+   "id": "F61",
+   "group": "Order flow and microstructure",
+   "engine": 4,
+   "name": "Kyle price impact",
+   "formula": "dP = a + L x signed volume + error",
+   "meaning": "Price move per unit traded",
+   "code": null
+  },
+  {
+   "id": "F62",
+   "group": "Order flow and microstructure",
+   "engine": 4,
+   "name": "Amihud illiquidity",
+   "formula": "mean of abs(R) / dollar volume",
+   "meaning": "Move per dollar traded",
+   "code": null
+  },
+  {
+   "id": "F63",
+   "group": "Volume profile",
+   "engine": 4,
+   "name": "Point of control",
+   "formula": "price bin with the most volume",
+   "meaning": "The most traded price",
+   "code": null
+  },
+  {
+   "id": "F64",
+   "group": "Volume profile",
+   "engine": 4,
+   "name": "Value area",
+   "formula": "region holding about 70% of volume",
+   "meaning": "Where most trading happened",
+   "code": null
+  },
+  {
+   "id": "F65",
+   "group": "Volume profile",
+   "engine": 4,
+   "name": "Volume concentration",
+   "formula": "sum of share^2",
+   "meaning": "Is volume focused or spread out?",
+   "code": null
+  },
+  {
+   "id": "F66",
+   "group": "On-chain",
+   "engine": 1,
+   "name": "MVRV",
+   "formula": "market cap / realized cap",
+   "meaning": "Price against average cost",
+   "code": null
+  },
+  {
+   "id": "F67",
+   "group": "On-chain",
+   "engine": 1,
+   "name": "Realized price",
+   "formula": "realized cap / supply",
+   "meaning": "Average cost of all coins",
+   "code": null
+  },
+  {
+   "id": "F68",
+   "group": "On-chain",
+   "engine": 1,
+   "name": "NVT",
+   "formula": "network value / transaction volume",
+   "meaning": "Value against network use",
+   "code": null
+  },
+  {
+   "id": "F69",
+   "group": "On-chain",
+   "engine": 1,
+   "name": "Exchange net flow",
+   "formula": "inflows - outflows",
+   "meaning": "Coins moving to or from exchanges",
+   "code": null
+  },
+  {
+   "id": "F70",
+   "group": "On-chain",
+   "engine": 1,
+   "name": "On-chain growth rate",
+   "formula": "100 x (X(t) / X(t-N) - 1)",
+   "meaning": "Growth of a network measure",
+   "code": "percent_change"
+  },
+  {
+   "id": "F71",
+   "group": "Probability",
+   "engine": 6,
+   "name": "Empirical probability",
+   "formula": "count(event) / count(all)",
+   "meaning": "How often it happened before",
+   "code": null
+  },
+  {
+   "id": "F72",
+   "group": "Probability",
+   "engine": 6,
+   "name": "Conditional probability",
+   "formula": "P(A and B) / P(B)",
+   "meaning": "Chance of A when B is true",
+   "code": null
+  },
+  {
+   "id": "F73",
+   "group": "Probability",
+   "engine": 6,
+   "name": "Bayes' theorem",
+   "formula": "P(E|H) x P(H) / P(E)",
+   "meaning": "Update a belief with evidence",
+   "code": "bayes_update"
+  },
+  {
+   "id": "F74",
+   "group": "Probability",
+   "engine": 6,
+   "name": "Logistic probability",
+   "formula": "1 / (1 + e^-z)",
+   "meaning": "Turn a score into a probability",
+   "code": "logistic_probability"
+  },
+  {
+   "id": "F75",
+   "group": "Probability",
+   "engine": 6,
+   "name": "Multiclass softmax",
+   "formula": "e^z(k) / sum of e^z(j)",
+   "meaning": "Several scores into probabilities",
+   "code": null
+  },
+  {
+   "id": "F76",
+   "group": "Probability",
+   "engine": 6,
+   "name": "Regime-conditioned probability",
+   "formula": "sum of P(E|R) x P(R)",
+   "meaning": "Probability across market types",
+   "code": null
+  },
+  {
+   "id": "F77",
+   "group": "Probability",
+   "engine": 6,
+   "name": "Probability ensemble",
+   "formula": "sum of w(k) x P(k)",
+   "meaning": "A weighted mix of models",
+   "code": null
+  },
+  {
+   "id": "F78",
+   "group": "Simulation",
+   "engine": 7,
+   "name": "Geometric Brownian motion",
+   "formula": "S x exp((m - s^2 / 2) dt + s sqrt(dt) Z)",
+   "meaning": "Random price paths",
+   "code": "monte_carlo_end_above"
+  },
+  {
+   "id": "F79",
+   "group": "Simulation",
+   "engine": 7,
+   "name": "Bootstrap simulation",
+   "formula": "resample blocks of real returns",
+   "meaning": "Paths built from history",
+   "code": null
+  },
+  {
+   "id": "F80",
+   "group": "Simulation",
+   "engine": 7,
+   "name": "Simulated event probability",
+   "formula": "paths with the event / all paths",
+   "meaning": "Count what happened in simulation",
+   "code": "monte_carlo_end_above"
+  },
+  {
+   "id": "F81",
+   "group": "Simulation",
+   "engine": 7,
+   "name": "Monte Carlo error",
+   "formula": "sqrt(p (1 - p) / M)",
+   "meaning": "Error from using a limited number of paths",
+   "code": null
+  },
+  {
+   "id": "F82",
+   "group": "Model performance",
+   "engine": 8,
+   "name": "Binary Brier score",
+   "formula": "mean of (p - y)^2",
+   "meaning": "Accuracy of yes-or-no forecasts",
+   "code": null
+  },
+  {
+   "id": "F83",
+   "group": "Model performance",
+   "engine": 8,
+   "name": "Multiclass Brier score",
+   "formula": "mean of sum of (p(k) - y(k))^2",
+   "meaning": "Accuracy across several outcomes",
+   "code": "brier_score"
+  },
+  {
+   "id": "F84",
+   "group": "Model performance",
+   "engine": 8,
+   "name": "Logarithmic loss",
+   "formula": "-mean of sum of y x ln(p)",
+   "meaning": "Punishes confident mistakes",
+   "code": null
+  },
+  {
+   "id": "F85",
+   "group": "Model performance",
+   "engine": 8,
+   "name": "Balanced accuracy",
+   "formula": "mean of recall per class",
+   "meaning": "Fair when classes are uneven",
+   "code": null
+  },
+  {
+   "id": "F86",
+   "group": "Model performance",
+   "engine": 8,
+   "name": "Brier skill score",
+   "formula": "1 - BS(model) / BS(reference)",
+   "meaning": "Better than a simple baseline?",
+   "code": null
+  },
+  {
+   "id": "F87",
+   "group": "Model performance",
+   "engine": 8,
+   "name": "Expected calibration error",
+   "formula": "weighted abs(observed - predicted)",
+   "meaning": "Do 60% forecasts happen 60% of the time?",
+   "code": null
+  }
+ ],
+ "executive": [
+  {
+   "id": "EX01",
+   "name": "Logarithmic return",
+   "formula": "ln(P(t) / P(t-1))",
+   "same_as": "F02",
+   "code": null
+  },
+  {
+   "id": "EX02",
+   "name": "Bayesian posterior",
+   "formula": "P(E|H) x P(H) / P(E)",
+   "same_as": "F73",
+   "code": null
+  },
+  {
+   "id": "EX03",
+   "name": "Posterior odds",
+   "formula": "prior odds x likelihood ratio",
+   "same_as": null,
+   "code": null
+  },
+  {
+   "id": "EX04",
+   "name": "Logistic probability",
+   "formula": "1 / (1 + e^-z)",
+   "same_as": "F74",
+   "code": null
+  },
+  {
+   "id": "EX05",
+   "name": "Multiclass softmax",
+   "formula": "e^z(k) / sum of e^z(j)",
+   "same_as": "F75",
+   "code": null
+  },
+  {
+   "id": "EX06",
+   "name": "Covariance-aware variance",
+   "formula": "w' x Cov x w",
+   "same_as": null,
+   "code": null
+  },
+  {
+   "id": "EX07",
+   "name": "Validated ensemble",
+   "formula": "sum of w(k) x P(k)",
+   "same_as": "F77",
+   "code": null
+  },
+  {
+   "id": "EX08",
+   "name": "Regime-conditioned probability",
+   "formula": "sum of P(E|R) x P(R)",
+   "same_as": "F76",
+   "code": null
+  },
+  {
+   "id": "EX09",
+   "name": "Monte Carlo event probability",
+   "formula": "paths with the event / all paths",
+   "same_as": "F80",
+   "code": null
+  },
+  {
+   "id": "EX10",
+   "name": "Monte Carlo sampling error",
+   "formula": "sqrt(p (1 - p) / M)",
+   "same_as": "F81",
+   "code": null
+  },
+  {
+   "id": "EX11",
+   "name": "Binary Brier score",
+   "formula": "mean of (p - y)^2",
+   "same_as": "F82",
+   "code": null
+  },
+  {
+   "id": "EX12",
+   "name": "Multiclass Brier score",
+   "formula": "mean of sum of (p(k) - y(k))^2",
+   "same_as": "F83",
+   "code": null
+  },
+  {
+   "id": "EX13",
+   "name": "Logarithmic loss",
+   "formula": "-mean of sum of y x ln(p)",
+   "same_as": "F84",
+   "code": null
+  },
+  {
+   "id": "EX14",
+   "name": "Brier skill score",
+   "formula": "1 - BS(model) / BS(reference)",
+   "same_as": "F86",
+   "code": null
+  },
+  {
+   "id": "EX15",
+   "name": "Predictive entropy",
+   "formula": "-sum of p x ln(p)",
+   "same_as": null,
+   "code": null
+  },
+  {
+   "id": "EX16",
+   "name": "Conditional expected return",
+   "formula": "sum of p(k) x E(R given k)",
+   "same_as": null,
+   "code": null
+  },
+  {
+   "id": "EX17",
+   "name": "Scenario expected utility",
+   "formula": "sum of p(k) x U(k)",
+   "same_as": null,
+   "code": null
+  },
+  {
+   "id": "EX18",
+   "name": "Reward-to-risk geometry",
+   "formula": "(target - entry) / (entry - invalidation)",
+   "same_as": null,
+   "code": "reward_to_risk"
+  },
+  {
+   "id": "EX19",
+   "name": "Volatility-standardized distance",
+   "formula": "abs(target - price) / ATR",
+   "same_as": null,
+   "code": null
+  },
+  {
+   "id": "EX20",
+   "name": "Break-even probability",
+   "formula": "loss / (gain + loss)",
+   "same_as": null,
+   "code": null
+  }
+ ]
+}

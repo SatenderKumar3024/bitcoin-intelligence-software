@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
-<title id="t">One number&#x27;s journey</title><desc id="d">A good reading of 650 bids and 350 asks passes nine checks, becomes 0.300 and reaches analyst 6. A three-hour-old reading is rejected.</desc>
+<title id="t">One number&#x27;s journey</title><desc id="d">A good reading of 650 bids and 350 asks passes the validation gates, becomes 0.300 and reaches analyst 6. A three-hour-old reading is rejected.</desc>
 <style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
 <rect x="1" y="1" width="998" height="698" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
@@ -17,8 +17,8 @@
 <path d="M248 192H270" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M248 192H270" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
 <rect x="272" y="130" width="216" height="124" rx="10" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
-<text x="380" y="162" font-size="16" fill="#23796f" font-weight="750" text-anchor="middle">Nine checks</text>
-<text x="380" y="196" font-size="15" fill="#16203a" font-weight="500" text-anchor="middle">2 minutes old</text>
+<text x="380" y="162" font-size="16" fill="#23796f" font-weight="750" text-anchor="middle">15 gates</text>
+<text x="380" y="196" font-size="15" fill="#16203a" font-weight="500" text-anchor="middle">20 seconds old</text>
 <text x="380" y="222" font-size="15" fill="#16203a" font-weight="650" text-anchor="middle">Correct unit: PASS</text>
 <path d="M488 192H510" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M488 192H510" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
@@ -29,7 +29,7 @@
 <path d="M728 192H750" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M728 192H750" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
 <rect x="752" y="130" width="216" height="124" rx="10" fill="#e7f5ea" stroke="#23803d" stroke-width="1.5"/>
-<text x="860" y="162" font-size="16" fill="#23803d" font-weight="750" text-anchor="middle">Analyst 6</text>
+<text x="860" y="162" font-size="16" fill="#23803d" font-weight="750" text-anchor="middle">Analyst B06</text>
 <text x="860" y="196" font-size="15" fill="#16203a" font-weight="500" text-anchor="middle">0.300 is above 0.2</text>
 <text x="860" y="222" font-size="15" fill="#16203a" font-weight="650" text-anchor="middle">View: bullish</text>
 <circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="6s" begin="-6.00s" repeatCount="indefinite" path="M140 242H860"/></circle>
@@ -43,7 +43,7 @@
 <rect x="272" y="318" width="216" height="124" rx="10" fill="#fdecec" stroke="#bd2c2c" stroke-width="1.5"/>
 <text x="380" y="350" font-size="16" fill="#bd2c2c" font-weight="750" text-anchor="middle">Freshness check</text>
 <text x="380" y="384" font-size="15" fill="#16203a" font-weight="500" text-anchor="middle">3 hours old</text>
-<text x="380" y="410" font-size="15" fill="#16203a" font-weight="650" text-anchor="middle">Limit 6 minutes: FAIL</text>
+<text x="380" y="410" font-size="15" fill="#16203a" font-weight="650" text-anchor="middle">Limit 30 seconds: FAIL</text>
 <path d="M488 380H510" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)" stroke-dasharray="6 5"/>
 <path class="flow" d="M488 380H510" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
 <rect x="512" y="318" width="216" height="124" rx="10" fill="#eef1f6" stroke="#4a5670" stroke-width="1.5"/>
@@ -53,36 +53,54 @@
 <path d="M728 380H750" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)" stroke-dasharray="6 5"/>
 <path class="flow" d="M728 380H750" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
 <rect x="752" y="318" width="216" height="124" rx="10" fill="#fdf1e3" stroke="#b4610f" stroke-width="1.5"/>
-<text x="860" y="350" font-size="16" fill="#b4610f" font-weight="750" text-anchor="middle">Analyst 6</text>
+<text x="860" y="350" font-size="16" fill="#b4610f" font-weight="750" text-anchor="middle">Analyst B06</text>
 <text x="860" y="384" font-size="15" fill="#16203a" font-weight="500" text-anchor="middle">Has no input</text>
 <text x="860" y="410" font-size="15" fill="#16203a" font-weight="650" text-anchor="middle">Insufficient data</text>
 <circle class="pulse" r="5" fill="#bd2c2c"><animateMotion dur="3s" begin="-3.00s" repeatCount="indefinite" path="M140 430H380"/></circle>
-<text x="32" y="490" font-size="17" fill="#16203a" font-weight="750" text-anchor="start">The nine checks</text>
-<rect x="32" y="504" width="300" height="40" rx="10" fill="#ffffff" stroke="#23796f" stroke-width="1.5"/>
-<text x="48" y="530" font-size="15" fill="#23796f" font-weight="750" text-anchor="start">1</text>
-<text x="74" y="530" font-size="15" fill="#16203a" font-weight="600" text-anchor="start">Instrument identity</text>
-<rect x="350" y="504" width="300" height="40" rx="10" fill="#ffffff" stroke="#23796f" stroke-width="1.5"/>
-<text x="366" y="530" font-size="15" fill="#23796f" font-weight="750" text-anchor="start">2</text>
-<text x="392" y="530" font-size="15" fill="#16203a" font-weight="600" text-anchor="start">Metric identity</text>
-<rect x="668" y="504" width="300" height="40" rx="10" fill="#ffffff" stroke="#23796f" stroke-width="1.5"/>
-<text x="684" y="530" font-size="15" fill="#23796f" font-weight="750" text-anchor="start">3</text>
-<text x="710" y="530" font-size="15" fill="#16203a" font-weight="600" text-anchor="start">Units</text>
-<rect x="32" y="554" width="300" height="40" rx="10" fill="#ffffff" stroke="#23796f" stroke-width="1.5"/>
-<text x="48" y="580" font-size="15" fill="#23796f" font-weight="750" text-anchor="start">4</text>
-<text x="74" y="580" font-size="15" fill="#16203a" font-weight="600" text-anchor="start">Freshness</text>
-<rect x="350" y="554" width="300" height="40" rx="10" fill="#ffffff" stroke="#23796f" stroke-width="1.5"/>
-<text x="366" y="580" font-size="15" fill="#23796f" font-weight="750" text-anchor="start">5</text>
-<text x="392" y="580" font-size="15" fill="#16203a" font-weight="600" text-anchor="start">Completeness</text>
-<rect x="668" y="554" width="300" height="40" rx="10" fill="#ffffff" stroke="#23796f" stroke-width="1.5"/>
-<text x="684" y="580" font-size="15" fill="#23796f" font-weight="750" text-anchor="start">6</text>
-<text x="710" y="580" font-size="15" fill="#16203a" font-weight="600" text-anchor="start">Source provenance</text>
-<rect x="32" y="604" width="300" height="40" rx="10" fill="#ffffff" stroke="#23796f" stroke-width="1.5"/>
-<text x="48" y="630" font-size="15" fill="#23796f" font-weight="750" text-anchor="start">7</text>
-<text x="74" y="630" font-size="15" fill="#16203a" font-weight="600" text-anchor="start">Independence</text>
-<rect x="350" y="604" width="300" height="40" rx="10" fill="#ffffff" stroke="#23796f" stroke-width="1.5"/>
-<text x="366" y="630" font-size="15" fill="#23796f" font-weight="750" text-anchor="start">8</text>
-<text x="392" y="630" font-size="15" fill="#16203a" font-weight="600" text-anchor="start">Reconciliation</text>
-<rect x="668" y="604" width="300" height="40" rx="10" fill="#ffffff" stroke="#23796f" stroke-width="1.5"/>
-<text x="684" y="630" font-size="15" fill="#23796f" font-weight="750" text-anchor="start">9</text>
-<text x="710" y="630" font-size="15" fill="#16203a" font-weight="600" text-anchor="start">Point-in-time integrity</text>
+<text x="32" y="484" font-size="17" fill="#16203a" font-weight="750" text-anchor="start">The 15 validation gates</text>
+<rect x="32" y="496" width="300" height="28" rx="7" fill="#ffffff" stroke="#23796f" stroke-width="1"/>
+<text x="46" y="515" font-size="13" fill="#23796f" font-weight="750" text-anchor="start">V01</text>
+<text x="84" y="515" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Source traceability</text>
+<rect x="350" y="496" width="300" height="28" rx="7" fill="#ffffff" stroke="#23796f" stroke-width="1"/>
+<text x="364" y="515" font-size="13" fill="#23796f" font-weight="750" text-anchor="start">V02</text>
+<text x="402" y="515" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Instrument identity</text>
+<rect x="668" y="496" width="300" height="28" rx="7" fill="#ffffff" stroke="#23796f" stroke-width="1"/>
+<text x="682" y="515" font-size="13" fill="#23796f" font-weight="750" text-anchor="start">V03</text>
+<text x="720" y="515" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Schema integrity</text>
+<rect x="32" y="529" width="300" height="28" rx="7" fill="#ffffff" stroke="#23796f" stroke-width="1"/>
+<text x="46" y="548" font-size="13" fill="#23796f" font-weight="750" text-anchor="start">V04</text>
+<text x="84" y="548" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Numerical validity</text>
+<rect x="350" y="529" width="300" height="28" rx="7" fill="#ffffff" stroke="#23796f" stroke-width="1"/>
+<text x="364" y="548" font-size="13" fill="#23796f" font-weight="750" text-anchor="start">V05</text>
+<text x="402" y="548" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Unit compatibility</text>
+<rect x="668" y="529" width="300" height="28" rx="7" fill="#ffffff" stroke="#23796f" stroke-width="1"/>
+<text x="682" y="548" font-size="13" fill="#23796f" font-weight="750" text-anchor="start">V06</text>
+<text x="720" y="548" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Time order</text>
+<rect x="32" y="562" width="300" height="28" rx="7" fill="#ffffff" stroke="#23796f" stroke-width="1"/>
+<text x="46" y="581" font-size="13" fill="#23796f" font-weight="750" text-anchor="start">V07</text>
+<text x="84" y="581" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Research cutoff</text>
+<rect x="350" y="562" width="300" height="28" rx="7" fill="#ffffff" stroke="#23796f" stroke-width="1"/>
+<text x="364" y="581" font-size="13" fill="#23796f" font-weight="750" text-anchor="start">V08</text>
+<text x="402" y="581" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Freshness</text>
+<rect x="668" y="562" width="300" height="28" rx="7" fill="#ffffff" stroke="#23796f" stroke-width="1"/>
+<text x="682" y="581" font-size="13" fill="#23796f" font-weight="750" text-anchor="start">V09</text>
+<text x="720" y="581" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Historical coverage</text>
+<rect x="32" y="595" width="300" height="28" rx="7" fill="#ffffff" stroke="#23796f" stroke-width="1"/>
+<text x="46" y="614" font-size="13" fill="#23796f" font-weight="750" text-anchor="start">V10</text>
+<text x="84" y="614" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Missing data</text>
+<rect x="350" y="595" width="300" height="28" rx="7" fill="#ffffff" stroke="#23796f" stroke-width="1"/>
+<text x="364" y="614" font-size="13" fill="#23796f" font-weight="750" text-anchor="start">V11</text>
+<text x="402" y="614" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Duplicates</text>
+<rect x="668" y="595" width="300" height="28" rx="7" fill="#ffffff" stroke="#23796f" stroke-width="1"/>
+<text x="682" y="614" font-size="13" fill="#23796f" font-weight="750" text-anchor="start">V12</text>
+<text x="720" y="614" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Cross-source agreement</text>
+<rect x="32" y="628" width="300" height="28" rx="7" fill="#ffffff" stroke="#23796f" stroke-width="1"/>
+<text x="46" y="647" font-size="13" fill="#23796f" font-weight="750" text-anchor="start">V13</text>
+<text x="84" y="647" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Candle integrity</text>
+<rect x="350" y="628" width="300" height="28" rx="7" fill="#ffffff" stroke="#23796f" stroke-width="1"/>
+<text x="364" y="647" font-size="13" fill="#23796f" font-weight="750" text-anchor="start">V14</text>
+<text x="402" y="647" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Quarantine list</text>
+<rect x="668" y="628" width="300" height="28" rx="7" fill="#ffffff" stroke="#23796f" stroke-width="1"/>
+<text x="682" y="647" font-size="13" fill="#23796f" font-weight="750" text-anchor="start">V15</text>
+<text x="720" y="647" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Reproducible steps</text>
 </svg>

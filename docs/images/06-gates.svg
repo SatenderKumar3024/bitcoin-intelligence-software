@@ -7,52 +7,51 @@
 <text x="32" y="74" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">Agreement between analysts is not enough. The evidence must survive every required gate.</text>
 <rect x="20" y="94" width="960" height="306" rx="10" fill="#eef1f6" stroke="#d5dae6" stroke-width="1.5"/>
 <rect x="34" y="108" width="222" height="126" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
-<text x="50" y="139" font-size="16" fill="#16203a" font-weight="700" text-anchor="start">1. Data Integrity</text>
-<text x="50" y="164" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">Are the instruments,</text>
-<text x="50" y="183" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">metrics and units correct?</text>
+<text x="50" y="139" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">G01 Evidence Integrity</text>
+<text x="50" y="164" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">Are sources, instruments</text>
+<text x="50" y="183" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">and units correct and</text>
+<text x="50" y="202" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">traceable?</text>
 <path d="M256 171H269" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M256 171H269" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
 <rect x="270" y="108" width="222" height="126" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
-<text x="286" y="139" font-size="16" fill="#16203a" font-weight="700" text-anchor="start">2. Freshness</text>
-<text x="286" y="164" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">Is the data current, or</text>
-<text x="286" y="183" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">correctly labelled as a</text>
-<text x="286" y="202" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">last observation?</text>
+<text x="286" y="139" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">G02 Temporal Integrity</text>
+<text x="286" y="164" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">Is the data fresh, and</text>
+<text x="286" y="183" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">known before the cutoff?</text>
 <path d="M492 171H505" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M492 171H505" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
 <rect x="506" y="108" width="222" height="126" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
-<text x="522" y="139" font-size="16" fill="#16203a" font-weight="700" text-anchor="start">3. Mathematical</text>
-<text x="522" y="164" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">Are the calculations and</text>
-<text x="522" y="183" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">model inputs verified?</text>
+<text x="522" y="139" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">G03 Mathematical Integrity</text>
+<text x="522" y="164" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">Are the calculations</text>
+<text x="522" y="183" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">verified?</text>
 <path d="M728 171H741" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M728 171H741" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
 <rect x="742" y="108" width="222" height="126" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
-<text x="758" y="139" font-size="16" fill="#16203a" font-weight="700" text-anchor="start">4. Independence</text>
-<text x="758" y="164" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">Is the analyst evidence</text>
-<text x="758" y="183" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">free of duplication and</text>
-<text x="758" y="202" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">contamination?</text>
+<text x="758" y="139" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">G04 Institutional Independence</text>
+<text x="758" y="164" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">Did analysts work apart,</text>
+<text x="758" y="183" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">with no double counting?</text>
 <rect x="34" y="258" width="222" height="126" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
-<text x="50" y="289" font-size="16" fill="#16203a" font-weight="700" text-anchor="start">5. Contradiction</text>
-<text x="50" y="314" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">Are material conflicts</text>
-<text x="50" y="333" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">resolved or disclosed?</text>
+<text x="50" y="289" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">G05 Contradictions &amp; Regime</text>
+<text x="50" y="314" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">Are conflicts settled and</text>
+<text x="50" y="333" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">does the regime fit?</text>
 <path d="M256 321H269" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M256 321H269" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
 <rect x="270" y="258" width="222" height="126" rx="10" fill="#fdf1e3" stroke="#b4610f" stroke-width="1.5"/>
-<text x="286" y="289" font-size="16" fill="#b4610f" font-weight="700" text-anchor="start">6. Probability</text>
-<text x="286" y="314" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">Is the forecast method</text>
-<text x="286" y="333" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">validated and calibrated?</text>
-<text x="286" y="368" font-size="13" fill="#b4610f" font-weight="700" text-anchor="start">Cannot pass yet: no model</text>
+<text x="286" y="289" font-size="13" fill="#b4610f" font-weight="700" text-anchor="start">G06 Predictive Probability</text>
+<text x="286" y="314" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">Is there a validated,</text>
+<text x="286" y="333" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">calibrated model?</text>
+<text x="286" y="368" font-size="13" fill="#b4610f" font-weight="700" text-anchor="start">Depends on your policy</text>
 <path d="M492 321H505" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M492 321H505" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
 <rect x="506" y="258" width="222" height="126" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
-<text x="522" y="289" font-size="16" fill="#16203a" font-weight="700" text-anchor="start">7. Technical</text>
+<text x="522" y="289" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">G07 Technical Readiness</text>
 <text x="522" y="314" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">Are entry, invalidation and</text>
-<text x="522" y="333" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">target defined?</text>
+<text x="522" y="333" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">targets in order?</text>
 <path d="M728 321H741" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M728 321H741" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
 <rect x="742" y="258" width="222" height="126" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
-<text x="758" y="289" font-size="16" fill="#16203a" font-weight="700" text-anchor="start">8. Report Consistency</text>
-<text x="758" y="314" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">Do the conclusions match</text>
-<text x="758" y="333" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">the evidence?</text>
+<text x="758" y="289" font-size="13" fill="#16203a" font-weight="700" text-anchor="start">G08 Executive Consistency</text>
+<text x="758" y="314" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">Does the decision match the</text>
+<text x="758" y="333" font-size="14" fill="#56607a" font-weight="400" text-anchor="start">evidence?</text>
 <path d="M853 234V246H145V256" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M853 234V246H145V256" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
 <circle class="pulse" r="5" fill="#2f5be0"><animateMotion dur="8s" begin="-8.00s" repeatCount="indefinite" path="M145 171H853V246H145V321H853"/></circle>

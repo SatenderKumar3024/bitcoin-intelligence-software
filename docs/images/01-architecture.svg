@@ -86,27 +86,27 @@
 <rect x="98" y="696" width="200" height="142" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
 <text x="198" y="719" font-size="14" fill="#16203a" font-weight="700" text-anchor="middle">Macro &amp; Capital</text>
 <path d="M12 4a4 4 0 1 0 0 8a4 4 0 0 0 0-8M4 21c0-5 4-7 8-7s8 2 8 7" transform="translate(120 730) scale(0.9166666666666666)" fill="none" stroke="#6d38d6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="152" y="747" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">1. Macro</text>
+<text x="152" y="747" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">A01  Macro</text>
 <path d="M12 4a4 4 0 1 0 0 8a4 4 0 0 0 0-8M4 21c0-5 4-7 8-7s8 2 8 7" transform="translate(120 764) scale(0.9166666666666666)" fill="none" stroke="#6d38d6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="152" y="781" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">2. Capital flows</text>
+<text x="152" y="781" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">A02  Capital flows</text>
 <path d="M12 4a4 4 0 1 0 0 8a4 4 0 0 0 0-8M4 21c0-5 4-7 8-7s8 2 8 7" transform="translate(120 798) scale(0.9166666666666666)" fill="none" stroke="#6d38d6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="152" y="815" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">3. News</text>
+<text x="152" y="815" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">A03  News</text>
 <rect x="304" y="696" width="200" height="142" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
 <text x="404" y="719" font-size="14" fill="#16203a" font-weight="700" text-anchor="middle">Crypto Intelligence</text>
 <path d="M12 4a4 4 0 1 0 0 8a4 4 0 0 0 0-8M4 21c0-5 4-7 8-7s8 2 8 7" transform="translate(326 730) scale(0.9166666666666666)" fill="none" stroke="#6d38d6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="358" y="747" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">4. On-chain</text>
+<text x="358" y="747" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">B04  On-chain</text>
 <path d="M12 4a4 4 0 1 0 0 8a4 4 0 0 0 0-8M4 21c0-5 4-7 8-7s8 2 8 7" transform="translate(326 764) scale(0.9166666666666666)" fill="none" stroke="#6d38d6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="358" y="781" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">5. Derivatives</text>
+<text x="358" y="781" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">B05  Derivatives</text>
 <path d="M12 4a4 4 0 1 0 0 8a4 4 0 0 0 0-8M4 21c0-5 4-7 8-7s8 2 8 7" transform="translate(326 798) scale(0.9166666666666666)" fill="none" stroke="#6d38d6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="358" y="815" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">6. Order flow</text>
+<text x="358" y="815" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">B06  Order flow</text>
 <rect x="510" y="696" width="200" height="142" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
 <text x="610" y="719" font-size="14" fill="#16203a" font-weight="700" text-anchor="middle">Quant &amp; Technical</text>
 <path d="M12 4a4 4 0 1 0 0 8a4 4 0 0 0 0-8M4 21c0-5 4-7 8-7s8 2 8 7" transform="translate(532 730) scale(0.9166666666666666)" fill="none" stroke="#6d38d6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="564" y="747" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">7. Quantitative</text>
+<text x="564" y="747" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">C07  Quantitative</text>
 <path d="M12 4a4 4 0 1 0 0 8a4 4 0 0 0 0-8M4 21c0-5 4-7 8-7s8 2 8 7" transform="translate(532 764) scale(0.9166666666666666)" fill="none" stroke="#6d38d6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="564" y="781" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">8. Price action</text>
+<text x="564" y="781" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">C08  Price action</text>
 <path d="M12 4a4 4 0 1 0 0 8a4 4 0 0 0 0-8M4 21c0-5 4-7 8-7s8 2 8 7" transform="translate(532 798) scale(0.9166666666666666)" fill="none" stroke="#6d38d6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="564" y="815" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">9. Volume profile</text>
+<text x="564" y="815" font-size="14" fill="#16203a" font-weight="400" text-anchor="start">C09  Volume profile</text>
 <text x="748" y="746" font-size="13" fill="#16203a" font-weight="650" text-anchor="start">7. ACTIVATE NINE SPECIALISTS</text>
 <rect x="748.0" y="758" width="92.8" height="24" rx="12" fill="#eaf0ff" stroke="#eaf0ff" stroke-width="1.5"/>
 <circle cx="760.0" cy="770" r="4" fill="#2f5be0"/>
@@ -151,26 +151,26 @@
 <rect x="84" y="1096" width="640" height="122" rx="10" fill="#ffffff" stroke="#4a5670" stroke-width="1.5"/>
 <text x="404" y="1121" font-size="14" fill="#4a5670" font-weight="700" text-anchor="middle">LAYER 09 · FINAL DECISION VALIDATION</text>
 <rect x="98" y="1134" width="148" height="31" rx="7" fill="#eef1f6" stroke="#d5dae6" stroke-width="1.5"/>
-<text x="172" y="1155" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">1. Data Integrity</text>
+<text x="172" y="1155" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">G01 Evidence</text>
 <rect x="252" y="1134" width="148" height="31" rx="7" fill="#eef1f6" stroke="#d5dae6" stroke-width="1.5"/>
-<text x="326" y="1155" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">2. Freshness</text>
+<text x="326" y="1155" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">G02 Time</text>
 <rect x="406" y="1134" width="148" height="31" rx="7" fill="#eef1f6" stroke="#d5dae6" stroke-width="1.5"/>
-<text x="480" y="1155" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">3. Mathematical</text>
+<text x="480" y="1155" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">G03 Mathematics</text>
 <rect x="560" y="1134" width="148" height="31" rx="7" fill="#eef1f6" stroke="#d5dae6" stroke-width="1.5"/>
-<text x="634" y="1155" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">4. Independence</text>
+<text x="634" y="1155" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">G04 Independence</text>
 <rect x="98" y="1172" width="148" height="31" rx="7" fill="#eef1f6" stroke="#d5dae6" stroke-width="1.5"/>
-<text x="172" y="1193" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">5. Contradiction</text>
+<text x="172" y="1193" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">G05 Contradiction</text>
 <rect x="252" y="1172" width="148" height="31" rx="7" fill="#fdf1e3" stroke="#b4610f" stroke-width="1.5"/>
-<text x="326" y="1193" font-size="13" fill="#b4610f" font-weight="650" text-anchor="middle">6. Probability</text>
+<text x="326" y="1193" font-size="13" fill="#b4610f" font-weight="650" text-anchor="middle">G06 Probability</text>
 <rect x="406" y="1172" width="148" height="31" rx="7" fill="#eef1f6" stroke="#d5dae6" stroke-width="1.5"/>
-<text x="480" y="1193" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">7. Technical</text>
+<text x="480" y="1193" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">G07 Technical</text>
 <rect x="560" y="1172" width="148" height="31" rx="7" fill="#eef1f6" stroke="#d5dae6" stroke-width="1.5"/>
-<text x="634" y="1193" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">8. Consistency</text>
+<text x="634" y="1193" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">G08 Consistency</text>
 <text x="748" y="1140" font-size="13" fill="#16203a" font-weight="650" text-anchor="start">10. VALIDATE FINAL DECISION</text>
 <rect x="748.0" y="1152" width="92.8" height="24" rx="12" fill="#eaf0ff" stroke="#eaf0ff" stroke-width="1.5"/>
 <circle cx="760.0" cy="1164" r="4" fill="#2f5be0"/>
 <text x="769.0" y="1169" font-size="13" fill="#2f5be0" font-weight="650" text-anchor="start">Designed</text>
-<text x="748" y="1194" font-size="13" fill="#b4610f" font-weight="650" text-anchor="start">Gate 6 blocks every trade today</text>
+<text x="748" y="1194" font-size="13" fill="#b4610f" font-weight="650" text-anchor="start">G06 depends on your policy</text>
 <path d="M404 1218V1241" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M404 1218V1241" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
 <circle class="pulse" r="5" fill="#4a5670"><animateMotion dur="1.8s" begin="-0.18s" repeatCount="indefinite" path="M404 1218V1240"/></circle>
@@ -190,16 +190,16 @@
 <rect x="100" y="1334" width="40" height="40" rx="9" fill="#2f5be0" stroke="#2f5be0" stroke-width="1.5"/>
 <path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7" transform="translate(108.0 1342.0) scale(1.0)" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="156" y="1342" font-size="12" fill="#2f5be0" font-weight="700" text-anchor="start">LAYER 10</text>
-<text x="156" y="1362" font-size="17" fill="#16203a" font-weight="700" text-anchor="start">Five-Page Bitcoin Intelligence Report</text>
-<text x="156" y="1380" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Executive · Macro · Crypto · Quant · Final decision</text>
-<text x="748" y="1336" font-size="13" fill="#16203a" font-weight="650" text-anchor="start">11. GENERATE FIVE-PAGE PDF</text>
+<text x="156" y="1362" font-size="17" fill="#16203a" font-weight="700" text-anchor="start">Six-Page Bitcoin Intelligence Report</text>
+<text x="156" y="1380" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Title · Analysts · Levels · Liquidity · Decision · Chart</text>
+<text x="748" y="1336" font-size="13" fill="#16203a" font-weight="650" text-anchor="start">11. GENERATE SIX-PAGE PDF</text>
 <text x="748" y="1356" font-size="13" fill="#16203a" font-weight="650" text-anchor="start">12. ARCHIVE SESSION</text>
 <rect x="748.0" y="1368" width="92.8" height="24" rx="12" fill="#eaf0ff" stroke="#eaf0ff" stroke-width="1.5"/>
 <circle cx="760.0" cy="1380" r="4" fill="#2f5be0"/>
 <text x="769.0" y="1385" font-size="13" fill="#2f5be0" font-weight="650" text-anchor="start">Designed</text>
 <path d="M404 1388V1411" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M404 1388V1411" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
-<circle class="pulse" r="5" fill="#2f5be0"><animateMotion dur="1.8s" begin="0.18s" repeatCount="indefinite" path="M404 1388V1410"/></circle>
+<circle class="pulse" r="5" fill="#2f5be0"><animateMotion dur="1.8s" begin="-1.62s" repeatCount="indefinite" path="M404 1388V1410"/></circle>
 <rect x="84" y="1412" width="640" height="60" rx="10" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
 <rect x="100" y="1422" width="40" height="40" rx="9" fill="#23796f" stroke="#23796f" stroke-width="1.5"/>
 <path d="M5 6c0-4 14-4 14 0v12c0 4-14 4-14 0zM5 6c0 4 14 4 14 0M5 12c0 4 14 4 14 0" transform="translate(108.0 1430.0) scale(1.0)" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>

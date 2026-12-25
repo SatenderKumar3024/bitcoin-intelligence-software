@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 1123" width="794" height="1123" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Sample report page 5: CEO Trading Decision &amp; Trade Cards</title><desc id="d">Sample layout with made-up data. Not a market report.</desc>
+<style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
+<rect x="1" y="1" width="792" height="1121" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<rect x="0" y="0" width="794" height="1123" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="794" height="78" rx="0" fill="#0B1F35" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="78" width="794" height="3" rx="0" fill="#C9A44C" stroke="none" stroke-width="1.5"/>
+<text x="44" y="36" font-size="21" fill="#FFFFFF" font-weight="700" text-anchor="start">CEO Trading Decision &amp; Trade Cards</text>
+<text x="44" y="60" font-size="12" fill="#E8D08A" font-weight="400" text-anchor="start">BTC/USD · Bitcoin Intelligence Software</text>
+<rect x="532" y="22" width="218" height="26" rx="13" fill="#FFF4D8" stroke="#C9A44C" stroke-width="1.5"/>
+<text x="641" y="40" font-size="12" fill="#6B430B" font-weight="750" text-anchor="middle">SAMPLE · MADE-UP DATA</text>
+<rect x="44" y="1071" width="706" height="1" rx="0" fill="#C9A44C" stroke="none" stroke-width="1.5"/>
+<text x="44" y="1091" font-size="10" fill="#556276" font-weight="400" text-anchor="start">Bitcoin Intelligence Software — BIS · Prepared by Satender Kumar</text>
+<text x="750" y="1091" font-size="10" fill="#556276" font-weight="600" text-anchor="end">BIS-20300105-R01 · Page 5 of 6</text>
+<text x="44" y="1106" font-size="10" fill="#556276" font-weight="400" text-anchor="start">Conditional research intelligence. Final trading authority remains with the System Owner.</text>
+<rect x="44" y="98" width="706" height="92" rx="8" fill="#FFF4D8" stroke="#8A5510" stroke-width="2"/>
+<text x="64" y="128" font-size="12" fill="#8A5510" font-weight="600" text-anchor="start">Final executive recommendation</text>
+<text x="64" y="168" font-size="34" fill="#8A5510" font-weight="750" text-anchor="start">STAND ASIDE</text>
+<text x="420" y="126" font-size="12.5" fill="#14243A" font-weight="400" text-anchor="start">G06 fails under the strict policy: there is no</text>
+<text x="420" y="144" font-size="12.5" fill="#14243A" font-weight="400" text-anchor="start">validated probability model. The BUY plan below is</text>
+<text x="420" y="162" font-size="12.5" fill="#14243A" font-weight="400" text-anchor="start">conditional and was not released.</text>
+<rect x="44" y="208" width="349" height="440" rx="9" fill="#FFFFFF" stroke="#087F5B" stroke-width="1.8"/>
+<rect x="44" y="208" width="349" height="38" rx="9" fill="#087F5B" stroke="none" stroke-width="1.5"/>
+<text x="60" y="234" font-size="20" fill="#FFFFFF" font-weight="750" text-anchor="start">BUY</text>
+<text x="377" y="232" font-size="11" fill="#FFFFFF" font-weight="650" text-anchor="end">CONDITIONAL · NOT RELEASED</text>
+<rect x="401" y="208" width="349" height="440" rx="9" fill="#FFFFFF" stroke="#C62828" stroke-width="1.8"/>
+<rect x="401" y="208" width="349" height="38" rx="9" fill="#C62828" stroke="none" stroke-width="1.5"/>
+<text x="417" y="234" font-size="20" fill="#FFFFFF" font-weight="750" text-anchor="start">SELL</text>
+<text x="734" y="232" font-size="11" fill="#FFFFFF" font-weight="650" text-anchor="end">NOT QUALIFIED</text>
+<text x="60" y="274" font-size="11.5" fill="#556276" font-weight="400" text-anchor="start">Preferred entry</text>
+<text x="60" y="306" font-size="30" fill="#14243A" font-weight="750" text-anchor="start">100,000</text>
+<text x="377" y="274" font-size="11.5" fill="#556276" font-weight="400" text-anchor="end">Entry zone</text>
+<text x="377" y="296" font-size="15" fill="#14243A" font-weight="700" text-anchor="end">99,903 to 100,097</text>
+<text x="377" y="314" font-size="11" fill="#556276" font-weight="400" text-anchor="end">Width 194</text>
+<rect x="60" y="330" width="100" height="56" rx="6" fill="#FCEBEC" stroke="#C62828" stroke-width="1.2"/>
+<text x="110" y="350" font-size="11" fill="#C62828" font-weight="700" text-anchor="middle">STOP</text>
+<text x="110" y="374" font-size="16" fill="#C62828" font-weight="750" text-anchor="middle">99,418</text>
+<rect x="168" y="330" width="100" height="56" rx="6" fill="#E8F5EE" stroke="#087F5B" stroke-width="1.2"/>
+<text x="218" y="350" font-size="11" fill="#087F5B" font-weight="700" text-anchor="middle">TP1</text>
+<text x="218" y="374" font-size="16" fill="#087F5B" font-weight="750" text-anchor="middle">101,163</text>
+<rect x="276" y="330" width="100" height="56" rx="6" fill="#E8F5EE" stroke="#087F5B" stroke-width="1.2"/>
+<text x="326" y="350" font-size="11" fill="#087F5B" font-weight="700" text-anchor="middle">TP2</text>
+<text x="326" y="374" font-size="16" fill="#087F5B" font-weight="750" text-anchor="middle">101,939</text>
+<text x="60" y="414" font-size="11.5" fill="#556276" font-weight="400" text-anchor="start">Confirmation</text>
+<text x="60" y="431" font-size="12" fill="#14243A" font-weight="600" text-anchor="start">The next hourly close inside or above the zone</text>
+<text x="60" y="457" font-size="11.5" fill="#556276" font-weight="400" text-anchor="start">Invalidation</text>
+<text x="60" y="474" font-size="12" fill="#14243A" font-weight="600" text-anchor="start">An hourly close below 99,418</text>
+<text x="60" y="500" font-size="11.5" fill="#556276" font-weight="400" text-anchor="start">Expiry</text>
+<text x="60" y="517" font-size="12" fill="#14243A" font-weight="600" text-anchor="start">24 hours after the data cutoff</text>
+<circle cx="104" cy="588" r="34" fill="none" stroke="#E3E8EF" stroke-width="10"/>
+<circle cx="104" cy="588" r="34" fill="none" stroke="#087F5B" stroke-width="10" stroke-dasharray="189.9 213.6" transform="rotate(-90 104 588)"/>
+<text x="104" y="594" font-size="16" fill="#14243A" font-weight="750" text-anchor="middle">8/9</text>
+<text x="156" y="574" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">ANALYST SUPPORT</text>
+<text x="156" y="591" font-size="11" fill="#556276" font-weight="400" text-anchor="start">Not a win probability</text>
+<text x="156" y="614" font-size="11.5" fill="#8A5510" font-weight="700" text-anchor="start">PROBABILITY: NOT VALIDATED</text>
+<circle cx="461" cy="588" r="34" fill="none" stroke="#E3E8EF" stroke-width="10"/>
+<text x="461" y="594" font-size="16" fill="#14243A" font-weight="750" text-anchor="middle">0/9</text>
+<text x="513" y="574" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">ANALYST SUPPORT</text>
+<text x="513" y="591" font-size="11" fill="#556276" font-weight="400" text-anchor="start">Not a win probability</text>
+<text x="513" y="614" font-size="11.5" fill="#8A5510" font-weight="700" text-anchor="start">PROBABILITY: NOT VALIDATED</text>
+<text x="417" y="274" font-size="11.5" fill="#556276" font-weight="400" text-anchor="start">Preferred entry</text>
+<text x="417" y="306" font-size="30" fill="#556276" font-weight="700" text-anchor="start">N/A</text>
+<rect x="417" y="330" width="100" height="56" rx="6" fill="#F1F3F6" stroke="#CDD6E1" stroke-width="1.2"/>
+<text x="467" y="350" font-size="11" fill="#556276" font-weight="700" text-anchor="middle">STOP</text>
+<text x="467" y="374" font-size="16" fill="#556276" font-weight="750" text-anchor="middle">—</text>
+<rect x="525" y="330" width="100" height="56" rx="6" fill="#F1F3F6" stroke="#CDD6E1" stroke-width="1.2"/>
+<text x="575" y="350" font-size="11" fill="#556276" font-weight="700" text-anchor="middle">TP1</text>
+<text x="575" y="374" font-size="16" fill="#556276" font-weight="750" text-anchor="middle">—</text>
+<rect x="633" y="330" width="100" height="56" rx="6" fill="#F1F3F6" stroke="#CDD6E1" stroke-width="1.2"/>
+<text x="683" y="350" font-size="11" fill="#556276" font-weight="700" text-anchor="middle">TP2</text>
+<text x="683" y="374" font-size="16" fill="#556276" font-weight="750" text-anchor="middle">—</text>
+<text x="417" y="414" font-size="11.5" fill="#556276" font-weight="400" text-anchor="start">Reason</text>
+<text x="417" y="431" font-size="12" fill="#14243A" font-weight="600" text-anchor="start">No department reached a bearish view</text>
+<text x="417" y="457" font-size="11.5" fill="#556276" font-weight="400" text-anchor="start">Look again if</text>
+<text x="417" y="474" font-size="12" fill="#14243A" font-weight="600" text-anchor="start">Two departments turn bearish</text>
+<rect x="44" y="668" width="4" height="17" rx="0" fill="#C9A44C" stroke="none" stroke-width="1.5"/>
+<text x="56" y="682" font-size="14" fill="#14243A" font-weight="700" text-anchor="start">BUY reward-to-risk</text>
+<text x="750" y="682" font-size="10.5" fill="#556276" font-weight="400" text-anchor="end">US dollars for each BTC, before costs</text>
+<rect x="44" y="692" width="706" height="21" rx="0" fill="#0B1F35" stroke="none" stroke-width="1.5"/>
+<text x="56" y="706.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">FILL</text>
+<text x="160" y="706.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">ENTRY</text>
+<text x="260" y="706.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">RISK</text>
+<text x="350" y="706.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">TP1 REWARD</text>
+<text x="450" y="706.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">TP1 R</text>
+<text x="540" y="706.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">TP2 REWARD</text>
+<text x="650" y="706.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">TP2 R</text>
+<rect x="44" y="713" width="706" height="26" rx="0" fill="#F2F5F8" stroke="none" stroke-width="1.5"/>
+<text x="56" y="731" font-size="12" fill="#14243A" font-weight="700" text-anchor="start">Worst</text>
+<text x="160" y="731" font-size="12" fill="#14243A" font-weight="600" text-anchor="start">100,097</text>
+<text x="260" y="731" font-size="12" fill="#14243A" font-weight="400" text-anchor="start">679</text>
+<text x="350" y="731" font-size="12" fill="#14243A" font-weight="400" text-anchor="start">1,066</text>
+<text x="450" y="731" font-size="12" fill="#14243A" font-weight="700" text-anchor="start">1.57R</text>
+<text x="540" y="731" font-size="12" fill="#14243A" font-weight="400" text-anchor="start">1,842</text>
+<text x="650" y="731" font-size="12" fill="#14243A" font-weight="700" text-anchor="start">2.71R</text>
+<text x="56" y="757" font-size="12" fill="#14243A" font-weight="700" text-anchor="start">Preferred</text>
+<text x="160" y="757" font-size="12" fill="#14243A" font-weight="600" text-anchor="start">100,000</text>
+<text x="260" y="757" font-size="12" fill="#14243A" font-weight="400" text-anchor="start">582</text>
+<text x="350" y="757" font-size="12" fill="#14243A" font-weight="400" text-anchor="start">1,163</text>
+<text x="450" y="757" font-size="12" fill="#14243A" font-weight="700" text-anchor="start">2.00R</text>
+<text x="540" y="757" font-size="12" fill="#14243A" font-weight="400" text-anchor="start">1,939</text>
+<text x="650" y="757" font-size="12" fill="#14243A" font-weight="700" text-anchor="start">3.33R</text>
+<rect x="44" y="765" width="706" height="26" rx="0" fill="#F2F5F8" stroke="none" stroke-width="1.5"/>
+<text x="56" y="783" font-size="12" fill="#14243A" font-weight="700" text-anchor="start">Best</text>
+<text x="160" y="783" font-size="12" fill="#14243A" font-weight="600" text-anchor="start">99,903</text>
+<text x="260" y="783" font-size="12" fill="#14243A" font-weight="400" text-anchor="start">485</text>
+<text x="350" y="783" font-size="12" fill="#14243A" font-weight="400" text-anchor="start">1,260</text>
+<text x="450" y="783" font-size="12" fill="#14243A" font-weight="700" text-anchor="start">2.60R</text>
+<text x="540" y="783" font-size="12" fill="#14243A" font-weight="400" text-anchor="start">2,036</text>
+<text x="650" y="783" font-size="12" fill="#14243A" font-weight="700" text-anchor="start">4.20R</text>
+<rect x="44" y="812" width="4" height="17" rx="0" fill="#C9A44C" stroke="none" stroke-width="1.5"/>
+<text x="56" y="826" font-size="14" fill="#14243A" font-weight="700" text-anchor="start">Five things kept apart</text>
+<text x="750" y="826" font-size="10.5" fill="#556276" font-weight="400" text-anchor="end">BIS-05 never mixes these into one percentage</text>
+<rect x="44.0" y="838" width="136" height="58" rx="6" fill="#EEF3F8" stroke="#CDD6E1" stroke-width="1"/>
+<text x="112.0" y="860" font-size="11" fill="#556276" font-weight="400" text-anchor="middle">Probability</text>
+<text x="112.0" y="882" font-size="13.5" fill="#8A5510" font-weight="700" text-anchor="middle">Not validated</text>
+<rect x="186.5" y="838" width="136" height="58" rx="6" fill="#EEF3F8" stroke="#CDD6E1" stroke-width="1"/>
+<text x="254.5" y="860" font-size="11" fill="#556276" font-weight="400" text-anchor="middle">Evidence quality</text>
+<text x="254.5" y="882" font-size="13.5" fill="#556276" font-weight="700" text-anchor="middle">Sample only</text>
+<rect x="329.0" y="838" width="136" height="58" rx="6" fill="#EEF3F8" stroke="#CDD6E1" stroke-width="1"/>
+<text x="397.0" y="860" font-size="11" fill="#556276" font-weight="400" text-anchor="middle">Conviction</text>
+<text x="397.0" y="882" font-size="13.5" fill="#556276" font-weight="700" text-anchor="middle">Not assessed</text>
+<rect x="471.5" y="838" width="136" height="58" rx="6" fill="#EEF3F8" stroke="#CDD6E1" stroke-width="1"/>
+<text x="539.5" y="860" font-size="11" fill="#556276" font-weight="400" text-anchor="middle">Model uncertainty</text>
+<text x="539.5" y="882" font-size="13.5" fill="#556276" font-weight="700" text-anchor="middle">Not measured</text>
+<rect x="614.0" y="838" width="136" height="58" rx="6" fill="#EEF3F8" stroke="#CDD6E1" stroke-width="1"/>
+<text x="682.0" y="860" font-size="11" fill="#556276" font-weight="400" text-anchor="middle">Readiness</text>
+<text x="682.0" y="882" font-size="13.5" fill="#8A5510" font-weight="700" text-anchor="middle">Not ready</text>
+<text x="44" y="928" font-size="11" fill="#556276" font-weight="400" text-anchor="start">The entry zone, stop and targets use fixed ATR multiples as placeholders: 0.25 for the zone, 1.5 for the stop, 3 and 5</text>
+<text x="44" y="944" font-size="11" fill="#556276" font-weight="400" text-anchor="start">for the targets. They show how the page works and are not tested trading settings. BIS does not calculate position</text>
+<text x="44" y="960" font-size="11" fill="#556276" font-weight="400" text-anchor="start">size, leverage or margin.</text>
+</svg>

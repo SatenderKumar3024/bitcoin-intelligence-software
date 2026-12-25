@@ -1,4 +1,4 @@
-[← 6. Department managers](06-department-managers.md) · **Source 7 of 10** · [8. Decision gates →](08-decision-gates.md)
+[← 6. Department managers](06-department-managers.md) · **Source 7 of 13** · [8. Decision gates →](08-decision-gates.md)
 
 # 7. CEO
 
@@ -27,8 +27,8 @@ The software that reads all nine reports and all three reviews. It then proposes
 
 At least two departments must agree and none may oppose. Otherwise the proposal is STAND ASIDE. Levels use ATR: invalidation is 1.5 ATR from entry and the target is 3 ATR away. These are placeholders, not tested settings.
 
-The specification asks for evidence weighting but gives no formula. That decision is still open in the [design review](../08-design-review.md).
+BIS-05 does not allow invented weights. Until a fusion model is validated, evidence is reconciled in words, with each reason written down.
 
 ---
 
-[← 6. Department managers](06-department-managers.md) · **Source 7 of 10** · [8. Decision gates →](08-decision-gates.md)
+[← 6. Department managers](06-department-managers.md) · **Source 7 of 13** · [8. Decision gates →](08-decision-gates.md)

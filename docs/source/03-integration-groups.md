@@ -1,4 +1,4 @@
-[← 2. Instruments](02-instruments.md) · **Source 3 of 10** · [4. Quant engines →](04-quant-engines.md)
+[← 2. Instruments](02-instruments.md) · **Source 3 of 13** · [4. Quant engines →](04-quant-engines.md)
 
 # 3. Integration groups
 
@@ -35,8 +35,22 @@ The last column is a suggestion based on each analyst's role. The specification 
 4. If it fails, report the gap. Never invent a value.
 5. Keep passwords and API keys out of this repository.
 
-**Missing:** no group provides Bitcoin ETF flows, which Analyst 2 needs. See the [design review](../08-design-review.md).
+## Main and backup routes
+
+| Need | First choice | Backup |
+|---|---|---|
+| Bitcoin spot and OHLCV | TradingView, exchange data | Other validated market sources |
+| Bitcoin options | Deribit | Other qualified options sources |
+| Perpetuals | OKX, Gate | Kraken, Bitget |
+| Whole-market derivatives | CoinGecko, exchange data | Approved derivatives providers |
+| Macro data | FRED, official releases | TradingView macro series |
+| Stablecoin supply | DefiLlama | TradingView market-cap series |
+| Blockchain metrics | Coin Metrics Community | Other authorized providers |
+| ETF flows | Issuer and fund-flow publications, found through Exa | Qualified financial research |
+| Financial news | Bigdata.com | Exa, original publications |
+
+These routes come from BIS-02. A backup is used only when the first choice fails. **Still weak:** structured access to ETF flows is incomplete, so check each value by hand.
 
 ---
 
-[← 2. Instruments](02-instruments.md) · **Source 3 of 10** · [4. Quant engines →](04-quant-engines.md)
+[← 2. Instruments](02-instruments.md) · **Source 3 of 13** · [4. Quant engines →](04-quant-engines.md)

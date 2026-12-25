@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 1123" width="794" height="1123" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Sample report page 3: Market Bias &amp; Priority Price Levels</title><desc id="d">Sample layout with made-up data. Not a market report.</desc>
+<style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
+<rect x="1" y="1" width="792" height="1121" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<rect x="0" y="0" width="794" height="1123" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="794" height="78" rx="0" fill="#0B1F35" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="78" width="794" height="3" rx="0" fill="#C9A44C" stroke="none" stroke-width="1.5"/>
+<text x="44" y="36" font-size="21" fill="#FFFFFF" font-weight="700" text-anchor="start">Market Bias &amp; Priority Price Levels</text>
+<text x="44" y="60" font-size="12" fill="#E8D08A" font-weight="400" text-anchor="start">BTC/USD · Bitcoin Intelligence Software</text>
+<rect x="532" y="22" width="218" height="26" rx="13" fill="#FFF4D8" stroke="#C9A44C" stroke-width="1.5"/>
+<text x="641" y="40" font-size="12" fill="#6B430B" font-weight="750" text-anchor="middle">SAMPLE · MADE-UP DATA</text>
+<rect x="44" y="1071" width="706" height="1" rx="0" fill="#C9A44C" stroke="none" stroke-width="1.5"/>
+<text x="44" y="1091" font-size="10" fill="#556276" font-weight="400" text-anchor="start">Bitcoin Intelligence Software — BIS · Prepared by Satender Kumar</text>
+<text x="750" y="1091" font-size="10" fill="#556276" font-weight="600" text-anchor="end">BIS-20300105-R01 · Page 3 of 6</text>
+<text x="44" y="1106" font-size="10" fill="#556276" font-weight="400" text-anchor="start">Conditional research intelligence. Final trading authority remains with the System Owner.</text>
+<rect x="44" y="96" width="172" height="52" rx="6" fill="#FFF4D8" stroke="#C9A44C" stroke-width="1.2"/>
+<text x="56" y="115" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">Reference price</text>
+<text x="56" y="137" font-size="16" fill="#14243A" font-weight="750" text-anchor="start">$100,000</text>
+<rect x="222" y="96" width="172" height="52" rx="6" fill="#E8F5EE" stroke="#CDD6E1" stroke-width="1.2"/>
+<text x="234" y="115" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">Strategic bias</text>
+<text x="234" y="137" font-size="16" fill="#087F5B" font-weight="750" text-anchor="start">BULLISH</text>
+<rect x="400" y="96" width="172" height="52" rx="6" fill="#EEF3F8" stroke="#CDD6E1" stroke-width="1.2"/>
+<text x="412" y="115" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">Horizon</text>
+<text x="412" y="137" font-size="16" fill="#14243A" font-weight="750" text-anchor="start">24 hours</text>
+<rect x="578" y="96" width="172" height="52" rx="6" fill="#FFF4D8" stroke="#CDD6E1" stroke-width="1.2"/>
+<text x="590" y="115" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">Readiness</text>
+<text x="590" y="137" font-size="16" fill="#8A5510" font-weight="750" text-anchor="start">NOT READY</text>
+<rect x="44" y="164" width="4" height="17" rx="0" fill="#C9A44C" stroke="none" stroke-width="1.5"/>
+<text x="56" y="178" font-size="14" fill="#14243A" font-weight="700" text-anchor="start">Direction by timeframe</text>
+<text x="750" y="178" font-size="10.5" fill="#556276" font-weight="400" text-anchor="end">Only hourly candles exist in this sample</text>
+<rect x="44" y="188" width="706" height="21" rx="0" fill="#0B1F35" stroke="none" stroke-width="1.5"/>
+<text x="56" y="202.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">TIMEFRAME</text>
+<text x="190" y="202.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">DIRECTION</text>
+<text x="330" y="202.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">STRUCTURE</text>
+<text x="560" y="202.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">KEY LEVEL</text>
+<rect x="44" y="209" width="706" height="20" rx="0" fill="#F2F5F8" stroke="none" stroke-width="1.5"/>
+<text x="56" y="223" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">MN</text>
+<rect x="190" y="209.5" width="92" height="19" rx="9" fill="#E9ECF1" stroke="#556276" stroke-width="0.8"/>
+<text x="236.0" y="223.0" font-size="10" fill="#556276" font-weight="700" text-anchor="middle">UNAVAILABLE</text>
+<text x="330" y="223" font-size="11" fill="#556276" font-weight="400" text-anchor="start">—</text>
+<text x="56" y="243" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">W1</text>
+<rect x="190" y="229.5" width="92" height="19" rx="9" fill="#E9ECF1" stroke="#556276" stroke-width="0.8"/>
+<text x="236.0" y="243.0" font-size="10" fill="#556276" font-weight="700" text-anchor="middle">UNAVAILABLE</text>
+<text x="330" y="243" font-size="11" fill="#556276" font-weight="400" text-anchor="start">—</text>
+<rect x="44" y="249" width="706" height="20" rx="0" fill="#F2F5F8" stroke="none" stroke-width="1.5"/>
+<text x="56" y="263" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">D1</text>
+<rect x="190" y="249.5" width="92" height="19" rx="9" fill="#E9ECF1" stroke="#556276" stroke-width="0.8"/>
+<text x="236.0" y="263.0" font-size="10" fill="#556276" font-weight="700" text-anchor="middle">UNAVAILABLE</text>
+<text x="330" y="263" font-size="11" fill="#556276" font-weight="400" text-anchor="start">—</text>
+<text x="56" y="283" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">H4</text>
+<rect x="190" y="269.5" width="92" height="19" rx="9" fill="#E8F5EE" stroke="#087F5B" stroke-width="0.8"/>
+<text x="236.0" y="283.0" font-size="10" fill="#087F5B" font-weight="700" text-anchor="middle">BULLISH</text>
+<text x="330" y="283" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">Close above its 10-bar average</text>
+<text x="560" y="283" font-size="11" fill="#14243A" font-weight="600" text-anchor="start">98,651</text>
+<rect x="44" y="289" width="706" height="20" rx="0" fill="#F2F5F8" stroke="none" stroke-width="1.5"/>
+<text x="56" y="303" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">H1</text>
+<rect x="190" y="289.5" width="92" height="19" rx="9" fill="#E8F5EE" stroke="#087F5B" stroke-width="0.8"/>
+<text x="236.0" y="303.0" font-size="10" fill="#087F5B" font-weight="700" text-anchor="middle">BULLISH</text>
+<text x="330" y="303" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">Close above its 24-bar average</text>
+<text x="560" y="303" font-size="11" fill="#14243A" font-weight="600" text-anchor="start">98,907</text>
+<text x="56" y="323" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">M30</text>
+<rect x="190" y="309.5" width="92" height="19" rx="9" fill="#E9ECF1" stroke="#556276" stroke-width="0.8"/>
+<text x="236.0" y="323.0" font-size="10" fill="#556276" font-weight="700" text-anchor="middle">UNAVAILABLE</text>
+<text x="330" y="323" font-size="11" fill="#556276" font-weight="400" text-anchor="start">—</text>
+<rect x="44" y="329" width="706" height="20" rx="0" fill="#F2F5F8" stroke="none" stroke-width="1.5"/>
+<text x="56" y="343" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">M15</text>
+<rect x="190" y="329.5" width="92" height="19" rx="9" fill="#E9ECF1" stroke="#556276" stroke-width="0.8"/>
+<text x="236.0" y="343.0" font-size="10" fill="#556276" font-weight="700" text-anchor="middle">UNAVAILABLE</text>
+<text x="330" y="343" font-size="11" fill="#556276" font-weight="400" text-anchor="start">—</text>
+<text x="56" y="363" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">M10</text>
+<rect x="190" y="349.5" width="92" height="19" rx="9" fill="#E9ECF1" stroke="#556276" stroke-width="0.8"/>
+<text x="236.0" y="363.0" font-size="10" fill="#556276" font-weight="700" text-anchor="middle">UNAVAILABLE</text>
+<text x="330" y="363" font-size="11" fill="#556276" font-weight="400" text-anchor="start">—</text>
+<rect x="44" y="369" width="706" height="20" rx="0" fill="#F2F5F8" stroke="none" stroke-width="1.5"/>
+<text x="56" y="383" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">M5</text>
+<rect x="190" y="369.5" width="92" height="19" rx="9" fill="#E9ECF1" stroke="#556276" stroke-width="0.8"/>
+<text x="236.0" y="383.0" font-size="10" fill="#556276" font-weight="700" text-anchor="middle">UNAVAILABLE</text>
+<text x="330" y="383" font-size="11" fill="#556276" font-weight="400" text-anchor="start">—</text>
+<text x="56" y="403" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">M3</text>
+<rect x="190" y="389.5" width="92" height="19" rx="9" fill="#E9ECF1" stroke="#556276" stroke-width="0.8"/>
+<text x="236.0" y="403.0" font-size="10" fill="#556276" font-weight="700" text-anchor="middle">UNAVAILABLE</text>
+<text x="330" y="403" font-size="11" fill="#556276" font-weight="400" text-anchor="start">—</text>
+<rect x="44" y="409" width="706" height="20" rx="0" fill="#F2F5F8" stroke="none" stroke-width="1.5"/>
+<text x="56" y="423" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">M1</text>
+<rect x="190" y="409.5" width="92" height="19" rx="9" fill="#E9ECF1" stroke="#556276" stroke-width="0.8"/>
+<text x="236.0" y="423.0" font-size="10" fill="#556276" font-weight="700" text-anchor="middle">UNAVAILABLE</text>
+<text x="330" y="423" font-size="11" fill="#556276" font-weight="400" text-anchor="start">—</text>
+<rect x="44" y="444" width="4" height="17" rx="0" fill="#C9A44C" stroke="none" stroke-width="1.5"/>
+<text x="56" y="458" font-size="14" fill="#14243A" font-weight="700" text-anchor="start">Ten-domain direction</text>
+<text x="750" y="458" font-size="10.5" fill="#556276" font-weight="400" text-anchor="end">Equal weights. Description only, not a probability</text>
+<rect x="44" y="468" width="706" height="21" rx="0" fill="#0B1F35" stroke="none" stroke-width="1.5"/>
+<text x="56" y="482.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">ID</text>
+<text x="92" y="482.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">DOMAIN</text>
+<text x="330" y="482.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">DIRECTION</text>
+<text x="452" y="482.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">SCORE</text>
+<text x="510" y="482.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">FROM</text>
+<rect x="44" y="489" width="706" height="20" rx="0" fill="#F2F5F8" stroke="none" stroke-width="1.5"/>
+<text x="56" y="503" font-size="11" fill="#556276" font-weight="700" text-anchor="start">D01</text>
+<text x="92" y="503" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">News, events &amp; sentiment</text>
+<rect x="330" y="489.5" width="92" height="19" rx="9" fill="#EEF3F8" stroke="#245A81" stroke-width="0.8"/>
+<text x="376.0" y="503.0" font-size="10" fill="#245A81" font-weight="700" text-anchor="middle">SIDEWAYS</text>
+<text x="462" y="503" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">0</text>
+<text x="510" y="503" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">A03: event risk</text>
+<text x="56" y="523" font-size="11" fill="#556276" font-weight="700" text-anchor="start">D02</text>
+<text x="92" y="523" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">Global macro &amp; cross-asset</text>
+<rect x="330" y="509.5" width="92" height="19" rx="9" fill="#E8F5EE" stroke="#087F5B" stroke-width="0.8"/>
+<text x="376.0" y="523.0" font-size="10" fill="#087F5B" font-weight="700" text-anchor="middle">BULLISH</text>
+<text x="462" y="523" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">+1</text>
+<text x="510" y="523" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">A01: dollar index change 5d</text>
+<rect x="44" y="529" width="706" height="20" rx="0" fill="#F2F5F8" stroke="none" stroke-width="1.5"/>
+<text x="56" y="543" font-size="11" fill="#556276" font-weight="700" text-anchor="start">D03</text>
+<text x="92" y="543" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">Institutional capital &amp; stablecoins</text>
+<rect x="330" y="529.5" width="92" height="19" rx="9" fill="#E8F5EE" stroke="#087F5B" stroke-width="0.8"/>
+<text x="376.0" y="543.0" font-size="10" fill="#087F5B" font-weight="700" text-anchor="middle">BULLISH</text>
+<text x="462" y="543" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">+1</text>
+<text x="510" y="543" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">A02: stablecoin change 7d</text>
+<text x="56" y="563" font-size="11" fill="#556276" font-weight="700" text-anchor="start">D04</text>
+<text x="92" y="563" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">On-chain &amp; exchange flows</text>
+<rect x="330" y="549.5" width="92" height="19" rx="9" fill="#E8F5EE" stroke="#087F5B" stroke-width="0.8"/>
+<text x="376.0" y="563.0" font-size="10" fill="#087F5B" font-weight="700" text-anchor="middle">BULLISH</text>
+<text x="462" y="563" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">+1</text>
+<text x="510" y="563" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">B04: exchange netflow</text>
+<rect x="44" y="569" width="706" height="20" rx="0" fill="#F2F5F8" stroke="none" stroke-width="1.5"/>
+<text x="56" y="583" font-size="11" fill="#556276" font-weight="700" text-anchor="start">D05</text>
+<text x="92" y="583" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">Futures, options &amp; derivatives</text>
+<rect x="330" y="569.5" width="92" height="19" rx="9" fill="#E8F5EE" stroke="#087F5B" stroke-width="0.8"/>
+<text x="376.0" y="583.0" font-size="10" fill="#087F5B" font-weight="700" text-anchor="middle">BULLISH</text>
+<text x="462" y="583" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">+1</text>
+<text x="510" y="583" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">B05: basis pct, oi change pct</text>
+<text x="56" y="603" font-size="11" fill="#556276" font-weight="700" text-anchor="start">D06</text>
+<text x="92" y="603" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">Higher-timeframe structure</text>
+<rect x="330" y="589.5" width="92" height="19" rx="9" fill="#E9ECF1" stroke="#556276" stroke-width="0.8"/>
+<text x="376.0" y="603.0" font-size="10" fill="#556276" font-weight="700" text-anchor="middle">UNAVAILABLE</text>
+<text x="462" y="603" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">—</text>
+<text x="510" y="603" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">No qualified data</text>
+<rect x="44" y="609" width="706" height="20" rx="0" fill="#F2F5F8" stroke="none" stroke-width="1.5"/>
+<text x="56" y="623" font-size="11" fill="#556276" font-weight="700" text-anchor="start">D07</text>
+<text x="92" y="623" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">Intraday price &amp; momentum</text>
+<rect x="330" y="609.5" width="92" height="19" rx="9" fill="#E8F5EE" stroke="#087F5B" stroke-width="0.8"/>
+<text x="376.0" y="623.0" font-size="10" fill="#087F5B" font-weight="700" text-anchor="middle">BULLISH</text>
+<text x="462" y="623" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">+1</text>
+<text x="510" y="623" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">C08: trend pct</text>
+<text x="56" y="643" font-size="11" fill="#556276" font-weight="700" text-anchor="start">D08</text>
+<text x="92" y="643" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">Liquidity &amp; swing structure</text>
+<rect x="330" y="629.5" width="92" height="19" rx="9" fill="#E9ECF1" stroke="#556276" stroke-width="0.8"/>
+<text x="376.0" y="643.0" font-size="10" fill="#556276" font-weight="700" text-anchor="middle">UNAVAILABLE</text>
+<text x="462" y="643" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">—</text>
+<text x="510" y="643" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">No qualified data</text>
+<rect x="44" y="649" width="706" height="20" rx="0" fill="#F2F5F8" stroke="none" stroke-width="1.5"/>
+<text x="56" y="663" font-size="11" fill="#556276" font-weight="700" text-anchor="start">D09</text>
+<text x="92" y="663" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">Order flow, volume profile &amp; VWAP</text>
+<rect x="330" y="649.5" width="92" height="19" rx="9" fill="#E8F5EE" stroke="#087F5B" stroke-width="0.8"/>
+<text x="376.0" y="663.0" font-size="10" fill="#087F5B" font-weight="700" text-anchor="middle">BULLISH</text>
+<text x="462" y="663" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">+1</text>
+<text x="510" y="663" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">C09: vwap gap pct</text>
+<text x="56" y="683" font-size="11" fill="#556276" font-weight="700" text-anchor="start">D10</text>
+<text x="92" y="683" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">Quant, volatility &amp; regime</text>
+<rect x="330" y="669.5" width="92" height="19" rx="9" fill="#E8F5EE" stroke="#087F5B" stroke-width="0.8"/>
+<text x="376.0" y="683.0" font-size="10" fill="#087F5B" font-weight="700" text-anchor="middle">BULLISH</text>
+<text x="462" y="683" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">+1</text>
+<text x="510" y="683" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">C07: return z</text>
+<rect x="44" y="698" width="706" height="46" rx="6" fill="#EEF3F8" stroke="#CDD6E1" stroke-width="1"/>
+<text x="58" y="726" font-size="16" fill="#245A81" font-weight="750" text-anchor="start">Alignment score +87.5</text>
+<text x="736" y="719" font-size="11" fill="#14243A" font-weight="600" text-anchor="end">8 domains assessed, 2 unavailable</text>
+<text x="736" y="735" font-size="11" fill="#C62828" font-weight="600" text-anchor="end">+87.5 does not mean an 87.5% chance of rising</text>
+<rect x="44" y="760" width="4" height="17" rx="0" fill="#C9A44C" stroke="none" stroke-width="1.5"/>
+<text x="56" y="774" font-size="14" fill="#14243A" font-weight="700" text-anchor="start">Priority price levels</text>
+<text x="750" y="774" font-size="10.5" fill="#556276" font-weight="400" text-anchor="end">Day boundary: 00:00 UTC. Weekly and monthly levels: UNAVAILABLE</text>
+<rect x="44" y="784" width="706" height="21" rx="0" fill="#0B1F35" stroke="none" stroke-width="1.5"/>
+<text x="56" y="798.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">CODE</text>
+<text x="116" y="798.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">LEVEL</text>
+<text x="300" y="798.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">PRICE</text>
+<text x="390" y="798.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">GAP</text>
+<text x="470" y="798.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">GAP %</text>
+<text x="540" y="798.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">ATR</text>
+<text x="610" y="798.5" font-size="10" fill="#FFFFFF" font-weight="700" text-anchor="start">PRIORITY</text>
+<rect x="44" y="805" width="706" height="23" rx="0" fill="#F2F5F8" stroke="none" stroke-width="1.5"/>
+<text x="56" y="821" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">CDH</text>
+<text x="116" y="821" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">Current day high</text>
+<text x="300" y="821" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">100,093</text>
+<text x="390" y="821" font-size="11" fill="#087F5B" font-weight="600" text-anchor="start">+93</text>
+<text x="470" y="821" font-size="11" fill="#087F5B" font-weight="400" text-anchor="start">+0.09%</text>
+<text x="540" y="821" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">0.2</text>
+<text x="610" y="822" font-size="13" fill="#9A7418" font-weight="400" text-anchor="start">★★☆☆☆</text>
+<text x="56" y="844" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">PDH</text>
+<text x="116" y="844" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">Previous day high</text>
+<text x="300" y="844" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">99,111</text>
+<text x="390" y="844" font-size="11" fill="#C62828" font-weight="600" text-anchor="start">-889</text>
+<text x="470" y="844" font-size="11" fill="#C62828" font-weight="400" text-anchor="start">-0.89%</text>
+<text x="540" y="844" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">2.3</text>
+<text x="610" y="845" font-size="13" fill="#9A7418" font-weight="400" text-anchor="start">★★☆☆☆</text>
+<rect x="44" y="851" width="706" height="23" rx="0" fill="#F2F5F8" stroke="none" stroke-width="1.5"/>
+<text x="56" y="867" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">VWAP</text>
+<text x="116" y="867" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">24-hour candle VWAP</text>
+<text x="300" y="867" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">98,876</text>
+<text x="390" y="867" font-size="11" fill="#C62828" font-weight="600" text-anchor="start">-1,124</text>
+<text x="470" y="867" font-size="11" fill="#C62828" font-weight="400" text-anchor="start">-1.12%</text>
+<text x="540" y="867" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">2.9</text>
+<text x="610" y="868" font-size="13" fill="#9A7418" font-weight="400" text-anchor="start">★★☆☆☆</text>
+<text x="56" y="890" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">H1SH</text>
+<text x="116" y="890" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">Last H1 swing high</text>
+<text x="300" y="890" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">98,794</text>
+<text x="390" y="890" font-size="11" fill="#C62828" font-weight="600" text-anchor="start">-1,206</text>
+<text x="470" y="890" font-size="11" fill="#C62828" font-weight="400" text-anchor="start">-1.21%</text>
+<text x="540" y="890" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">3.1</text>
+<text x="610" y="891" font-size="13" fill="#9A7418" font-weight="400" text-anchor="start">★★☆☆☆</text>
+<rect x="44" y="897" width="706" height="23" rx="0" fill="#F2F5F8" stroke="none" stroke-width="1.5"/>
+<text x="56" y="913" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">PDC</text>
+<text x="116" y="913" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">Previous day close</text>
+<text x="300" y="913" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">98,686</text>
+<text x="390" y="913" font-size="11" fill="#C62828" font-weight="600" text-anchor="start">-1,314</text>
+<text x="470" y="913" font-size="11" fill="#C62828" font-weight="400" text-anchor="start">-1.31%</text>
+<text x="540" y="913" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">3.4</text>
+<text x="610" y="914" font-size="13" fill="#9A7418" font-weight="400" text-anchor="start">★☆☆☆☆</text>
+<text x="56" y="936" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">CDL</text>
+<text x="116" y="936" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">Current day low</text>
+<text x="300" y="936" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">98,227</text>
+<text x="390" y="936" font-size="11" fill="#C62828" font-weight="600" text-anchor="start">-1,773</text>
+<text x="470" y="936" font-size="11" fill="#C62828" font-weight="400" text-anchor="start">-1.77%</text>
+<text x="540" y="936" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">4.6</text>
+<text x="610" y="937" font-size="13" fill="#9A7418" font-weight="400" text-anchor="start">★☆☆☆☆</text>
+<rect x="44" y="943" width="706" height="23" rx="0" fill="#F2F5F8" stroke="none" stroke-width="1.5"/>
+<text x="56" y="959" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">H1SL</text>
+<text x="116" y="959" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">Last H1 swing low</text>
+<text x="300" y="959" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">98,227</text>
+<text x="390" y="959" font-size="11" fill="#C62828" font-weight="600" text-anchor="start">-1,773</text>
+<text x="470" y="959" font-size="11" fill="#C62828" font-weight="400" text-anchor="start">-1.77%</text>
+<text x="540" y="959" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">4.6</text>
+<text x="610" y="960" font-size="13" fill="#9A7418" font-weight="400" text-anchor="start">★★☆☆☆</text>
+<text x="56" y="982" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">PDL</text>
+<text x="116" y="982" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">Previous day low</text>
+<text x="300" y="982" font-size="11.5" fill="#14243A" font-weight="700" text-anchor="start">97,159</text>
+<text x="390" y="982" font-size="11" fill="#C62828" font-weight="600" text-anchor="start">-2,841</text>
+<text x="470" y="982" font-size="11" fill="#C62828" font-weight="400" text-anchor="start">-2.84%</text>
+<text x="540" y="982" font-size="11" fill="#16203a" font-weight="400" text-anchor="start">7.3</text>
+<text x="610" y="983" font-size="13" fill="#9A7418" font-weight="400" text-anchor="start">★☆☆☆☆</text>
+<text x="44" y="1010" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">Stars count how many of five documented tests a level passes: structure, horizon, confluence, distance and use in the</text>
+<text x="44" y="1025" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">plan. They show reading priority, not the chance of price reaching the level. A gap above zero only means the level is</text>
+<text x="44" y="1040" font-size="10.5" fill="#556276" font-weight="400" text-anchor="start">above the price.</text>
+</svg>

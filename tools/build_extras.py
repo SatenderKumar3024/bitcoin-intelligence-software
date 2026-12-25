@@ -23,7 +23,7 @@ def pill(v, x, y, text, color, w=78):
 # ---------------------------------------------------------------- reference visuals
 
 def file_map():
-    v = Svg("10-file-map", 1000, 640, "BIS file map", "README leads to eight guides, ten source files, the five-page visual guide and the working code.")
+    v = Svg("10-file-map", 1000, 806, "BIS file map", "README leads to the visual guide, eight guides, thirteen source files and the working code, plus modules, sample report and history.")
     v.head("File map: main file, then sub-files", "Start at the top. Every page links to the next one.")
     v.rect(350, 96, 300, 60, NAVY, NAVY)
     v.text(500, 122, "README.md", 18, WHITE, 750, "middle")
@@ -33,7 +33,7 @@ def file_map():
     cols = (
         ("docs/visual-guide/", "See it: five pages", "orange", ["1. The big picture", "2. One number's journey", "3. Inside the team", "4. The eight gates", "5. After the decision", "PDF to print or share"]),
         ("docs/", "Learn it: eight guides", "blue", ["1. Architecture", "2. Session workflow", "3. Data and connectors", "4. Quantitative engine", "5. Analysts and CEO", "6. Gates and report", "7. Storage and learning", "8. Design review"]),
-        ("docs/source/", "Look it up: ten files", "purple", ["1. System layers", "2. Instruments (80)", "3. Integration groups", "4. Quant engines", "5. Specialist analysts", "6. Department managers", "7. CEO", "8. Decision gates", "9. Reports", "10. Formulas (20)"]),
+        ("docs/source/", "Look it up: 13 files", "purple", ["1. System layers", "2. Instruments (80)", "3. Integration groups", "4. Quant engines", "5. Specialist analysts", "6. Department managers", "7. CEO", "8. Decision gates", "9. Reports", "10. Formulas (20)", "11. Evidence records", "12. Formula registry (107)", "13. Tests"]),
         ("bis_walkthrough/", "Run it: working code", "teal", ["firewall.py", "models.py", "formulas.py", "organization.py", "gates.py", "session.py", "scenarios.py"]),
     )
     for i, (path, title, color, files) in enumerate(cols):
@@ -47,6 +47,10 @@ def file_map():
             v.arrow(f"M{x + 10} {y - (10 if j == 0 else 17)}V{y + 14}H{x + 22}", head=False, live=False)
             v.rect(x + 24, y, 198, 28, TINT[color], LINE, 6, 1)
             v.text(x + 34, y + 19, name, 13)
+    for i, (path, what) in enumerate((("docs/modules/", "The seven master modules explained"), ("docs/sample-report/", "A finished six-page example"), ("docs/development-history.md", "From V0.1 to V1.0"))):
+        v.rect(32 + i * 318, 726, 300, 56, TINT["indigo"], COLOR["indigo"])
+        v.text(182 + i * 318, 750, path, 14, COLOR["indigo"], 750, "middle")
+        v.text(182 + i * 318, 770, what, 13, INK, 400, "middle")
     v.save()
 
 
@@ -72,12 +76,12 @@ def instruments():
 
 def integrations():
     v = Svg("12-integrations", 1000, 560, "Ten integration groups feeding BIS", "Ten data and computing integrations send live data into the validation firewall.")
-    v.head("Ten integration groups, one entrance", "Every source enters through the same nine checks. None reaches an analyst directly.")
+    v.head("Ten integration groups, one entrance", "Every source enters through the same 15 gates. None reaches an analyst directly.")
     v.rect(390, 116, 220, 408, NAVY, NAVY)
     v.tile("shield", 480, 206, "teal")
     v.text(500, 280, "Layer 04", 14, PALE, 600, "middle")
     v.text(500, 306, "Quality firewall", 19, WHITE, 750, "middle")
-    v.text(500, 332, "Nine checks", 14, PALE, 400, "middle")
+    v.text(500, 332, "V01 to V15", 14, PALE, 400, "middle")
     v.text(500, 402, "MotherDuck: pending", 13, "#ffd089", 600, "middle")
     v.text(500, 424, "CoinGlass: optional", 13, "#ffd089", 600, "middle")
     colors = ["teal", "purple", "purple", "blue", "blue", "teal", "orange", "purple", "slate", "slate"]
@@ -115,25 +119,25 @@ def ceo():
         v.text(x + 42, y + 34, step, 15, INK, 650)
         if i % 3 < 2:
             v.arrow(f"M{x + 284} {y + 28}H{x + 304}")
-    v.text(500, 458, "Output: a proposal. Eight gates must still approve it.", 15, COLOR["indigo"], 700, "middle")
+    v.text(500, 458, "Output: D1, sealed only after gates G01 to G08", 15, COLOR["indigo"], 700, "middle")
     v.save()
 
 
 def report():
-    v = Svg("14-report", 1000, 430, "The five-page intelligence report", "Five report pages in order: executive, macro, crypto, quantitative and final decision.")
-    v.head("The five-page report", "Planned output. The system does not produce this PDF yet.")
-    colors = ("blue", "teal", "purple", "orange", "indigo")
+    v = Svg("14-report", 1000, 430, "The six-page intelligence report", "Six report pages in order, from the title page to the final trading terminal.")
+    v.head("The six-page report", "The layout defined in BIS-06. See the finished sample in docs/sample-report.")
+    colors = ("indigo", "purple", "blue", "teal", "green", "orange")
     for i, (p, color) in enumerate(zip(S["report_pages"], colors)):
-        x = 32 + i * 191
-        v.rect(x, 98, 172, 300, WHITE, COLOR[color])
-        v.rect(x, 98, 172, 44, COLOR[color], COLOR[color])
+        x = 32 + i * 159
+        v.rect(x, 98, 144, 300, WHITE, COLOR[color])
+        v.rect(x, 98, 144, 44, COLOR[color], COLOR[color])
         v.text(x + 14, 126, f"PAGE {p['id']:02}", 14, WHITE, 750)
-        v.lines(x + 14, 168, p["name"], 17, 15, INK, 19, 700)
-        v.lines(x + 14, 226, p["content"], 21, 13, MUTED, 18)
+        v.lines(x + 14, 168, p["name"], 16, 13, INK, 17, 700)
+        v.lines(x + 14, 262, p["content"], 18, 12.5, MUTED, 18)
         for j in range(3):
-            v.rect(x + 14, 342 + j * 15, (144, 118, 132)[j], 6, TINT[color], TINT[color], 3)
-        if i < 4:
-            v.arrow(f"M{x + 172} 248H{x + 189}")
+            v.rect(x + 14, 356 + j * 13, (116, 92, 104)[j], 6, TINT[color], TINT[color], 3)
+        if i < 5:
+            v.arrow(f"M{x + 144} 248H{x + 157}")
     v.save()
 
 
@@ -172,7 +176,7 @@ def page(n, title, sub, desc):
 def page1():
     v = page(1, "The big picture", "Six jobs turn raw market data into one careful answer.", "Collect, validate, compute, analyze, decide and learn, connected in a loop.")
     jobs = (("COLLECT", "folder", "blue", "Your charts and notes, plus ten outside sources", "Layers 1-3"),
-            ("VALIDATE", "shield", "teal", "Nine checks remove wrong, old or untraceable data", "Layer 4"),
+            ("VALIDATE", "shield", "teal", "15 gates remove wrong, old or untraceable data", "Layer 4"),
             ("COMPUTE", "calc", "teal", "Python calculates each number once", "Layer 5"),
             ("ANALYZE", "people", "purple", "Nine analysts work alone, then three managers challenge them", "Layers 6-7"),
             ("DECIDE", "gate", "indigo", "The CEO engine proposes. Eight gates can say no", "Layers 8-9"),
@@ -194,10 +198,10 @@ def page1():
 
 
 def page2():
-    v = page(2, "One number's journey", "Follow an order-book reading, and see what happens to a bad one.", "A good reading of 650 bids and 350 asks passes nine checks, becomes 0.300 and reaches analyst 6. A three-hour-old reading is rejected.")
+    v = page(2, "One number's journey", "Follow an order-book reading, and see what happens to a bad one.", "A good reading of 650 bids and 350 asks passes the validation gates, becomes 0.300 and reaches analyst 6. A three-hour-old reading is rejected.")
     v.text(32, 116, "A good reading", 17, COLOR["green"], 750)
-    boxes = (("Arrives", "650 BTC of bids", "350 BTC of asks", "blue"), ("Nine checks", "2 minutes old", "Correct unit: PASS", "teal"),
-             ("Becomes a feature", "(650 - 350) / 1,000", "= +0.300", "purple"), ("Analyst 6", "0.300 is above 0.2", "View: bullish", "green"))
+    boxes = (("Arrives", "650 BTC of bids", "350 BTC of asks", "blue"), ("15 gates", "20 seconds old", "Correct unit: PASS", "teal"),
+             ("Becomes a feature", "(650 - 350) / 1,000", "= +0.300", "purple"), ("Analyst B06", "0.300 is above 0.2", "View: bullish", "green"))
     for i, (a, b, c, color) in enumerate(boxes):
         x = 32 + i * 240
         v.rect(x, 130, 216, 124, TINT[color], COLOR[color])
@@ -208,8 +212,8 @@ def page2():
             v.arrow(f"M{x + 216} 192H{x + 238}")
     v.pulse("M140 242H860", "#f0a030", 6)
     v.text(32, 304, "The same reading, three hours late", 17, COLOR["red"], 750)
-    bad = (("Arrives", "650 BTC of bids", "350 BTC of asks", "blue"), ("Freshness check", "3 hours old", "Limit 6 minutes: FAIL", "red"),
-           ("No feature", "Left missing", "Never guessed", "slate"), ("Analyst 6", "Has no input", "Insufficient data", "orange"))
+    bad = (("Arrives", "650 BTC of bids", "350 BTC of asks", "blue"), ("Freshness check", "3 hours old", "Limit 30 seconds: FAIL", "red"),
+           ("No feature", "Left missing", "Never guessed", "slate"), ("Analyst B06", "Has no input", "Insufficient data", "orange"))
     for i, (a, b, c, color) in enumerate(bad):
         x = 32 + i * 240
         v.rect(x, 318, 216, 124, TINT[color], COLOR[color])
@@ -219,12 +223,12 @@ def page2():
         if i < 3:
             v.arrow(f"M{x + 216} 380H{x + 238}", dash=i > 0)
     v.pulse("M140 430H380", COLOR["red"], 3)
-    v.text(32, 490, "The nine checks", 17, INK, 750)
-    for i, c in enumerate(S["quality_checks"]):
-        x, y = 32 + (i % 3) * 318, 504 + (i // 3) * 50
-        v.rect(x, y, 300, 40, WHITE, COLOR["teal"])
-        v.text(x + 16, y + 26, i + 1, 15, COLOR["teal"], 750)
-        v.text(x + 42, y + 26, c, 15, INK, 600)
+    v.text(32, 484, "The 15 validation gates", 17, INK, 750)
+    for i, c in enumerate(S["firewall"]):
+        x, y = 32 + (i % 3) * 318, 496 + (i // 3) * 33
+        v.rect(x, y, 300, 28, WHITE, COLOR["teal"], 7, 1)
+        v.text(x + 14, y + 19, c["code"], 13, COLOR["teal"], 750)
+        v.text(x + 52, y + 19, c["name"], 14, INK, 600)
     v.save("visual-guide")
 
 
@@ -238,13 +242,13 @@ def page3():
             y = 142 + j * 78
             view = VIEW[RUN.reports[a["id"] - 1]["view"]]
             v.rect(x + 10, y, 280, 70)
-            v.lines(x + 24, y + 25, f"{a['id']}. {a['name'].replace(' Analyst', '')}", 30, 14, INK, 18, 650)
+            v.lines(x + 24, y + 25, f"{a['code']} {a['name'].replace(' Analyst', '')}", 30, 14, INK, 18, 650)
             pill(v, x + 202, y + 40, view, VIEW_COLOR[view])
         v.arrow(f"M{mid} 380V414")
         v.pulse(f"M{mid} 380V413", COLOR[color], 2, i * .4)
         view = VIEW[RUN.managers[i]["view"]]
         v.rect(x, 416, 300, 70, TINT["orange"], COLOR["orange"])
-        v.text(x + 16, 443, f"MANAGER {d['id']}", 13, COLOR["orange"], 750)
+        v.text(x + 16, 443, f"MANAGER {d['manager_code']}", 13, COLOR["orange"], 750)
         v.text(x + 16, 467, "At least two agree, none opposes", 12, MUTED)
         pill(v, x + 210, 426, view, VIEW_COLOR[view])
         v.arrow(f"M{mid} 486V520")
@@ -257,7 +261,7 @@ def page3():
 
 
 def page4():
-    v = page(4, "The eight gates", "The same proposal meets eight checks. One failure is enough to stop it.", "Seven gates pass and Gate 6 fails because no calibrated model exists. The final decision is stand aside.")
+    v = page(4, "The eight gates", "The same proposal meets eight checks. One failure is enough to stop it.", "Seven gates pass and G06 fails because the strict policy needs a validated model. The final decision is stand aside.")
     v.rect(350, 100, 300, 48, COLOR["indigo"], COLOR["indigo"])
     v.text(500, 130, f"Proposal: {RUN.ceo['proposal']}", 17, WHITE, 750, "middle")
     v.arrow("M500 148V168")
@@ -265,7 +269,7 @@ def page4():
         x, y = 32 + (i % 4) * 238, 170 + (i // 4) * 172
         color = "green" if r["passed"] else "red"
         v.rect(x, y, 222, 152, TINT[color], COLOR[color], sw=1.5 if r["passed"] else 3.5)
-        v.text(x + 16, y + 30, f"{g['id']}. {g['name']}", 15, INK, 750)
+        v.text(x + 16, y + 30, f"{g['code']} {g['name']}", 13, INK, 750)
         v.lines(x + 16, y + 55, g["question"], 27, 13, MUTED, 18)
         pill(v, x + 16, y + 116, "PASS" if r["passed"] else "FAIL", color, 60)
         if i % 4 < 3:
@@ -274,8 +278,8 @@ def page4():
     v.arrow("M381 494V534")
     v.rect(32, 536, 936, 116, COLOR["slate"], COLOR["slate"])
     v.text(500, 578, "STAND ASIDE", 28, WHITE, 750, "middle")
-    v.text(500, 608, "No calibrated probability model exists, so Gate 6 fails.", 16, WHITE, 500, "middle")
-    v.text(500, 633, "Eight bullish analysts cannot overrule it.", 15, "#dfe4ee", 400, "middle")
+    v.text(500, 608, "The strict policy needs a validated probability model, so G06 fails.", 16, WHITE, 500, "middle")
+    v.text(500, 633, "With the flexible policy, this would be a conditional BUY marked NOT VALIDATED.", 15, "#dfe4ee", 400, "middle")
     v.save("visual-guide")
 
 
@@ -306,7 +310,7 @@ def page5():
             v.rect(x, y, 222, 56, TINT[color], COLOR[color])
             v.text(x + 12, y + 24, step["id"], 15, COLOR[color], 750)
             v.lines(x + 38, y + 24, step["name"], 24, 13, INK, 17, 600)
-    v.text(500, 650, "Step 9 is the key: it can unlock Gate 6.", 16, COLOR["orange"], 750, "middle")
+    v.text(500, 650, "Step 9 is the key: it can give G06 a validated model.", 16, COLOR["orange"], 750, "middle")
     v.save("visual-guide")
 
 
@@ -314,7 +318,8 @@ def page5():
 
 SOURCES = [("01-system-layers", "System layers", "10 layers"), ("02-instruments", "Instruments", "80 instruments"), ("03-integration-groups", "Integration groups", "10 groups"),
            ("04-quant-engines", "Quant engines", "8 engines"), ("05-specialist-analysts", "Specialist analysts", "9 analysts"), ("06-department-managers", "Department managers", "3 managers"),
-           ("07-ceo", "CEO", "1 owner, 1 engine"), ("08-decision-gates", "Decision gates", "8 gates"), ("09-reports", "Reports", "5 pages"), ("10-formulas", "Formulas", "20 formulas")]
+           ("07-ceo", "CEO", "1 owner, 1 engine"), ("08-decision-gates", "Decision gates", "8 gates"), ("09-reports", "Reports", "5 pages"), ("10-formulas", "Formulas", "20 formulas, explained"),
+           ("11-evidence-records", "Evidence records", "6 records"), ("12-formula-registry", "Formula registry", "87 research and 20 executive formulas"), ("13-tests", "Tests", "46 checks and gates")]
 
 
 def anchor(n, name):
@@ -331,8 +336,8 @@ def table(head, rows):
 def write(n, image, alt, body):
     name, title, _ = SOURCES[n - 1]
     left = f"[← {n - 1}. {SOURCES[n - 2][1]}]({SOURCES[n - 2][0]}.md)" if n > 1 else "[← Source index](README.md)"
-    right = f"[{n + 1}. {SOURCES[n][1]} →]({SOURCES[n][0]}.md)" if n < 10 else "[Source index →](README.md)"
-    nav = f"{left} · **Source {n} of 10** · {right}"
+    right = f"[{n + 1}. {SOURCES[n][1]} →]({SOURCES[n][0]}.md)" if n < 13 else "[Source index →](README.md)"
+    nav = f"{left} · **Source {n} of 13** · {right}"
     text = f"{nav}\n\n# {n}. {title}\n\n![{alt}](../images/{image}.svg)\n\n{body.strip()}\n\n---\n\n{nav}\n"
     (ROOT / "docs/source" / f"{name}.md").write_text(text, encoding="utf-8")
 
@@ -362,7 +367,7 @@ def sources():
           + "\n\nThe last column is a suggestion based on each analyst's role. The specification does not assign sources one by one.\n\n"
           "## Outside the ten\n\n| Service | State |\n|---|---|\n| MotherDuck | Proposed permanent database, not yet validated |\n| CoinGlass | Optional paid source for wider derivatives data |\n| Google Drive | Planned for configuration and document backups |\n\n"
           "## Rules for every connection\n\n1. Test it at the start of each session. Yesterday's access proves nothing.\n2. Call it only when the research needs it.\n3. Record the source and time of every value.\n4. If it fails, report the gap. Never invent a value.\n5. Keep passwords and API keys out of this repository.\n\n"
-          "**Missing:** no group provides Bitcoin ETF flows, which Analyst 2 needs. See the [design review](../08-design-review.md).")
+          "## Main and backup routes\n\n" + table(["Need", "First choice", "Backup"], load_config("modules")["routes"]) + "\n\nThese routes come from BIS-02. A backup is used only when the first choice fails. **Still weak:** structured access to ETF flows is incomplete, so check each value by hand.")
 
     num = {f["name"]: i for i, f in enumerate(FORMULAS, 1)}
     write(4, "04-engines", "Eight quantitative engines", "The engines run after validation and before any analyst starts. The full engine is not deployed. The formulas listed here work in the walkthrough code.\n\n" + "\n\n".join(
@@ -373,12 +378,12 @@ def sources():
     for d in S["departments"]:
         parts.append(f"## Department {d['id']}: {d['name']}")
         for a in d["analysts"]:
-            parts.append(f"### {a['id']}. {a['name']}\n\n**Question:** {a['question']}\n\n" + table(["", ""], [("Studies", a["scope"]), ("Suggested sources", a["sources"]), ("Delivers", a["delivers"]), ("Walkthrough rule", a["walkthrough_rule"] + "; the reverse is bearish")]))
+            parts.append(f"### {a['code']} {a['name']}\n\n*{a['mandate']}*\n\n**Question:** {a['question']}\n\n" + table(["", ""], [("Studies", a["scope"]), ("Suggested sources", a["sources"]), ("Delivers", a["delivers"]), ("Walkthrough rule", a["walkthrough_rule"] + "; the reverse is bearish")]))
     parts.append("The walkthrough rules are simple placeholders that show how information moves. They are not trading signals. The question, sources and deliverables are suggestions based on each role in the specification.")
     write(5, "05-organization", "Nine analysts in three departments", "\n\n".join(parts))
 
     write(6, "05-organization", "Three department managers", "\n\n".join(
-        f"## Manager {d['id']}: {d['manager']}\n\nReviews **{d['name']}**: " + ", ".join(f"{a['id']}. {a['name']}" for a in d["analysts"]) + "." for d in S["departments"])
+        f"## {d['manager_code']}: {d['manager']}\n\nReviews **{d['name']}**: " + ", ".join(f"{a['code']} {a['name']}" for a in d["analysts"]) + "." for d in S["departments"])
         + "\n\n## What every manager checks\n\n| Check | Question |\n|---|---|\n| Evidence | Are the sources and timestamps valid? |\n| Mathematics | Are the calculations and assumptions correct? |\n| Contradictions | Why do two analysts disagree? |\n| Dependency | Is the same evidence counted twice? |\n| Regime | Do these signals suit the current market? |\n| Uncertainty | What is missing or unreliable? |\n| Conclusion | What does the department say as a whole? |\n\n"
         "## How a conclusion is reached in the walkthrough\n\n| Analyst views | Manager's conclusion |\n|---|---|\n| Bullish, bullish, neutral | Bullish |\n| Bullish, neutral, neutral | Neutral |\n| Bullish, bullish, bearish | Neutral, with a contradiction reported |\n| Bullish, bullish, no data | Bullish, marked incomplete |\n\nA manager does not average opinions. One opposing analyst is a reason to investigate.")
 
@@ -386,17 +391,17 @@ def sources():
           "## CEO Intelligence Engine: Layer 08\n\nThe software that reads all nine reports and all three reviews. It then proposes a direction, an entry, an invalidation level and a target.\n\n"
           "| It keeps these apart | Meaning |\n|---|---|\n| Directional probability | How likely is the outcome? |\n| Evidence confidence | How complete and reliable is the data? |\n| Execution readiness | Do the technical conditions support the setup? |\n\n"
           "## Rule in the walkthrough\n\nAt least two departments must agree and none may oppose. Otherwise the proposal is STAND ASIDE. Levels use ATR: invalidation is 1.5 ATR from entry and the target is 3 ATR away. These are placeholders, not tested settings.\n\n"
-          "The specification asks for evidence weighting but gives no formula. That decision is still open in the [design review](../08-design-review.md).")
+          "BIS-05 does not allow invented weights. Until a fusion model is validated, evidence is reconciled in words, with each reason written down.")
 
     fix = {1: "Correct the data and run the session again", 2: "Refresh the data", 3: "Find the calculation error", 4: "Remove the duplicate or repeat the analysis", 5: "Investigate which source is right", 6: "Build and validate a model on unseen data", 7: "Define the levels, or stand aside", 8: "Correct the report"}
-    write(8, "06-gates", "Eight decision gates", "The gates run after the CEO engine proposes and before anything is released.\n\n" + table(["#", "Gate", "Question", "Clean demo result", "If it fails"],
-          [(g["id"], f"**{g['name']}**", g["question"], "Pass" if r["passed"] else "**Fail**", fix[g["id"]]) for g, r in zip(S["gates"], RUN.gates)])
+    write(8, "06-gates", "Eight decision gates", "The gates run after the CEO engine proposes and before anything is released.\n\n" + table(["Code", "Gate", "Question", "Clean demo result", "If it fails"],
+          [(g["code"], f"**{g['name']}**", g["question"], r["status"].capitalize() if r["passed"] else "**Fail**", fix[g["id"]]) for g, r in zip(S["gates"], RUN.gates)])
           + "\n\n## The rule\n\n```mermaid\nflowchart LR\n    A[Proposal] --> B{All eight pass?}\n    B -->|Yes| C[Release BUY, SELL<br/>or STAND ASIDE]\n    B -->|No| D[STAND ASIDE<br/>and state the reason]\n```\n\n"
-          "The walkthrough treats every gate as critical. The specification does not say which gates are critical, so this is the strictest reading.\n\n**Today:** Gate 6 fails in every honest run, because BIS has no calibrated model.")
+          "## G06 depends on your policy\n\nBIS-05 leaves one choice to the system owner:\n\n| Policy | Without a validated probability model | Try it |\n|---|---|---|\n| Strict | G06 fails and the answer is STAND ASIDE | `python -m bis_walkthrough` |\n| Flexible | G06 passes with limitations. A conditional BUY or SELL may be released, marked \"probability not validated\" | `python -m bis_walkthrough --policy qualitative` |\n\nThe walkthrough uses the strict policy unless told otherwise.\n\n## Possible results\n\nPASS, PASS WITH LIMITATIONS, FAIL, NOT EXECUTED or NOT APPLICABLE. A gate that was not run must never be shown as passed, and gate results are never averaged into one score.")
 
-    write(9, "14-report", "Five-page intelligence report", "\n\n".join(f"## Page {p['id']}: {p['name']}\n\n{p['content']}." for p in S["report_pages"])
+    write(9, "14-report", "Six-page intelligence report", "\n\n".join(f"## Page {p['id']}: {p['name']}\n\n{p['content']}." for p in S["report_pages"])
           + "\n\n## Rules for the report\n\n- Show the time of every important number.\n- List missing data. Do not hide it.\n- Label the last close of a closed market.\n- Write \"Probability: unavailable\" until a model is validated.\n- Give the reason whenever the decision is STAND ASIDE.\n\n"
-          "## Not included\n\nFTMO account calculations, position sizing, leverage and automated trading.\n\nThe walkthrough prints the page outline only. The PDF report is designed but not built.")
+          "## Not included\n\nFTMO account calculations, position sizing, leverage and automated trading.\n\nThe walkthrough prints the page outline. The [sample report](../sample-report/README.md) shows all six finished pages with made-up data.")
 
     parts = ["Every formula has a plain explanation and a worked example. The answers are calculated by [`formulas.py`](../../bis_walkthrough/formulas.py) using the code in [`models.py`](../../bis_walkthrough/models.py). All example numbers are made up.",
              table(["#", "Formula", "In one line"], [(i, f["name"], f["plain"].replace("|", "\\|")) for i, f in enumerate(FORMULAS, 1)])]
@@ -406,14 +411,14 @@ def sources():
             group = f["group"]
             parts.append(f"## {group}")
         parts.append(f"### {i}. {f['name']}\n\n```math\n{f['math']}\n```\n\n{f['means']}\n\n- **Example:** {example(f)}\n- **Used by:** Engine {f['engine']}; {f['used_by'][0].lower() + f['used_by'][1:] if f['used_by'].startswith('Analyst') else f['used_by']}\n- **Watch out:** {f['care']}")
-    parts.append("## The rule that joins them\n\nA three-outcome forecast must always add up to 100%:\n\n```math\nP_{bullish}+P_{bearish}+P_{neutral}=1\n```\n\nFormulas 7 and 18 need settings learned from history. Until that is done and tested, BIS reports probability as unavailable.")
+    parts.append("## The rule that joins them\n\nA three-outcome forecast must always add up to 100%:\n\n```math\nP_{bullish}+P_{bearish}+P_{neutral}=1\n```\n\nFormulas 7 and 18 need settings learned from history. Until that is done and tested, BIS reports probability as unavailable.\n\nWant every formula? See the [registry](12-formula-registry.md).")
     write(10, "15-formulas", "Twenty formulas in five groups", "\n\n".join(parts))
 
     index = ["[← Home](../../README.md) · **Source index** · [1. System layers →](01-system-layers.md)", "# Source files",
              "This is the main file. It lists every part of BIS, with one sub-file for each part. Open them in order or go straight to what you need.",
              "![File map](../images/10-file-map.svg)",
              table(["#", "Sub-file", "What it lists"], [(i, f"[{t}]({n}.md)", c) for i, (n, t, c) in enumerate(SOURCES, 1)]),
-             "## Where the information comes from\n\n| File | Purpose |\n|---|---|\n| [`config/system.json`](../../config/system.json) | Layers, commands, roles, engines, gates and statuses |\n| [`config/instruments.json`](../../config/instruments.json) | The 80 instruments |\n| [`bis_walkthrough/formulas.py`](../../bis_walkthrough/formulas.py) | The 20 formulas and their examples |\n| [Original specification](original-specification.md) | The first design document, lightly edited |\n\nThese ten sub-files are generated from those sources by `python tools/build_visuals.py`. Edit the sources, not the sub-files."]
+             "## Where the information comes from\n\n| File | Purpose |\n|---|---|\n| [`config/system.json`](../../config/system.json) | Layers, commands, roles, engines, gates and statuses |\n| [`config/instruments.json`](../../config/instruments.json) | The 80 instruments |\n| [`bis_walkthrough/formulas.py`](../../bis_walkthrough/formulas.py) | The 20 formulas and their examples |\n| [`config/modules.json`](../../config/modules.json) | Module summaries, data routes and test names |\n| [`config/formula_registry.json`](../../config/formula_registry.json) | All 107 registered formulas |\n| [Original specification](original-specification.md) | The design before V1.0, kept for history. Where it differs, V1.0 wins |\n\nThese 13 sub-files are generated from those sources by `python tools/build_visuals.py`. Edit the sources, not the sub-files."]
     (ROOT / "docs/source/README.md").write_text("\n\n".join(index) + "\n", encoding="utf-8")
 
 

@@ -6,7 +6,7 @@ regression still need parameters fitted to real history.
 
 import math
 import random
-from statistics import mean, median, pstdev
+from statistics import mean, median, stdev
 
 
 def log_returns(prices):
@@ -16,19 +16,19 @@ def log_returns(prices):
 
 
 def z_score(value, history):
-    spread = pstdev(history)
+    spread = stdev(history)  # F10: sample standard deviation
     if spread == 0:
         raise ValueError("history has no variation")
     return (value - mean(history)) / spread
 
 
 def robust_z_score(value, history):
-    """Median-based Z-score. 0.6745 scales MAD to a normal standard deviation."""
+    """Median-based Z-score. 0.67448975 scales MAD to a normal standard deviation."""
     centre = median(history)
     mad = median(abs(x - centre) for x in history)
     if mad == 0:
         raise ValueError("history has no variation")
-    return 0.6745 * (value - centre) / mad
+    return 0.67448975 * (value - centre) / mad
 
 
 def ewma_volatility(returns, decay=0.94):
@@ -40,14 +40,17 @@ def ewma_volatility(returns, decay=0.94):
 
 
 def average_true_range(bars, period=14):
-    """Simple mean of the last `period` true ranges. Bars need high, low, close."""
+    """Wilder ATR (F18), started with a simple average. Bars need high, low, close."""
     if len(bars) < period + 1:
         raise ValueError("not enough bars")
     ranges = [
         max(b["high"] - b["low"], abs(b["high"] - a["close"]), abs(b["low"] - a["close"]))
         for a, b in zip(bars, bars[1:])
     ]
-    return mean(ranges[-period:])
+    atr = mean(ranges[:period])
+    for tr in ranges[period:]:
+        atr = ((period - 1) * atr + tr) / period
+    return atr
 
 
 def vwap(bars):
@@ -169,3 +172,33 @@ def monte_carlo_end_above(price, level, volatility, steps, paths=20_000, drift=0
     move = (drift - volatility**2 / 2) * steps
     spread = volatility * math.sqrt(steps)
     return sum(price * math.exp(move + spread * rng.gauss(0, 1)) > level for _ in range(paths)) / paths
+
+
+# --- Rules added from BIS-05 and BIS-06 ---
+
+def triple_barrier_candles(candles, upper, lower):
+    """Like triple_barrier, but honest about candles that touch both levels."""
+    for c in candles:
+        up, down = c["high"] >= upper, c["low"] <= lower
+        if up and down:
+            return "ambiguous"
+        if up or down:
+            return "bullish" if up else "bearish"
+    return "neutral"
+
+
+def alignment_score(directions):
+    """BIS-06 ten-domain score, -100 to +100. None means unavailable and is left out.
+
+    It describes agreement. It is not a probability.
+    """
+    assessed = [d for d in directions if d is not None]
+    return 100 * sum(assessed) / len(assessed) if assessed else None
+
+
+def reward_to_risk(direction, entry, stop, target):
+    """R-multiple. direction is +1 for BUY and -1 for SELL. Costs are not included."""
+    risk, reward = direction * (entry - stop), direction * (target - entry)
+    if risk <= 0 or reward <= 0:
+        raise ValueError("stop, entry and target are in the wrong order")
+    return reward / risk

@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Forty-six checks at four points</title><desc id="d">15 computing tests, 15 agent tests, 8 decision gates and 8 publication gates.</desc>
+<style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
+<rect x="1" y="1" width="998" height="638" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<text x="32" y="46" font-size="25" fill="#16203a" font-weight="750" text-anchor="start">46 checks at four points</text>
+<text x="32" y="74" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">A check that was not run must say NOT EXECUTED. It never counts as a pass.</text>
+<rect x="32" y="98" width="222" height="516" rx="10" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="48" y="128" font-size="15" fill="#23796f" font-weight="750" text-anchor="start">BIS-03 · Computing</text>
+<text x="238" y="128" font-size="17" fill="#23796f" font-weight="750" text-anchor="end">15</text>
+<rect x="42" y="142" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="52" y="160" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">T01 Schema</text>
+<rect x="42" y="173" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="52" y="191" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">T02 Instrument</text>
+<rect x="42" y="204" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="52" y="222" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">T03 Units</text>
+<rect x="42" y="235" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="52" y="253" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">T04 Timestamps</text>
+<rect x="42" y="266" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="52" y="284" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">T05 Missing data</text>
+<rect x="42" y="297" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="52" y="315" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">T06 Formula accuracy</text>
+<rect x="42" y="328" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="52" y="346" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">T07 Boundary conditions</text>
+<rect x="42" y="359" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="52" y="377" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">T08 Aggregation</text>
+<rect x="42" y="390" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="52" y="408" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">T09 Indicator reproducibility</text>
+<rect x="42" y="421" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="52" y="439" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">T10 Closed candles</text>
+<rect x="42" y="452" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="52" y="470" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">T11 Probability</text>
+<rect x="42" y="483" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="52" y="501" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">T12 No future leakage</text>
+<rect x="42" y="514" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="52" y="532" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">T13 Model validation</text>
+<rect x="42" y="545" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="52" y="563" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">T14 Evidence dependency</text>
+<rect x="42" y="576" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="52" y="594" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">T15 Snapshot</text>
+<path d="M254 124H268" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M254 124H268" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="270" y="98" width="222" height="516" rx="10" fill="#fdf1e3" stroke="#b4610f" stroke-width="1.5"/>
+<text x="286" y="128" font-size="15" fill="#b4610f" font-weight="750" text-anchor="start">BIS-04 · Analysts</text>
+<text x="476" y="128" font-size="17" fill="#b4610f" font-weight="750" text-anchor="end">15</text>
+<rect x="280" y="142" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="290" y="160" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">AT01 Research run</text>
+<rect x="280" y="173" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="290" y="191" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">AT02 Snapshot</text>
+<rect x="280" y="204" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="290" y="222" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">AT03 Mandate</text>
+<rect x="280" y="235" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="290" y="253" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">AT04 Isolation</text>
+<rect x="280" y="266" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="290" y="284" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">AT05 Traceability</text>
+<rect x="280" y="297" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="290" y="315" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">AT06 Mathematics</text>
+<rect x="280" y="328" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="290" y="346" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">AT07 Probability</text>
+<rect x="280" y="359" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="290" y="377" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">AT08 Dependency</text>
+<rect x="280" y="390" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="290" y="408" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">AT09 Contradiction</text>
+<rect x="280" y="421" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="290" y="439" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">AT10 Horizon</text>
+<rect x="280" y="452" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="290" y="470" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">AT11 Department independence</text>
+<rect x="280" y="483" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="290" y="501" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">AT12 Report</text>
+<rect x="280" y="514" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="290" y="532" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">AT13 Human authority</text>
+<rect x="280" y="545" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="290" y="563" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">AT14 Publication</text>
+<rect x="280" y="576" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="290" y="594" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">AT15 Executive handoff</text>
+<path d="M492 124H506" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M492 124H506" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="508" y="98" width="222" height="516" rx="10" fill="#ebebfa" stroke="#312e81" stroke-width="1.5"/>
+<text x="524" y="128" font-size="15" fill="#312e81" font-weight="750" text-anchor="start">BIS-05 · Decision</text>
+<text x="714" y="128" font-size="17" fill="#312e81" font-weight="750" text-anchor="end">8</text>
+<rect x="518" y="142" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="528" y="160" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">G01 Evidence Integrity</text>
+<rect x="518" y="173" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="528" y="191" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">G02 Temporal Integrity</text>
+<rect x="518" y="204" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="528" y="222" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">G03 Mathematical Integrity</text>
+<rect x="518" y="235" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="528" y="253" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">G04 Institutional Independence</text>
+<rect x="518" y="266" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="528" y="284" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">G05 Contradictions &amp; Regime</text>
+<rect x="518" y="297" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="528" y="315" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">G06 Predictive Probability</text>
+<rect x="518" y="328" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="528" y="346" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">G07 Technical Readiness</text>
+<rect x="518" y="359" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="528" y="377" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">G08 Executive Consistency</text>
+<path d="M730 124H744" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M730 124H744" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<rect x="746" y="98" width="222" height="516" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="762" y="128" font-size="15" fill="#2f5be0" font-weight="750" text-anchor="start">BIS-06 · Publication</text>
+<text x="952" y="128" font-size="17" fill="#2f5be0" font-weight="750" text-anchor="end">8</text>
+<rect x="756" y="142" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="766" y="160" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">P01 Intelligence recovery</text>
+<rect x="756" y="173" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="766" y="191" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">P02 Snapshot consistency</text>
+<rect x="756" y="204" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="766" y="222" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">P03 Numerical accuracy</text>
+<rect x="756" y="235" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="766" y="253" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">P04 Chart integrity</text>
+<rect x="756" y="266" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="766" y="284" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">P05 Visual quality</text>
+<rect x="756" y="297" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="766" y="315" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">P06 Report completeness</text>
+<rect x="756" y="328" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="766" y="346" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">P07 Decision integrity</text>
+<rect x="756" y="359" width="202" height="26" rx="6" fill="#ffffff" stroke="#d5dae6" stroke-width="1"/>
+<text x="766" y="377" font-size="12" fill="#16203a" font-weight="550" text-anchor="start">P08 File integrity</text>
+</svg>

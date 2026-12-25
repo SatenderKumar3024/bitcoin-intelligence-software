@@ -14,20 +14,20 @@
 <text x="48" y="200" font-size="13" fill="#2f5be0" font-weight="750" text-anchor="start">DEPARTMENT A</text>
 <rect x="44" y="214" width="276" height="66" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
 <path d="M12 4a4 4 0 1 0 0 8a4 4 0 0 0 0-8M4 21c0-5 4-7 8-7s8 2 8 7" transform="translate(56 234) scale(1.0833333333333333)" fill="none" stroke="#2f5be0" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="94" y="253" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">1. Global Macro Analyst</text>
+<text x="94" y="253" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">A01 Global Macro Analyst</text>
 <rect x="44" y="290" width="276" height="66" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
 <path d="M12 4a4 4 0 1 0 0 8a4 4 0 0 0 0-8M4 21c0-5 4-7 8-7s8 2 8 7" transform="translate(56 310) scale(1.0833333333333333)" fill="none" stroke="#2f5be0" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="94" y="319" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">2. Institutional Capital</text>
+<text x="94" y="319" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">A02 Institutional Capital</text>
 <text x="94" y="338" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">Flow Analyst</text>
 <rect x="44" y="366" width="276" height="66" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
 <path d="M12 4a4 4 0 1 0 0 8a4 4 0 0 0 0-8M4 21c0-5 4-7 8-7s8 2 8 7" transform="translate(56 386) scale(1.0833333333333333)" fill="none" stroke="#2f5be0" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="94" y="395" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">3. News &amp; Event</text>
+<text x="94" y="395" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">A03 News &amp; Event</text>
 <text x="94" y="414" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">Intelligence Analyst</text>
 <path d="M182 450V478" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M182 450V478" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
 <circle class="pulse" r="5" fill="#2f5be0"><animateMotion dur="2s" begin="-1.40s" repeatCount="indefinite" path="M182 450V477"/></circle>
 <rect x="32" y="480" width="300" height="66" rx="10" fill="#fdf1e3" stroke="#b4610f" stroke-width="1.5"/>
-<text x="182" y="506" font-size="13" fill="#b4610f" font-weight="750" text-anchor="middle">MANAGER A</text>
+<text x="182" y="506" font-size="13" fill="#b4610f" font-weight="750" text-anchor="middle">MANAGER MA</text>
 <text x="182" y="529" font-size="14" fill="#16203a" font-weight="650" text-anchor="middle">Chief Global Macro Strategist</text>
 <path d="M182 546V588" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M182 546V588" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
@@ -39,21 +39,21 @@
 <text x="366" y="200" font-size="13" fill="#23796f" font-weight="750" text-anchor="start">DEPARTMENT B</text>
 <rect x="362" y="214" width="276" height="66" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
 <path d="M12 4a4 4 0 1 0 0 8a4 4 0 0 0 0-8M4 21c0-5 4-7 8-7s8 2 8 7" transform="translate(374 234) scale(1.0833333333333333)" fill="none" stroke="#23796f" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="412" y="243" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">4. Blockchain &amp; On-Chain</text>
+<text x="412" y="243" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">B04 Blockchain &amp; On-Chain</text>
 <text x="412" y="262" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">Analyst</text>
 <rect x="362" y="290" width="276" height="66" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
 <path d="M12 4a4 4 0 1 0 0 8a4 4 0 0 0 0-8M4 21c0-5 4-7 8-7s8 2 8 7" transform="translate(374 310) scale(1.0833333333333333)" fill="none" stroke="#23796f" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="412" y="319" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">5. Futures &amp; Options</text>
+<text x="412" y="319" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">B05 Futures &amp; Options</text>
 <text x="412" y="338" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">Analyst</text>
 <rect x="362" y="366" width="276" height="66" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
 <path d="M12 4a4 4 0 1 0 0 8a4 4 0 0 0 0-8M4 21c0-5 4-7 8-7s8 2 8 7" transform="translate(374 386) scale(1.0833333333333333)" fill="none" stroke="#23796f" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="412" y="395" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">6. Order Flow &amp;</text>
+<text x="412" y="395" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">B06 Order Flow &amp;</text>
 <text x="412" y="414" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">Microstructure Analyst</text>
 <path d="M500 450V478" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M500 450V478" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
 <circle class="pulse" r="5" fill="#23796f"><animateMotion dur="2s" begin="-1.10s" repeatCount="indefinite" path="M500 450V477"/></circle>
 <rect x="350" y="480" width="300" height="66" rx="10" fill="#fdf1e3" stroke="#b4610f" stroke-width="1.5"/>
-<text x="500" y="506" font-size="13" fill="#b4610f" font-weight="750" text-anchor="middle">MANAGER B</text>
+<text x="500" y="506" font-size="13" fill="#b4610f" font-weight="750" text-anchor="middle">MANAGER MB</text>
 <text x="500" y="529" font-size="14" fill="#16203a" font-weight="650" text-anchor="middle">Chief Crypto Intelligence Strategist</text>
 <path d="M500 546V588" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M500 546V588" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
@@ -65,21 +65,21 @@
 <text x="684" y="200" font-size="13" fill="#6d38d6" font-weight="750" text-anchor="start">DEPARTMENT C</text>
 <rect x="680" y="214" width="276" height="66" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
 <path d="M12 4a4 4 0 1 0 0 8a4 4 0 0 0 0-8M4 21c0-5 4-7 8-7s8 2 8 7" transform="translate(692 234) scale(1.0833333333333333)" fill="none" stroke="#6d38d6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="730" y="243" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">7. Quantitative Finance</text>
+<text x="730" y="243" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">C07 Quantitative Finance</text>
 <text x="730" y="262" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">Analyst</text>
 <rect x="680" y="290" width="276" height="66" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
 <path d="M12 4a4 4 0 1 0 0 8a4 4 0 0 0 0-8M4 21c0-5 4-7 8-7s8 2 8 7" transform="translate(692 310) scale(1.0833333333333333)" fill="none" stroke="#6d38d6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="730" y="319" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">8. Multi-Timeframe</text>
+<text x="730" y="319" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">C08 Multi-Timeframe</text>
 <text x="730" y="338" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">Technical Analyst</text>
 <rect x="680" y="366" width="276" height="66" rx="10" fill="#ffffff" stroke="#d5dae6" stroke-width="1.5"/>
 <path d="M12 4a4 4 0 1 0 0 8a4 4 0 0 0 0-8M4 21c0-5 4-7 8-7s8 2 8 7" transform="translate(692 386) scale(1.0833333333333333)" fill="none" stroke="#6d38d6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="730" y="395" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">9. Volume Profile &amp; Auction</text>
-<text x="730" y="414" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">Market Analyst</text>
+<text x="730" y="395" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">C09 Volume Profile &amp;</text>
+<text x="730" y="414" font-size="14" fill="#16203a" font-weight="650" text-anchor="start">Auction Market Analyst</text>
 <path d="M818 450V478" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M818 450V478" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
 <circle class="pulse" r="5" fill="#6d38d6"><animateMotion dur="2s" begin="-0.80s" repeatCount="indefinite" path="M818 450V477"/></circle>
 <rect x="668" y="480" width="300" height="66" rx="10" fill="#fdf1e3" stroke="#b4610f" stroke-width="1.5"/>
-<text x="818" y="506" font-size="13" fill="#b4610f" font-weight="750" text-anchor="middle">MANAGER C</text>
+<text x="818" y="506" font-size="13" fill="#b4610f" font-weight="750" text-anchor="middle">MANAGER MC</text>
 <text x="818" y="529" font-size="14" fill="#16203a" font-weight="650" text-anchor="middle">Chief Quantitative Trading Strategist</text>
 <path d="M818 546V588" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
 <path class="flow" d="M818 546V588" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>

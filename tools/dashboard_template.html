@@ -52,6 +52,7 @@ code{font:650 .92rem ui-monospace,Consolas,monospace;color:var(--blue)}
 .out .hit{color:#fff;border-color:transparent}.hit.BUY{background:#23803d}.hit.SELL{background:#bd2c2c}.hit.STAND{background:#4a5670}
 .three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.four{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .card p:not(.r){color:var(--muted)}.gate p{margin-top:6px}.card h3{margin:0 0 10px;font-size:1.05rem}.card p{margin:0;font-size:.92rem}
+.mod{margin-top:8px}.mod ul{margin:4px 0 12px;padding-left:20px}.mod li{margin:2px 0}
 .an{border-top:1px solid var(--line);padding:10px 0}.an b{display:block}.an span:not(.tag){color:var(--muted);font-size:.9rem}
 .tag{display:inline-block;font-size:.8rem;font-weight:700;border-radius:20px;padding:2px 10px;background:var(--soft)}
 .g{color:var(--green)}.r{color:var(--red)}.s{color:var(--muted)}.b{color:var(--blue)}.o{color:var(--orange)}
@@ -77,10 +78,10 @@ footer{margin-top:44px;background:var(--navy);color:var(--pale);padding:22px 0;f
 <header><div class="wrap">
 <h1>Bitcoin Intelligence Software</h1>
 <p class="owner">Satender Kumar, System Owner and CEO</p>
-<p class="stage">Architecture stage. Everything on this page uses made-up data.</p>
+<p class="stage">V1.0 architecture. Not deployed. Every market number on this page is made up.</p>
 <ul class="stats" id="stats"></ul>
 </div></header>
-<nav aria-label="Sections"><div class="wrap"><a href="#session">Session replay</a><a href="#team">Research team</a><a href="#gates">Decision gates</a><a href="#model">Order book model</a><a href="#formulas">20 formulas</a><a href="#instruments">80 instruments</a><a href="#roadmap">Roadmap</a><a href="https://github.com/SatenderKumar3024/bitcoin-intelligence-software">GitHub</a></div></nav>
+<nav aria-label="Sections"><div class="wrap"><a href="#session">Session replay</a><a href="#modules">Seven modules</a><a href="#team">Research team</a><a href="#gates">Decision gates</a><a href="#model">Order book model</a><a href="#formulas">20 formulas</a><a href="#instruments">80 instruments</a><a href="#roadmap">Roadmap</a><a href="https://github.com/SatenderKumar3024/bitcoin-intelligence-software">GitHub</a></div></nav>
 <main class="wrap">
 <section id="session">
 <h2>Watch one session run</h2>
@@ -90,6 +91,7 @@ footer{margin-top:44px;background:var(--navy);color:var(--pale);padding:22px 0;f
 <div class="row"><button id="play" class="go">Play</button><button id="prev">Back</button><button id="next">Next</button><span class="count" id="count"></span></div>
 <div class="sim"><ol class="stack" id="stack"></ol><div class="panel" id="panel"></div></div>
 </section>
+<section id="modules"><h2>Seven modules in three stages</h2><p class="sub">A person unlocks each stage. Open a module to see what it does and what it must never do.</p><div class="three" id="mods"></div></section>
 <section id="team"><h2>The research team</h2><p class="sub">Nine AI roles work alone, then three managers challenge them. Labels show each view in the selected scenario. They come from placeholder rules, not market signals.</p><div class="three" id="depts"></div></section>
 <section id="gates"><h2>Eight decision gates</h2><p class="sub" id="gatesub"></p><div class="four" id="gatelist"></div></section>
 <section id="model"><h2>Try the order-book model</h2><p class="sub">Move the sliders to see how one real BIS formula behaves.</p>
@@ -102,16 +104,16 @@ footer{margin-top:44px;background:var(--navy);color:var(--pale);padding:22px 0;f
 </main>
 <footer><div class="wrap">Research architecture, not financial advice. No trading accuracy has been established. BIS does not size positions or place trades.</div></footer>
 <script>
-const S=/*SYSTEM*/null,R=/*RUNS*/null,I=/*ICONS*/null,F=/*FORMULAS*/null,N=/*INSTRUMENTS*/null;
+const S=/*SYSTEM*/null,R=/*RUNS*/null,I=/*ICONS*/null,F=/*FORMULAS*/null,N=/*INSTRUMENTS*/null,M=/*MODULES*/null;
 const $=id=>document.getElementById(id);
 const el=(t,x,c)=>{const n=document.createElement(t);if(x!=null)n.textContent=x;if(c)n.className=c;return n};
-const names={"default":"Clean data","stale":"Old order book","wrong-metric":"Wrong metric","conflict":"Prices disagree","calibrated-fixture":"Pretend model"};
+const names={"default":"Clean data, strict policy","qualitative":"Clean data, flexible policy","stale":"Old order book","wrong-metric":"Wrong metric","conflict":"Prices disagree","calibrated-fixture":"Pretend model"};
 const label={done:["Done","g"],partial:["Partly built","o"],designed:["Designed","b"],pending:["Pending","s"]};
 const tone={bullish:"g",bearish:"r",neutral:"s","insufficient data":"o"};
 let run="default",step=0,timer=null;
 function icon(n){const s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.setAttribute("viewBox","0 0 24 24");s.setAttribute("width",22);s.setAttribute("aria-hidden","true");
  const p=document.createElementNS(s.namespaceURI,"path");p.setAttribute("d",I[n]);p.setAttribute("fill","none");p.setAttribute("stroke","currentColor");p.setAttribute("stroke-width","2");p.setAttribute("stroke-linecap","round");p.setAttribute("stroke-linejoin","round");s.append(p);return s}
-[[10,"System layers"],[80,"Unique instruments"],[10,"Integration groups"],[8,"Quant engines"],[9,"Specialist analysts"],[3,"Department managers"],[1,"CEO engine"],[8,"Decision gates"],[5,"Report pages"]]
+[[7,"Master modules"],[9,"Specialist analysts"],[3,"Department managers"],[80,"Unique instruments"],[8,"Quant engines"],[23,"Workflow steps"],[2,"Repositories"],[6,"Report pages"],["24/7","Market framework"]]
  .forEach(([n,t])=>{const l=el("li");l.append(el("b",n),t);$("stats").append(l)});
 Object.keys(R).forEach(k=>{const b=el("button",names[k],"scen");b.dataset.k=k;b.onclick=()=>{stop();run=k;step=0;draw()};$("scen").append(b)});
 S.layers.forEach(l=>{const li=el("li"),b=el("button",null,"layer"),i=el("span",null,"ic"),t=el("span");li.style.setProperty("--c","var(--"+l.color+")");
@@ -134,10 +136,10 @@ function draw(){
  team(r);
 }
 function team(r){let n=0;$("depts").replaceChildren(...S.departments.map((d,i)=>{const c=el("div",null,"card");c.append(el("h3",d.id+". "+d.name));
- d.analysts.forEach(a=>{const v=r.views[n++],x=el("div",null,"an");x.append(el("b",a.id+". "+a.name),el("span",a.scope+". "),el("span",v,"tag "+tone[v]));c.append(x)});
+ d.analysts.forEach(a=>{const v=r.views[n++],x=el("div",null,"an");x.append(el("b",a.code+" "+a.name),el("span",a.scope+". "),el("span",v,"tag "+tone[v]));c.append(x)});
  const m=el("div",null,"mgr");m.append(el("b",d.manager+" "),el("span",r.managers[i],"tag "+tone[r.managers[i]]));c.append(m);return c}));
- const f=r.gates.filter(g=>!g.passed).length;$("gatesub").textContent="Scenario \""+names[run]+"\": "+(f?f+" gate"+(f>1?"s":"")+" failed, so the decision is STAND ASIDE.":"every gate passed, but only because the probability model is pretend.");
- $("gatelist").replaceChildren(...S.gates.map((g,i)=>{const q=r.gates[i],c=el("div",null,"card gate"+(q.passed?"":" fail"));c.append(el("h3",g.id+". "+g.name),el("span",q.passed?"Pass":"Fail","tag "+(q.passed?"g":"r")),el("p",g.question),el("p",q.passed?"":q.reason,"r"));return c}))}
+ const f=r.gates.filter(g=>!g.passed).length;$("gatesub").textContent="Scenario \""+names[run]+"\": "+(f?f+" gate"+(f>1?"s":"")+" failed, so the decision is STAND ASIDE.":run==="qualitative"?"every gate passed, one with limitations. The BUY is conditional and its probability is not validated.":"every gate passed, but only because the probability model is pretend.");
+ $("gatelist").replaceChildren(...S.gates.map((g,i)=>{const q=r.gates[i],c=el("div",null,"card gate"+(q.passed?"":" fail"));c.append(el("h3",g.code+" "+g.name),el("span",q.status==="PASS"?"Pass":q.passed?"Pass with limitations":"Fail","tag "+(q.passed?"g":"r")),el("p",g.question),el("p",q.status==="PASS"?"":q.reason,q.passed?"o":"r"));return c}))}
 $("prev").onclick=()=>{stop();step--;draw()};$("next").onclick=()=>{stop();step++;draw()};
 $("play").onclick=()=>{if(timer)return stop();if(step===11)step=0;draw();$("play").textContent="Pause";timer=setInterval(()=>{if(step>=11)return stop();step++;draw();if(step===11)stop()},2600)};
 function book(){const b=+$("bid").value,a=+$("ask").value,o=(b-a)/(b+a),w=b/(a+b)*100;$("bidv").textContent=b;$("askv").textContent=a;$("obi").textContent=(o>0?"+":"")+o.toFixed(3);
@@ -145,6 +147,7 @@ function book(){const b=+$("bid").value,a=+$("ask").value,o=(b-a)/(b+a),w=b/(a+b
  $("obit").textContent=(o>0?"Bids are larger.":o<0?"Asks are larger.":"The book is balanced.")+" This is not a buy or sell signal by itself, because orders can be cancelled or moved."}
 $("bid").oninput=$("ask").oninput=book;
 [...new Set(S.roadmap.map(x=>x.phase))].forEach(ph=>{const c=el("div",null,"card"),u=el("ul",null,"steps");c.append(el("h3",ph));S.roadmap.filter(x=>x.phase===ph).forEach(x=>{const li=el("li"),d=el("span",x.name);d.append(el("small",label[x.status][0],label[x.status][1]));li.append(el("b",x.id),d);u.append(li)});c.append(u);$("phases").append(c)});
+S.stages.forEach(s=>{const c=el("div",null,"card");c.append(el("h3","Stage 0"+s.id+": "+s.name),el("p",s.unlock));M.filter(m=>m.stage===s.id).forEach(m=>{const d=el("details",null,"mod");d.append(el("summary",m.code+" "+m.name),el("p",m.job));if(!m.supplied)d.append(el("p","The BIS-07 file has not been added to this repository.","o"));[["Takes in",[m.takes]],["Makes",[m.makes]],["Does",m.steps],["Never",m.never]].forEach(([a,b])=>{const u=el("ul");b.forEach(x=>u.append(el("li",x)));d.append(el("b",a),u)});c.append(d)});$("mods").append(c)});
 const half=Math.ceil(F.length/2);[F.slice(0,half),F.slice(half)].forEach((part,c)=>{const col=el("div");part.forEach((f,i)=>{const d=el("details");d.append(el("summary",(c*half+i+1)+". "+f.name),el("code",f.plain),el("p",f.means),el("p","Example: "+f.example));col.append(d)});$("flist").append(col)});
 const core=new Set(N.core_20.flatMap(g=>g.symbols));
 function inst(){const q=$("find").value.trim().toLowerCase();let n=0;$("ilist").replaceChildren(...[...N.master_60,...N.macro_20].map(g=>{const m=g.items.filter(x=>(x.symbol+" "+x.name+" "+g.name).toLowerCase().includes(q));n+=m.length;if(!m.length)return null;

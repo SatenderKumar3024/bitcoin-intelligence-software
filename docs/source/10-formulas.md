@@ -1,4 +1,4 @@
-[← 9. Reports](09-reports.md) · **Source 10 of 10** · [Source index →](README.md)
+[← 9. Reports](09-reports.md) · **Source 10 of 13** · [11. Evidence records →](11-evidence-records.md)
 
 # 10. Formulas
 
@@ -10,9 +10,9 @@ Every formula has a plain explanation and a worked example. The answers are calc
 |---:|---|---|
 | 1 | Logarithmic return | r = ln(price now / price before) |
 | 2 | Z-score | z = (value - average) / standard deviation |
-| 3 | Robust Z-score | z = 0.6745 x (value - median) / MAD |
+| 3 | Robust Z-score | z = 0.67449 x (value - median) / MAD |
 | 4 | Pearson correlation | +1 move together, 0 unrelated, -1 move opposite |
-| 5 | Average True Range (ATR) | ATR = average of the last n true ranges |
+| 5 | Average True Range (ATR) | new ATR = ((n - 1) x old ATR + latest true range) / n |
 | 6 | EWMA volatility | new variance = 0.94 x old variance + 0.06 x latest return squared |
 | 7 | GARCH(1,1) | next variance = base + reaction x latest move squared + memory x variance now |
 | 8 | Annualized volatility | yearly volatility = volatility per bar x square root of bars per year |
@@ -46,19 +46,19 @@ How much the price moved. Log returns can be added across time, which ordinary p
 ### 2. Z-score
 
 ```math
-z = \frac{x-\mu}{\sigma}
+z = \frac{x-\bar{x}}{s}
 ```
 
 How unusual a value is. Zero is average, and beyond 2 or -2 is uncommon.
 
-- **Example:** Recent values are 2, 4, 4, 4, 5, 5, 7 and 9. A new value of 9 has a Z-score of 2.00.
+- **Example:** Recent values are 2, 4, 4, 4, 5, 5, 7 and 9. A new value of 9 has a Z-score of 1.87.
 - **Used by:** Engine 1; analyst 7
 - **Watch out:** Bitcoin has more extreme moves than a normal distribution expects.
 
 ### 3. Robust Z-score
 
 ```math
-z_{robust} = \frac{0.6745\,(x-\mathrm{median})}{\mathrm{MAD}}
+z_{robust} = \frac{0.67449\,(x-\mathrm{median})}{\mathrm{MAD}}
 ```
 
 The same idea, using the median. One wild candle cannot distort it as much. MAD is the median distance from the median.
@@ -84,14 +84,14 @@ Whether two markets move together, such as Bitcoin and the Nasdaq.
 ### 5. Average True Range (ATR)
 
 ```math
-TR_t = \max(H_t-L_t,\ |H_t-C_{t-1}|,\ |L_t-C_{t-1}|) \qquad ATR = \frac{1}{n}\sum_{i=1}^{n} TR_i
+TR_t = \max(H_t-L_t,\ |H_t-C_{t-1}|,\ |L_t-C_{t-1}|) \qquad ATR_t = \frac{(n-1)\,ATR_{t-1}+TR_t}{n}
 ```
 
 The typical size of a candle, including gaps. The walkthrough uses it to place invalidation and target levels.
 
-- **Example:** Two candles have true ranges of 800 and 1,200. Their ATR is 1,000.
+- **Example:** Two candles have true ranges of 800 and 1,200. The first two-candle ATR is 1,000.
 - **Used by:** Engine 2; analyst 8 and the CEO setup
-- **Watch out:** ATR measures size, not direction. Some charts use a smoothed average and show a different value.
+- **Watch out:** ATR measures size, not direction. The first value is a simple average of n true ranges, so early readings need time to settle.
 
 ### 6. EWMA volatility
 
@@ -276,7 +276,7 @@ Brier = \frac{1}{N}\sum_{i=1}^{N}\sum_{k=1}^{3}(p_{ik}-y_{ik})^2
 Scores forecasts after the outcome is known. 0 is perfect, 2 is worst, and guessing one third each scores 0.667.
 
 - **Example:** A forecast says 55% bullish, 25% bearish, 20% neutral, and the outcome is bullish. It scores 0.305.
-- **Used by:** Engine 8; Gate 6 and the learning system
+- **Used by:** Engine 8; Gate G06 and the learning system
 - **Watch out:** One forecast proves nothing. Judge it over many.
 
 ## The rule that joins them
@@ -289,6 +289,8 @@ P_{bullish}+P_{bearish}+P_{neutral}=1
 
 Formulas 7 and 18 need settings learned from history. Until that is done and tested, BIS reports probability as unavailable.
 
+Want every formula? See the [registry](12-formula-registry.md).
+
 ---
 
-[← 9. Reports](09-reports.md) · **Source 10 of 10** · [Source index →](README.md)
+[← 9. Reports](09-reports.md) · **Source 10 of 13** · [11. Evidence records →](11-evidence-records.md)

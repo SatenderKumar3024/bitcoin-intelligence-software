@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">How evidence becomes a report</title><desc id="d">Repository A and Repository B feed Q1. Q1 becomes I1, then D1, then Q2, then the six-page PDF. Later work never changes an earlier record.</desc>
+<style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
+<rect x="1" y="1" width="998" height="558" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<text x="32" y="46" font-size="25" fill="#16203a" font-weight="750" text-anchor="start">Six records carry the evidence</text>
+<text x="32" y="74" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">Each record is sealed before the next one starts. A correction makes a new version.</text>
+<rect x="32" y="104" width="204" height="130" rx="10" fill="#eaf0ff" stroke="#2f5be0" stroke-width="1.5"/>
+<text x="48" y="144" font-size="19" fill="#2f5be0" font-weight="750" text-anchor="start">Repository A</text>
+<text x="48" y="164" font-size="12" fill="#56607a" font-weight="600" text-anchor="start">Made by BIS-01</text>
+<text x="48" y="190" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Your own research</text>
+<rect x="32" y="252" width="204" height="130" rx="10" fill="#f2ecff" stroke="#6d38d6" stroke-width="1.5"/>
+<text x="48" y="292" font-size="19" fill="#6d38d6" font-weight="750" text-anchor="start">Repository B</text>
+<text x="48" y="312" font-size="12" fill="#56607a" font-weight="600" text-anchor="start">Made by BIS-02</text>
+<text x="48" y="338" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Independent research</text>
+<rect x="284" y="178" width="204" height="130" rx="10" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="300" y="218" font-size="26" fill="#23796f" font-weight="750" text-anchor="start">Q1</text>
+<text x="472" y="206" font-size="12" fill="#56607a" font-weight="600" text-anchor="end">BIS-03</text>
+<text x="300" y="250" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Checked data, all</text>
+<text x="300" y="269" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">numbers</text>
+<rect x="524" y="178" width="204" height="130" rx="10" fill="#fdf1e3" stroke="#b4610f" stroke-width="1.5"/>
+<text x="540" y="218" font-size="26" fill="#b4610f" font-weight="750" text-anchor="start">I1</text>
+<text x="712" y="206" font-size="12" fill="#56607a" font-weight="600" text-anchor="end">BIS-04</text>
+<text x="540" y="250" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Nine reports, three</text>
+<text x="540" y="269" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">reviews</text>
+<rect x="764" y="178" width="204" height="130" rx="10" fill="#ebebfa" stroke="#312e81" stroke-width="1.5"/>
+<text x="780" y="218" font-size="26" fill="#312e81" font-weight="750" text-anchor="start">D1</text>
+<text x="952" y="206" font-size="12" fill="#56607a" font-weight="600" text-anchor="end">BIS-05</text>
+<text x="780" y="250" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">One sealed decision</text>
+<rect x="764" y="372" width="204" height="130" rx="10" fill="#eef1f6" stroke="#4a5670" stroke-width="1.5"/>
+<text x="780" y="412" font-size="26" fill="#4a5670" font-weight="750" text-anchor="start">Q2</text>
+<text x="952" y="400" font-size="12" fill="#56607a" font-weight="600" text-anchor="end">BIS-07</text>
+<text x="780" y="444" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">Frozen for</text>
+<text x="780" y="463" font-size="14" fill="#16203a" font-weight="600" text-anchor="start">publication</text>
+<path d="M236 169H260V220H282" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M236 169H260V220H282" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="2.4s" begin="-2.40s" repeatCount="indefinite" path="M236 169H260V220H282"/></circle>
+<path d="M236 317H260V266H282" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M236 317H260V266H282" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="2.4s" begin="-2.05s" repeatCount="indefinite" path="M236 317H260V266H282"/></circle>
+<path d="M488 243H522" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M488 243H522" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="2.4s" begin="-1.70s" repeatCount="indefinite" path="M488 243H522"/></circle>
+<path d="M728 243H762" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M728 243H762" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="2.4s" begin="-1.35s" repeatCount="indefinite" path="M728 243H762"/></circle>
+<path d="M866 308V370" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M866 308V370" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="2.4s" begin="-1.00s" repeatCount="indefinite" path="M866 308V370"/></circle>
+<path d="M764 437H730" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M764 437H730" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="2.4s" begin="-0.65s" repeatCount="indefinite" path="M764 437H730"/></circle>
+<rect x="524" y="372" width="204" height="130" rx="10" fill="#182643" stroke="#182643" stroke-width="1.5"/>
+<rect x="540" y="388" width="40" height="40" rx="9" fill="#2f5be0" stroke="#2f5be0" stroke-width="1.5"/>
+<path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7" transform="translate(548.0 396.0) scale(1.0)" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="592" y="414" font-size="24" fill="#ffffff" font-weight="750" text-anchor="start">PDF</text>
+<text x="540" y="456" font-size="15" fill="#ffffff" font-weight="650" text-anchor="start">Six A4 pages</text>
+<text x="540" y="478" font-size="13" fill="#c3cce2" font-weight="400" text-anchor="start">Every number matches Q2</text>
+<text x="32" y="432" font-size="17" fill="#16203a" font-weight="750" text-anchor="start">Why seal each step?</text>
+<text x="32" y="458" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">If a number is ever questioned, you can walk back from</text>
+<text x="32" y="480" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">the PDF to the exact source and time it came from.</text>
+</svg>

@@ -1,28 +1,32 @@
-[← 8. Decision gates](08-decision-gates.md) · **Source 9 of 10** · [10. Formulas →](10-formulas.md)
+[← 8. Decision gates](08-decision-gates.md) · **Source 9 of 13** · [10. Formulas →](10-formulas.md)
 
 # 9. Reports
 
-![Five-page intelligence report](../images/14-report.svg)
+![Six-page intelligence report](../images/14-report.svg)
 
-## Page 1: CEO Executive Intelligence
+## Page 1: Bitcoin Institutional Research & Trading Intelligence
 
-Market overview, reference price, session identity, data coverage, regime.
+Title page, reference price, times and research coverage.
 
-## Page 2: Global Macro & Capital
+## Page 2: Analyst Review & Departmental Intelligence
 
-Analysts 1-3 and Manager A.
+Nine analyst cards, direction matrix and three managers.
 
-## Page 3: Crypto & Derivatives
+## Page 3: Market Bias & Priority Price Levels
 
-Analysts 4-6 and Manager B.
+Eleven timeframes, ten domains, indicators and starred levels.
 
-## Page 4: Quantitative & Technical
+## Page 4: Liquidity Map & Swing Structure
 
-Analysts 7-9 and Manager C.
+Bullish and bearish maps, swing chart and level register.
 
-## Page 5: CEO Final Decision
+## Page 5: CEO Trading Decision & Trade Cards
 
-Decision, entry, invalidation, targets, scenarios, evidence.
+Decision, BUY and SELL cards, reward-to-risk table.
+
+## Page 6: Executive Candlestick Chart & Final Trading Terminal
+
+Candles with levels, eight gates and the final decision.
 
 ## Rules for the report
 
@@ -36,8 +40,8 @@ Decision, entry, invalidation, targets, scenarios, evidence.
 
 FTMO account calculations, position sizing, leverage and automated trading.
 
-The walkthrough prints the page outline only. The PDF report is designed but not built.
+The walkthrough prints the page outline. The [sample report](../sample-report/README.md) shows all six finished pages with made-up data.
 
 ---
 
-[← 8. Decision gates](08-decision-gates.md) · **Source 9 of 10** · [10. Formulas →](10-formulas.md)
+[← 8. Decision gates](08-decision-gates.md) · **Source 9 of 13** · [10. Formulas →](10-formulas.md)

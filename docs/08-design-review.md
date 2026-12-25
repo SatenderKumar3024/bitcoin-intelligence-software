@@ -4,71 +4,74 @@
 
 ![Readiness of twelve components](images/08-readiness.svg)
 
-This review compares the [original specification](source/original-specification.md) with what is needed to build it.
+This review compares the V1.0 modules with what is needed to run them. BIS-01 to BIS-06 were read in full. BIS-07 has not been supplied.
 
-## What is strong
+## What V1.0 settled
 
-- Validation comes before analysis, and missing data stays missing.
-- The proposal and the final check are separate steps.
-- Probability, evidence confidence and execution readiness are kept apart.
-- The specification is open about what is not built.
-
-## What was checked
-
-| Claim | Result |
+| Earlier gap | V1.0 answer |
 |---|---|
-| Order-book example: 650 bid and 350 ask gives 0.300 | Correct |
-| 62,468 tokens for nine analysts gives 562,212 | Correct |
-| Reduction to 18,000 tokens is 96.8% | Correct as arithmetic; the 2,000-token package is an assumption |
-| 10 layers, 12 commands, 9 analysts, 3 managers, 8 engines, 8 gates, 5 pages | Consistent throughout |
-| 80 unique instruments from lists of 60, 20 and 20 | Confirmed from the [watchlists](source/02-instruments.md): all of Core 20 is inside Master 60 |
-| 32/32 synthetic checks passed | Cannot be confirmed here; the code and results were not supplied |
-| 20 sources evaluated, 10 selected | Cannot be confirmed here; the audit was not supplied |
+| No limits for old data | BIS-02 sets targets, such as 60 seconds for price and 30 for the order book |
+| No source for ETF flows | BIS-02 names issuer and fund-flow publications, found through Exa. Structured access is still incomplete |
+| No rule for weighing evidence | BIS-05 forbids invented weights. Evidence is reconciled in words until a model is validated |
+| G06 blocked every decision | BIS-05 leaves this to the owner's policy |
+| Unclear what "ambiguous" outcomes mean | BIS-03 defines them. They are never counted as wins |
+| BTC/USD mixed with USDT | BIS-03 converts only with a real stablecoin rate |
+| 80 instruments | Confirmed: all of Core 20 is inside [Master 60](source/02-instruments.md) |
 
-## Gaps to close
+## What needs fixing
 
 ### Important
 
-**1. Gate 6 currently blocks every trade decision.**
-It requires a validated, calibrated model, and none exists. If Gate 6 is critical, the only possible answer today is STAND ASIDE. That is a safe default, but the critical gates should be named.
+**1. The same codes mean different things.** In a sealed record this could send someone to the wrong evidence.
 
-**2. ETF flows have no named source.**
-Analyst 2 depends on Bitcoin ETF flows, and none of the ten integration groups is assigned to them. The Macro 20 list includes the IBIT fund, but its price is not its inflows. Until a source is chosen, they must come from your manual inputs or be reported as missing.
+| Code | Meaning 1 | Meaning 2 |
+|---|---|---|
+| A01 to A03 | Evidence families (BIS-01) | Analysts (BIS-04) |
+| B04 to B06 | Evidence families (BIS-02) | Analysts (BIS-04) |
+| D1 | The decision record (BIS-05) | The daily chart (BIS-06) |
+| D01 to D10 | Sections of the decision record (BIS-05) | The ten report domains (BIS-06) |
+| T01 to T15 | Computing tests (BIS-03) | Workflow steps T00 to T22 (blueprint) |
 
-**3. The forecast is not defined precisely enough to score.**
-The upper barrier, lower barrier and expiry time have no values or formula. They must be fixed before a forecast is made, or accuracy cannot be measured.
+*Suggested fix:* give each type its own prefix, such as `EV-A01` for evidence, `SP-A01` for analysts, `DOM-01` for domains and `WF-01` for workflow steps.
 
-**4. Evidence weighting has no formula.**
-The CEO engine must weigh quality and adjust for correlated signals, but no method is given. Without one, two runs on the same data could disagree.
+**2. Analyst views do not fit the report.** BIS-04 has one class called "neutral or mixed". BIS-06 needs SIDEWAYS and MIXED as separate answers. BIS-06 cannot tell which one the analyst meant.
 
-### Worth settling early
+*Suggested fix:* split the BIS-04 class in two.
 
-**5. Freshness has no limits.** "Reject stale observations" needs a maximum age for each metric. The values in `config/metrics.json` are examples only.
+**3. BIS-07 is missing here.** It controls Stage 03 and creates Q2. Without it, the 23 workflow steps cannot be checked.
 
-**6. Gate 8 runs before the report exists.** It checks the report in Layer 09, but the report is produced in Layer 10. The walkthrough solves this by checking a draft first.
+**4. Barrier distances are not set.** BIS-03 explains the triple-barrier method and offers four horizons. It does not say how far away the upper and lower barriers are, so forecasts still cannot be scored.
 
-**7. Several technical terms need exact rules.** Liquidity sweeps, order blocks, fair-value gaps and absorption can be read differently by two analysts. Each needs a testable definition.
+### Smaller
 
-**8. BTC/USD and USDT markets are different instruments.** The session instrument is BTC/USD, while many of the listed venues quote in USDT. Decide how to convert between them and when to flag a gap.
+**5. Gate results have two spellings.** BIS-05 writes "PASS WITH LIMITATIONS" and BIS-06 writes "LIMITED".
 
-**9. Nine analysts may not mean nine independent opinions.** If all use the same AI model and snapshot, their errors will be related. Agreement between them should count for less than nine votes.
+**6. Formula numbers overlap.** Most executive formulas EX01 to EX20 repeat a research formula. The [registry](source/12-formula-registry.md) links each pair.
+
+**7. Chart terms need exact rules.** Absorption, order blocks and liquidity sweeps are named as interpretations, but have no testable definition.
+
+**8. Nine analysts are not nine votes.** They share data and may share one AI model, so their mistakes can match.
 
 ## Decisions for the system owner
 
 | # | Decision | What the walkthrough assumes |
 |---:|---|---|
-| 1 | Which gates are critical? | All eight |
-| 2 | Where do ETF flows come from? | Not included |
-| 3 | What are the barriers and expiry for each horizon? | Not set |
-| 4 | How is evidence weighted? | Two of three must agree, with none opposed |
-| 5 | What is the maximum age for each metric? | Example values |
+| 1 | G06 policy: strict or flexible? | Strict |
+| 2 | How far away are the barriers for each horizon? | Not set |
+| 3 | Which prefix should each code family use? | V1.0 codes, unchanged |
+| 4 | Should the full master prompts be public? | Summaries only |
 
-## Interpretations made in this repository
+## What was checked
 
-- Layer 10 combines the five-page report with the historical learning system, as the source diagram does.
-- The Quantitative Computing Engine is marked "Pending" because the specification says "Not deployed".
-- Layers 01 to 04 are marked "Designed" because the specification says the complete workflow is not deployed.
-- The roadmap phases and acceptance tests are additions.
+| Claim | Result |
+|---|---|
+| 650 bid and 350 ask gives 0.300 | Correct |
+| 87 research formulas, F01 to F87 | Confirmed in BIS-03 |
+| 20 executive formulas, EX01 to EX20 | Confirmed in BIS-05 |
+| 15 data gates, 15 + 15 tests, 8 + 8 gates | Confirmed in BIS-03 to BIS-06 |
+| 23 workflow steps | Cannot be confirmed without BIS-07 |
+| 32/32 synthetic indicator checks | Cannot be confirmed here; the results were not supplied |
+| 12-page architecture PDF | Not supplied |
 
 ---
 

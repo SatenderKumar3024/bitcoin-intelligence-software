@@ -4,13 +4,13 @@
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
 <rect x="1" y="1" width="998" height="558" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
 <text x="32" y="46" font-size="25" fill="#16203a" font-weight="750" text-anchor="start">Ten integration groups, one entrance</text>
-<text x="32" y="74" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">Every source enters through the same nine checks. None reaches an analyst directly.</text>
+<text x="32" y="74" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">Every source enters through the same 15 gates. None reaches an analyst directly.</text>
 <rect x="390" y="116" width="220" height="408" rx="10" fill="#182643" stroke="#182643" stroke-width="1.5"/>
 <rect x="480" y="206" width="40" height="40" rx="9" fill="#23796f" stroke="#23796f" stroke-width="1.5"/>
 <path d="M12 3l8 3v6c0 5-4 8-8 9c-4-1-8-4-8-9V6zM8.500 12l2.500 2.500l4.500-5" transform="translate(488.0 214.0) scale(1.0)" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="500" y="280" font-size="14" fill="#c3cce2" font-weight="600" text-anchor="middle">Layer 04</text>
 <text x="500" y="306" font-size="19" fill="#ffffff" font-weight="750" text-anchor="middle">Quality firewall</text>
-<text x="500" y="332" font-size="14" fill="#c3cce2" font-weight="400" text-anchor="middle">Nine checks</text>
+<text x="500" y="332" font-size="14" fill="#c3cce2" font-weight="400" text-anchor="middle">V01 to V15</text>
 <text x="500" y="402" font-size="13" fill="#ffd089" font-weight="600" text-anchor="middle">MotherDuck: pending</text>
 <text x="500" y="424" font-size="13" fill="#ffd089" font-weight="600" text-anchor="middle">CoinGlass: optional</text>
 <rect x="32" y="104" width="290" height="74" rx="10" fill="#ffffff" stroke="#23796f" stroke-width="1.5"/>

@@ -1,4 +1,4 @@
-[← 4. Quant engines](04-quant-engines.md) · **Source 5 of 10** · [6. Department managers →](06-department-managers.md)
+[← 4. Quant engines](04-quant-engines.md) · **Source 5 of 13** · [6. Department managers →](06-department-managers.md)
 
 # 5. Specialist analysts
 
@@ -8,7 +8,9 @@ Each analyst is an AI research role with one clear question. It works alone, see
 
 ## Department A: Global Macro & Capital Intelligence
 
-### 1. Global Macro Analyst
+### A01 Global Macro Analyst
+
+*Global Macroeconomics & Cross-Asset Intelligence*
 
 **Question:** Is the wider economy helping or hurting Bitcoin?
 
@@ -19,18 +21,22 @@ Each analyst is an AI research role with one clear question. It works alone, see
 | Delivers | Direction of liquidity, rates and the dollar |
 | Walkthrough rule | If the dollar index fell more than 0.25% in five days: bullish; the reverse is bearish |
 
-### 2. Institutional Capital Flow Analyst
+### A02 Institutional Capital Flow Analyst
+
+*Institutional Capital Flows & Liquidity Intelligence*
 
 **Question:** Is large money entering or leaving?
 
 |  |  |
 |---|---|
 | Studies | Bitcoin ETFs, stablecoin supply, institutional demand, capital rotation |
-| Suggested sources | DefiLlama; ETF flows have no source yet |
+| Suggested sources | DefiLlama; ETF issuers and fund-flow publications, found through Exa |
 | Delivers | Stablecoin growth and institutional demand |
 | Walkthrough rule | If stablecoin supply grew more than 0.25% in seven days: bullish; the reverse is bearish |
 
-### 3. News & Event Intelligence Analyst
+### A03 News & Event Intelligence Analyst
+
+*News, Events, Geopolitics & Sentiment Intelligence*
 
 **Question:** Is there news that changes the picture?
 
@@ -43,7 +49,9 @@ Each analyst is an AI research role with one clear question. It works alone, see
 
 ## Department B: Crypto & Market Microstructure
 
-### 4. Blockchain & On-Chain Analyst
+### B04 Blockchain & On-Chain Analyst
+
+*Blockchain, On-Chain & Supply-Demand Intelligence*
 
 **Question:** Are coins moving to or from exchanges?
 
@@ -54,7 +62,9 @@ Each analyst is an AI research role with one clear question. It works alone, see
 | Delivers | Exchange flows, activity and supply |
 | Walkthrough rule | If more than 1,000 BTC left exchanges: bullish; the reverse is bearish |
 
-### 5. Futures & Options Analyst
+### B05 Futures & Options Analyst
+
+*Futures, Options & Derivatives Intelligence*
 
 **Question:** How are futures and options traders positioned?
 
@@ -65,7 +75,9 @@ Each analyst is an AI research role with one clear question. It works alone, see
 | Delivers | Open interest, funding, basis and skew |
 | Walkthrough rule | If basis is above 0.02% while open interest grows: bullish; the reverse is bearish |
 
-### 6. Order Flow & Microstructure Analyst
+### B06 Order Flow & Microstructure Analyst
+
+*Order Flow, Liquidity & Market Microstructure Intelligence*
 
 **Question:** Which side is stronger in the order book?
 
@@ -78,7 +90,9 @@ Each analyst is an AI research role with one clear question. It works alone, see
 
 ## Department C: Quantitative & Technical Intelligence
 
-### 7. Quantitative Finance Analyst
+### C07 Quantitative Finance Analyst
+
+*Quantitative Finance, Statistics & Probability Intelligence*
 
 **Question:** Is this move unusual, and in which regime?
 
@@ -89,7 +103,9 @@ Each analyst is an AI research role with one clear question. It works alone, see
 | Delivers | Volatility, regime and model quality |
 | Walkthrough rule | If the 12-hour return Z-score is above 0.5: bullish; the reverse is bearish |
 
-### 8. Multi-Timeframe Technical Analyst
+### C08 Multi-Timeframe Technical Analyst
+
+*Multi-Timeframe Technical & Price-Action Intelligence*
 
 **Question:** What is the price structure on each timeframe?
 
@@ -100,7 +116,9 @@ Each analyst is an AI research role with one clear question. It works alone, see
 | Delivers | Structure from monthly to 15M, and invalidation |
 | Walkthrough rule | If price is more than 0.2% above its 48-hour average: bullish; the reverse is bearish |
 
-### 9. Volume Profile & Auction Market Analyst
+### C09 Volume Profile & Auction Market Analyst
+
+*Volume Profile, Auction-Market & Market-Structure Intelligence*
 
 **Question:** Where did the most trading happen?
 
@@ -115,4 +133,4 @@ The walkthrough rules are simple placeholders that show how information moves. T
 
 ---
 
-[← 4. Quant engines](04-quant-engines.md) · **Source 5 of 10** · [6. Department managers →](06-department-managers.md)
+[← 4. Quant engines](04-quant-engines.md) · **Source 5 of 13** · [6. Department managers →](06-department-managers.md)

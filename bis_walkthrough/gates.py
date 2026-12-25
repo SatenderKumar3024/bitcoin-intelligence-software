@@ -1,7 +1,8 @@
-"""Layer 09: eight gates. Any failure turns the proposal into STAND ASIDE.
+"""Layer 09: gates G01 to G08. Any failure turns the proposal into STAND ASIDE.
 
-The specification says "critical gate fails" without naming the critical
-gates. This walkthrough takes the strictest reading: all eight are critical.
+G06 depends on the owner's policy (BIS-05, sections 36 and 44):
+  strict       a validated probability is required, so without one the gate fails
+  qualitative  a conditional call is allowed, marked "probability not validated"
 """
 
 import math
@@ -10,19 +11,25 @@ from . import load_config, models
 from .organization import RULES
 
 
-def run_gates(snapshot, features, reports, ceo, draft_report):
+POLICIES = ("strict", "qualitative")
+
+
+def run_gates(snapshot, features, reports, ceo, draft_report, policy="strict"):
+    if policy not in POLICIES:
+        raise ValueError(f"unknown policy: {policy}")
     accepted = snapshot.accepted
     results = []
 
-    def gate(ok, passed, failed):
+    def gate(ok, passed, failed, limited=False):
         info = load_config("system")["gates"][len(results)]
-        results.append({"id": info["id"], "name": info["name"], "passed": bool(ok), "reason": passed if ok else failed})
+        results.append({"id": info["id"], "code": info["code"], "name": info["name"], "passed": bool(ok),
+                        "status": "FAIL" if not ok else "PASS WITH LIMITATIONS" if limited else "PASS", "reason": passed if ok else failed})
 
-    bad = snapshot.failed("Instrument identity", "Metric identity", "Units", "Source provenance", "Point-in-time integrity")
-    gate(not bad, "instruments, metrics and units are correct",
+    bad = snapshot.failed("V01", "V02", "V03", "V04", "V05", "V13", "V14")
+    gate(not bad, "sources, instruments and units are correct",
          "; ".join(f"{m}: {why}" for _, m, why in bad))
 
-    stale = snapshot.failed("Freshness")
+    stale = snapshot.failed("V06", "V07", "V08")
     old = [m for m, o in accepted.items() if o.last_close]
     gate(not stale, "current" + (f"; labelled last close: {', '.join(old)}" if old else ""),
          "; ".join(f"{m}: {why}" for _, m, why in stale))
@@ -47,8 +54,11 @@ def run_gates(snapshot, features, reports, ceo, draft_report):
          "; ".join(f"{m}: {why}" for m, why in snapshot.conflicts))
 
     probs = ceo["directional_probability"]
-    gate(ceo["model_calibrated"] and probs and math.isclose(sum(probs.values()), 1),
-         "calibrated model supplied (test fixture)", "no calibrated model; probability is unavailable")
+    validated = ceo["model_calibrated"] and probs and math.isclose(sum(probs.values()), 1)
+    if policy == "qualitative" and not validated:
+        gate(True, "policy allows a conditional call; probability NOT VALIDATED", "", limited=True)
+    else:
+        gate(validated, "calibrated model supplied (test fixture)", "strict policy: no validated probability model")
 
     s, d = ceo["setup"], ceo["direction"]
     gate(s and d * (s["target"] - s["entry"]) > 0 and d * (s["entry"] - s["invalidation"]) > 0,

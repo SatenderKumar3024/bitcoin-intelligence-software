@@ -1,20 +1,20 @@
-[← 5. Specialist analysts](05-specialist-analysts.md) · **Source 6 of 10** · [7. CEO →](07-ceo.md)
+[← 5. Specialist analysts](05-specialist-analysts.md) · **Source 6 of 13** · [7. CEO →](07-ceo.md)
 
 # 6. Department managers
 
 ![Three department managers](../images/05-organization.svg)
 
-## Manager A: Chief Global Macro Strategist
+## MA: Chief Global Macro Strategist
 
-Reviews **Global Macro & Capital Intelligence**: 1. Global Macro Analyst, 2. Institutional Capital Flow Analyst, 3. News & Event Intelligence Analyst.
+Reviews **Global Macro & Capital Intelligence**: A01 Global Macro Analyst, A02 Institutional Capital Flow Analyst, A03 News & Event Intelligence Analyst.
 
-## Manager B: Chief Crypto Intelligence Strategist
+## MB: Chief Crypto Intelligence Strategist
 
-Reviews **Crypto & Market Microstructure**: 4. Blockchain & On-Chain Analyst, 5. Futures & Options Analyst, 6. Order Flow & Microstructure Analyst.
+Reviews **Crypto & Market Microstructure**: B04 Blockchain & On-Chain Analyst, B05 Futures & Options Analyst, B06 Order Flow & Microstructure Analyst.
 
-## Manager C: Chief Quantitative Trading Strategist
+## MC: Chief Quantitative Trading Strategist
 
-Reviews **Quantitative & Technical Intelligence**: 7. Quantitative Finance Analyst, 8. Multi-Timeframe Technical Analyst, 9. Volume Profile & Auction Market Analyst.
+Reviews **Quantitative & Technical Intelligence**: C07 Quantitative Finance Analyst, C08 Multi-Timeframe Technical Analyst, C09 Volume Profile & Auction Market Analyst.
 
 ## What every manager checks
 
@@ -41,4 +41,4 @@ A manager does not average opinions. One opposing analyst is a reason to investi
 
 ---
 
-[← 5. Specialist analysts](05-specialist-analysts.md) · **Source 6 of 10** · [7. CEO →](07-ceo.md)
+[← 5. Specialist analysts](05-specialist-analysts.md) · **Source 6 of 13** · [7. CEO →](07-ceo.md)

@@ -21,8 +21,8 @@
 <path d="M12 3l8 3v6c0 5-4 8-8 9c-4-1-8-4-8-9V6zM8.500 12l2.500 2.500l4.500-5" transform="translate(382.8 156.8) scale(1.0999999999999999)" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="432" y="168" font-size="18" fill="#23796f" font-weight="750" text-anchor="start">VALIDATE</text>
 <text x="432" y="189" font-size="13" fill="#56607a" font-weight="400" text-anchor="start">Layer 4</text>
-<text x="374" y="224" font-size="15" fill="#16203a" font-weight="400" text-anchor="start">Nine checks remove wrong, old</text>
-<text x="374" y="245" font-size="15" fill="#16203a" font-weight="400" text-anchor="start">or untraceable data</text>
+<text x="374" y="224" font-size="15" fill="#16203a" font-weight="400" text-anchor="start">15 gates remove wrong, old or</text>
+<text x="374" y="245" font-size="15" fill="#16203a" font-weight="400" text-anchor="start">untraceable data</text>
 <rect x="680" y="130" width="288" height="168" rx="10" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
 <rect x="698" y="148" width="44" height="44" rx="9" fill="#23796f" stroke="#23796f" stroke-width="1.5"/>
 <path d="M5 3h14v18H5zM8 7h8M8 12h1M12 12h1M16 12h.1M8 16h1M12 16h1M16 16h.1" transform="translate(706.8 156.8) scale(1.0999999999999999)" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>

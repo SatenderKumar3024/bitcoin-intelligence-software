@@ -19,7 +19,7 @@ Layer 05 computes every number before an analyst starts. The full engine is not 
 | 7 | Simulation | Monte Carlo, bootstrap, scenarios | Monte Carlo formula only |
 | 8 | Model Validation | Walk-forward, Brier score, calibration | Brier score |
 
-The most important formulas are below. [All 20 are explained here](source/10-formulas.md), each with a worked example.
+The most important formulas are below. [All 20 are explained here](source/10-formulas.md), each with a worked example. The [registry](source/12-formula-registry.md) lists all 87 research formulas and 20 executive formulas.
 
 ## Core formulas
 
@@ -32,7 +32,7 @@ r_t = \ln\left(\frac{P_t}{P_{t-1}}\right)
 **Z-score** says how unusual a value is. The robust version uses the median, so one extreme candle distorts it less.
 
 ```math
-z = \frac{x-\mu}{\sigma} \qquad z_{robust} = \frac{0.6745\,(x-\mathrm{median})}{\mathrm{MAD}}
+z = \frac{x-\bar{x}}{s} \qquad z_{robust} = \frac{0.67449\,(x-\mathrm{median})}{\mathrm{MAD}}
 ```
 
 **EWMA volatility** gives recent moves more weight. The walkthrough uses a decay of 0.94.
@@ -76,6 +76,8 @@ flowchart LR
 ```math
 P_{bullish}+P_{bearish}+P_{neutral}=1
 ```
+
+If one candle touches both barriers and the order is unknown, the result is **ambiguous**. It is never counted as a win. BIS suggests horizons of 1, 4, 12 and 24 hours, and their probabilities are never mixed.
 
 After expiry, the **Brier score** measures the forecast, where $y$ is 1 for the outcome that happened and 0 for the others:
 

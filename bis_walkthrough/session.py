@@ -14,7 +14,8 @@ class OutOfOrder(RuntimeError):
 
 
 class Session:
-    def __init__(self, scenario="default"):
+    def __init__(self, scenario="default", policy="strict"):
+        self.policy = policy
         self.manual_source, self.external_source = scenarios.observations(scenario)
         self.scenario = scenario
         self.position = 0
@@ -53,8 +54,9 @@ class Session:
         return [f"{len(self.external)} external observations retrieved for comparison"]
 
     def _step_5(self):
-        rules = load_config("metrics")["metrics"]
-        self.snapshot = s = run_firewall([*self.manual, *self.external], rules, scenarios.CUTOFF)
+        config = load_config("metrics")
+        rules = config["metrics"]
+        self.snapshot = s = run_firewall([*self.manual, *self.external], rules, scenarios.CUTOFF, config["quarantined_sources"])
         self.coverage = len(s.accepted) / len(rules)
         lines = [f"{len(s.accepted)} of {len(rules)} metrics accepted"]
         lines += [f"Duplicate origin counted once: {m} from {o}" for m, o in s.duplicates]
@@ -70,11 +72,11 @@ class Session:
 
     def _step_7(self):
         self.reports = run_analysts(self.features)
-        return [f"{r['id']}. {r['name']}: {VIEW[r['view']]}" for r in self.reports]
+        return [f"{r['code']} {r['name']}: {VIEW[r['view']]}" for r in self.reports]
 
     def _step_8(self):
         self.managers = run_managers(self.reports)
-        return [f"Manager {m['department']}: {VIEW[m['view']]}"
+        return [f"M{m['department']} {m['manager']}: {VIEW[m['view']]}"
                 + (" (contradiction)" if m["contradiction"] else "")
                 + (" (incomplete)" if m["incomplete"] else "") for m in self.managers]
 
@@ -92,12 +94,13 @@ class Session:
         # Gate 8 checks a draft, because the report itself is produced in Layer 10.
         self.draft = {"proposal": self.ceo["proposal"], "analyst_count": len(self.reports),
                       "missing": list(self.snapshot.missing)}
-        self.gates, self.decision = run_gates(self.snapshot, self.features, self.reports, self.ceo, self.draft)
-        return [f"Gate {g['id']} {g['name']}: {'PASS' if g['passed'] else 'FAIL'} - {g['reason']}" for g in self.gates] \
-            + [f"FINAL DECISION: {self.decision}"]
+        self.gates, self.decision = run_gates(self.snapshot, self.features, self.reports, self.ceo, self.draft, self.policy)
+        return [f"{g['code']} {g['name']}: {g['status']} - {g['reason']}" for g in self.gates] \
+            + [f"FINAL DECISION: {self.decision}" + (" (conditional, probability not validated)"
+               if self.decision != "STAND ASIDE" and not self.ceo["directional_probability"] else "")]
 
     def _step_11(self):
-        return [f"Page {p['id']}: {p['name']}" for p in SYSTEM["report_pages"]] + ["Outline only. No PDF is created here"]
+        return [f"Page {p['id']}: {p['name']}" for p in SYSTEM["report_pages"]] + ["Outline only. See docs/sample-report for a finished example"]
 
     def _step_12(self):
         self.record = {"session_id": self.session_id, "decision": self.decision,
@@ -105,9 +108,9 @@ class Session:
         return ["Record ready to archive. Its outcome stays empty until the forecast expires"]
 
 
-def run_session(scenario="default"):
+def run_session(scenario="default", policy="strict"):
     """Run all twelve commands. Yields (command details, output lines)."""
-    session = Session(scenario)
+    session = Session(scenario, policy)
     for details in SYSTEM["commands"]:
         lines = session.run(details["command"])
         while details["id"] == 2 and session.manual_source:

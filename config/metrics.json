@@ -1,15 +1,129 @@
 {
-  "_note": "Example limits for the walkthrough only. The BIS specification does not define these numbers. Set and test your own before using real data.",
+  "_note": "Price and order-book limits follow the BIS-02 freshness targets (about 60 and 30 seconds). Every other limit is an example. Test your own before using real data.",
   "metrics": {
-    "spot_price":        {"instruments": ["BTC/USD"],      "unit": "USD",     "range": [1000, 1000000], "max_age_hours": 0.25, "tolerance_pct": 0.5},
-    "perp_price":        {"instruments": ["BTC-PERP"],     "unit": "USD",     "range": [1000, 1000000], "max_age_hours": 0.25, "tolerance_pct": 0.5},
-    "open_interest":     {"instruments": ["BTC-PERP"],     "unit": "BTC",     "range": [1000, 50000],   "max_age_hours": 1,    "tolerance_pct": 2},
-    "open_interest_24h_ago": {"instruments": ["BTC-PERP"], "unit": "BTC",     "range": [1000, 50000],   "max_age_hours": 26,   "tolerance_pct": 2},
-    "bid_depth":         {"instruments": ["BTC/USD"],      "unit": "BTC",     "range": [0, 100000],     "max_age_hours": 0.1,  "tolerance_pct": 10},
-    "ask_depth":         {"instruments": ["BTC/USD"],      "unit": "BTC",     "range": [0, 100000],     "max_age_hours": 0.1,  "tolerance_pct": 10},
-    "exchange_netflow":  {"instruments": ["BTC"],          "unit": "BTC",     "range": [-200000, 200000], "max_age_hours": 48, "tolerance_pct": 10},
-    "stablecoin_change_7d": {"instruments": ["STABLECOINS"], "unit": "percent", "range": [-50, 50],     "max_age_hours": 48,   "tolerance_pct": 10},
-    "dollar_index_change_5d": {"instruments": ["DXY"],     "unit": "percent", "range": [-20, 20],       "max_age_hours": 1,    "tolerance_pct": 5, "last_close_max_age_hours": 96},
-    "event_risk":        {"instruments": ["NEWS"],         "unit": "score",   "range": [-1, 1],         "max_age_hours": 12,   "tolerance_pct": 100}
-  }
+    "spot_price": {
+      "instruments": [
+        "BTC/USD"
+      ],
+      "unit": "USD",
+      "range": [
+        1000,
+        1000000
+      ],
+      "max_age_hours": 0.01667,
+      "tolerance_pct": 0.5
+    },
+    "perp_price": {
+      "instruments": [
+        "BTC-PERP"
+      ],
+      "unit": "USD",
+      "range": [
+        1000,
+        1000000
+      ],
+      "max_age_hours": 0.01667,
+      "tolerance_pct": 0.5
+    },
+    "open_interest": {
+      "instruments": [
+        "BTC-PERP"
+      ],
+      "unit": "BTC",
+      "range": [
+        1000,
+        50000
+      ],
+      "max_age_hours": 1,
+      "tolerance_pct": 2
+    },
+    "open_interest_24h_ago": {
+      "instruments": [
+        "BTC-PERP"
+      ],
+      "unit": "BTC",
+      "range": [
+        1000,
+        50000
+      ],
+      "max_age_hours": 26,
+      "tolerance_pct": 2
+    },
+    "bid_depth": {
+      "instruments": [
+        "BTC/USD"
+      ],
+      "unit": "BTC",
+      "range": [
+        0,
+        100000
+      ],
+      "max_age_hours": 0.00833,
+      "tolerance_pct": 10
+    },
+    "ask_depth": {
+      "instruments": [
+        "BTC/USD"
+      ],
+      "unit": "BTC",
+      "range": [
+        0,
+        100000
+      ],
+      "max_age_hours": 0.00833,
+      "tolerance_pct": 10
+    },
+    "exchange_netflow": {
+      "instruments": [
+        "BTC"
+      ],
+      "unit": "BTC",
+      "range": [
+        -200000,
+        200000
+      ],
+      "max_age_hours": 48,
+      "tolerance_pct": 10
+    },
+    "stablecoin_change_7d": {
+      "instruments": [
+        "STABLECOINS"
+      ],
+      "unit": "percent",
+      "range": [
+        -50,
+        50
+      ],
+      "max_age_hours": 48,
+      "tolerance_pct": 10
+    },
+    "dollar_index_change_5d": {
+      "instruments": [
+        "DXY"
+      ],
+      "unit": "percent",
+      "range": [
+        -20,
+        20
+      ],
+      "max_age_hours": 1,
+      "tolerance_pct": 5,
+      "last_close_max_age_hours": 96
+    },
+    "event_risk": {
+      "instruments": [
+        "NEWS"
+      ],
+      "unit": "score",
+      "range": [
+        -1,
+        1
+      ],
+      "max_age_hours": 12,
+      "tolerance_pct": 100
+    }
+  },
+  "quarantined_sources": [
+    "quarantined-feed"
+  ]
 }

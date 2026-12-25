@@ -63,7 +63,7 @@ def run_analysts(features):
             private = deepcopy({k: features[k] for k in needs if k in features})
             view = rule(private) if len(private) == len(needs) else None
             reports.append({
-                "id": analyst["id"], "name": analyst["name"], "department": dept["id"],
+                "id": analyst["id"], "code": analyst["code"], "name": analyst["name"], "department": dept["id"],
                 "view": view, "evidence": private,
             })
     return reports

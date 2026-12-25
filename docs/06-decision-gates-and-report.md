@@ -9,29 +9,46 @@
 BIS can return **STAND ASIDE** even when several analysts favour a direction.
 
 | Gate | Question | Example of a failure |
-|---:|---|---|
-| 1. Data Integrity | Are instruments, metrics and units correct? | A price stored as open interest |
-| 2. Freshness | Is data current or correctly labelled? | Friday's close shown as Saturday's price |
-| 3. Mathematical | Are calculations and inputs verified? | A feature that cannot be recomputed |
-| 4. Independence | Is evidence free of duplication and contamination? | One analyst saw another's report |
-| 5. Contradiction | Are conflicts resolved or disclosed? | Two spot prices disagree without explanation |
-| 6. Probability | Is the forecast method validated and calibrated? | No calibrated model exists |
-| 7. Technical | Are entry, invalidation and target defined? | No invalidation level |
-| 8. Report Consistency | Do conclusions match the evidence? | The report omits missing data |
+|---|---|---|
+| G01 Evidence Integrity | Are sources, instruments and units correct? | A price stored as open interest |
+| G02 Temporal Integrity | Is the data fresh and known before the cutoff? | A three-hour-old order book |
+| G03 Mathematical Integrity | Are the calculations verified? | A number that cannot be recalculated |
+| G04 Institutional Independence | Did analysts work apart, with no double counting? | One analyst saw another's report |
+| G05 Contradictions & Regime | Are conflicts settled? | Two spot prices disagree without explanation |
+| G06 Predictive Probability | Is there a validated, calibrated model? | None exists yet |
+| G07 Technical Readiness | Are entry, invalidation and targets in order? | A BUY with its stop above the entry |
+| G08 Executive Consistency | Does the decision match the evidence? | The report omits missing data |
 
-The specification says a "critical" gate failure stops the decision, but does not name the critical gates. The walkthrough treats **all eight as critical**. Under that reading, BIS cannot release BUY or SELL until a calibrated model exists.
+## The choice behind G06
 
-## The five-page report
+BIS-05 lets the system owner choose what happens without a validated probability model:
+
+| Policy | Result | Try it |
+|---|---|---|
+| **Strict** | G06 fails: STAND ASIDE | `python -m bis_walkthrough` |
+| **Flexible** | G06 passes with limitations. A conditional BUY or SELL is possible, marked "probability not validated" | `python -m bis_walkthrough --policy qualitative` |
+
+The walkthrough and the sample report use the strict policy. A number is never invented under either one.
+
+## The six-page report
+
+![Six report pages](images/14-report.svg)
 
 | Page | Title | Contents |
 |---:|---|---|
-| 1 | CEO Executive Intelligence | Market overview, reference price, session identity, data coverage, regime |
-| 2 | Global Macro & Capital | Analysts 1-3 and Manager A |
-| 3 | Crypto & Derivatives | Analysts 4-6 and Manager B |
-| 4 | Quantitative & Technical | Analysts 7-9 and Manager C |
-| 5 | CEO Final Decision | Decision, entry, invalidation, targets, scenarios and evidence |
+| 1 | Bitcoin Institutional Research & Trading Intelligence | Title page, reference price, times, research coverage |
+| 2 | Analyst Review & Departmental Intelligence | Nine analyst cards, direction matrix, three managers |
+| 3 | Market Bias & Priority Price Levels | Timeframes, ten domains, starred price levels |
+| 4 | Liquidity Map & Swing Structure | Bullish and bearish maps, swing chart, level register |
+| 5 | CEO Trading Decision & Trade Cards | Decision, BUY and SELL cards, reward-to-risk |
+| 6 | Executive Candlestick Chart & Final Trading Terminal | Candles with levels, eight gates, final decision |
 
-Page 5 gives conditional levels: what must happen before a setup is valid, and what would prove it wrong. Probability appears only when it has been validated.
+**[See all six pages finished with made-up data](sample-report/README.md).**
+
+Two numbers are easy to misread:
+
+- **Alignment score**, from -100 to +100, says how far the ten domains agree. A score of +60 is not a 60% chance.
+- **Priority stars** say how important a level is to read. They do not say how likely price is to reach it.
 
 **Outside the scope of BIS:** FTMO account calculations, position sizing, leverage and automated trade execution.
 

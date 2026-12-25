@@ -2,7 +2,7 @@
 
 # 3. Data and connectors
 
-![Raw data passing nine checks](images/03-data.svg)
+![Raw data passing 15 validation gates](images/03-data.svg)
 
 **Source files:** [80 instruments](source/02-instruments.md) · [Integration groups](source/03-integration-groups.md)
 
@@ -12,25 +12,47 @@
 flowchart LR
     A[Your research] --> B[Bronze<br/>original evidence]
     C[External research] --> B
-    B --> D{Nine checks}
+    B --> D{15 gates}
     D -->|pass| E[Silver<br/>validated data]
     D -->|fail| F[Rejected or disclosed<br/>never filled in]
     E --> G[Gold<br/>computed features]
 ```
 
-| Check | The mistake it prevents |
-|---|---|
-| Instrument identity | Using the wrong ticker |
-| Metric identity | Reading a price as open interest |
-| Units | Mixing USD, USDT, BTC and contracts |
-| Freshness | Treating old data as current |
-| Completeness | Hiding missing candles or records |
-| Source provenance | Using a number nobody can trace |
-| Independence | Counting one source twice |
-| Reconciliation | Ignoring sources that disagree |
-| Point-in-time integrity | Letting future information leak into a test |
+| Gate | Name | It rejects |
+|---|---|---|
+| V01 | Source traceability | A number nobody can trace |
+| V02 | Instrument identity | The wrong ticker, or a price labelled as open interest |
+| V03 | Schema integrity | Missing or malformed fields |
+| V04 | Numerical validity | Impossible or implausible values |
+| V05 | Unit compatibility | USD mixed with USDT, BTC or contracts |
+| V06 | Time order | Published before it was observed |
+| V07 | Research cutoff | Information from the future |
+| V08 | Freshness | Old data treated as current |
+| V09 | Historical coverage | Too little history for the calculation |
+| V10 | Missing data | Gaps hidden or turned into zero |
+| V11 | Duplicates | One source counted twice |
+| V12 | Cross-source agreement | Conflicts ignored or averaged away |
+| V13 | Candle integrity | Unfinished candles used as finished |
+| V14 | Quarantine list | Sources with known faults |
+| V15 | Reproducible steps | Changes nobody can repeat |
+
+The walkthrough runs 13 of the 15. V09 and V15 are still to be built.
 
 Neither your research nor external research wins automatically. Disagreements are investigated and written down.
+
+## How fresh must data be?
+
+| Data | BIS-02 target |
+|---|---|
+| Bitcoin reference price | About 60 seconds |
+| Order book | About 30 seconds |
+| Candles | The latest closed candle |
+| Funding and open interest | The provider's latest update |
+| ETF flows | The latest published business day |
+| Macro data | The latest official release |
+| Closed markets | The latest valid value, labelled as closed |
+
+These are research targets, not guarantees.
 
 ## Ten integration groups
 

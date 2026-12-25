@@ -37,8 +37,8 @@ class Maths(unittest.TestCase):
 
     def test_known_answers(self):
         self.assertAlmostEqual(models.log_returns([100, 110])[0], math.log(1.1))
-        self.assertAlmostEqual(models.z_score(9, [2, 4, 4, 4, 5, 5, 7, 9]), 2)
-        self.assertAlmostEqual(models.robust_z_score(5, [1, 2, 3, 4, 5]), 1.349)
+        self.assertAlmostEqual(models.z_score(3, [1, 2, 3]), 1)
+        self.assertAlmostEqual(models.robust_z_score(5, [1, 2, 3, 4, 5]), 1.3489795)
         self.assertAlmostEqual(models.microprice(99, 101, 3, 1), 100.5)
         self.assertAlmostEqual(models.basis_percent(101, 100), 1)
         self.assertAlmostEqual(models.ewma_volatility([0.02, 0.02, 0.02]), 0.02)
@@ -88,6 +88,35 @@ class Formulas(unittest.TestCase):
         self.assertAlmostEqual(models.monte_carlo_end_above(100, 102, 0.005, 24), exact, delta=0.01)
 
 
+class V1Rules(unittest.TestCase):
+    def test_registry_is_complete_and_code_exists(self):
+        registry = load_config("formula_registry")
+        self.assertEqual([f["id"] for f in registry["research"]], [f"F{i:02}" for i in range(1, 88)])
+        self.assertEqual([f["id"] for f in registry["executive"]], [f"EX{i:02}" for i in range(1, 21)])
+        for f in registry["research"] + registry["executive"]:
+            if f["code"]:
+                self.assertTrue(callable(getattr(models, f["code"])), f["id"])
+        self.assertEqual(sum(bool(f["code"]) for f in registry["research"]), 26)
+
+    def test_candle_touching_both_barriers_is_ambiguous(self):
+        self.assertEqual(models.triple_barrier_candles([{"high": 106, "low": 94}], 105, 95), "ambiguous")
+        self.assertEqual(models.triple_barrier_candles([{"high": 104, "low": 94}], 105, 95), "bearish")
+
+    def test_alignment_score_leaves_out_missing_domains(self):
+        self.assertEqual(models.alignment_score([1, -1, 1, None]), 100 / 3)
+        self.assertIsNone(models.alignment_score([None, None]))
+
+    def test_reward_to_risk_and_order(self):
+        self.assertEqual(models.reward_to_risk(1, 100, 90, 130), 3)
+        self.assertEqual(models.reward_to_risk(-1, 100, 110, 80), 2)
+        self.assertRaises(ValueError, models.reward_to_risk, 1, 100, 110, 130)
+
+    def test_atr_uses_wilder_smoothing(self):
+        flat = [dict(high=100, low=100, close=100)] + [dict(high=101, low=99, close=100)] * 2
+        wide = dict(high=105, low=95, close=100)
+        self.assertAlmostEqual(models.average_true_range(flat + [wide], 2), (2 + 10) / 2)
+
+
 class Instruments(unittest.TestCase):
     def test_eighty_unique_and_core_is_a_subset(self):
         data = load_config("instruments")
@@ -110,17 +139,22 @@ class Firewall(unittest.TestCase):
 
     def test_single_observation_checks(self):
         self.assertIsNone(check_one(self.spot, RULES, scenarios.CUTOFF))
-        self.fails("Instrument identity", instrument="ETH/USD")
-        self.fails("Metric identity", metric="made_up")
-        self.fails("Units", unit="USDT")
-        self.fails("Source provenance", source="")
-        self.fails("Freshness", observed_at=scenarios.CUTOFF - timedelta(days=1))
-        self.fails("Point-in-time integrity", published_at=scenarios.CUTOFF + timedelta(seconds=1))
+        self.fails("V02", instrument="ETH/USD")
+        self.fails("V02", metric="made_up")
+        self.fails("V05", unit="USDT")
+        self.fails("V01", source="")
+        self.fails("V08", observed_at=scenarios.CUTOFF - timedelta(days=1))
+        self.fails("V07", published_at=scenarios.CUTOFF + timedelta(seconds=1))
+        self.fails("V03", value=float("nan"))
+        self.fails("V04", value=5)
+        self.fails("V06", published_at=self.spot.observed_at - timedelta(seconds=1))
+        self.fails("V13", candle_complete=False)
+        self.assertEqual(check_one(self.spot, RULES, scenarios.CUTOFF, [self.spot.source])[0], "V14")
 
     def test_closed_market_value_needs_its_label(self):
         dxy = next(o for o in self.observations if o.instrument == "DXY")
         self.assertIsNone(check_one(dxy, RULES, scenarios.CUTOFF))
-        self.assertEqual(check_one(replace(dxy, last_close=False), RULES, scenarios.CUTOFF)[0], "Freshness")
+        self.assertEqual(check_one(replace(dxy, last_close=False), RULES, scenarios.CUTOFF)[0], "V08")
 
     def test_shared_origin_counts_once(self):
         snap = run_firewall(self.observations, RULES, scenarios.CUTOFF)
@@ -141,6 +175,17 @@ class Workflow(unittest.TestCase):
                 session = finish(name)
                 self.assertEqual([g["id"] for g in session.gates if not g["passed"]], gates)
                 self.assertEqual(session.decision, "STAND ASIDE" if gates else "BUY")
+
+    def test_flexible_policy_is_conditional_and_only_changes_g06(self):
+        for session, _, lines in run_session("default", "qualitative"):
+            if "FINAL DECISION" in lines[-1]:
+                self.assertIn("probability not validated", lines[-1])
+        self.assertEqual(session.decision, "BUY")
+        self.assertEqual(session.gates[5]["status"], "PASS WITH LIMITATIONS")
+        self.assertIsNone(session.ceo["directional_probability"])
+        for session, _, _ in run_session("stale", "qualitative"):
+            pass
+        self.assertEqual(session.decision, "STAND ASIDE")
 
     def test_majority_cannot_overrule_a_gate(self):
         session = finish("default")
@@ -171,7 +216,7 @@ class Workflow(unittest.TestCase):
 class Documentation(unittest.TestCase):
     def test_counts_match_specification(self):
         counts = {"layers": 10, "commands": 12, "departments": 3, "engines": 8, "gates": 8,
-                  "quality_checks": 9, "integrations": 10, "report_pages": 5, "roadmap": 10, "readiness": 12, "storage": 11}
+                  "firewall": 15, "stages": 3, "records": 6, "domains": 10, "versions": 10, "integrations": 10, "report_pages": 6, "roadmap": 10, "readiness": 12, "storage": 11}
         for key, count in counts.items():
             self.assertEqual(len(SYSTEM[key]), count, key)
         self.assertEqual(sum(len(d["analysts"]) for d in SYSTEM["departments"]), 9)
@@ -182,7 +227,7 @@ class Documentation(unittest.TestCase):
         checks = {
             "docs/01-architecture.md": [x["name"] for x in SYSTEM["layers"]],
             "docs/02-session-workflow.md": [f"`{x['command']}`" for x in SYSTEM["commands"]],
-            "docs/03-data-and-connectors.md": [x["name"] for x in SYSTEM["integrations"]] + SYSTEM["quality_checks"],
+            "docs/03-data-and-connectors.md": [x["name"] for x in SYSTEM["integrations"]] + [x["name"] for x in SYSTEM["firewall"]],
             "docs/04-quantitative-engine.md": [x["name"] for x in SYSTEM["engines"]],
             "docs/05-analysts-managers-ceo.md": [a["name"] for d in SYSTEM["departments"] for a in d["analysts"]]
                                                 + [d["manager"] for d in SYSTEM["departments"]],
@@ -195,7 +240,7 @@ class Documentation(unittest.TestCase):
                 self.assertIn(part, text(name), name)
 
     def test_local_links_exist(self):
-        pages = [ROOT / "README.md", ROOT / "ROADMAP.md", *(ROOT / "docs").rglob("*.md")]
+        pages = [ROOT / "README.md", ROOT / "ROADMAP.md", ROOT / "CHANGELOG.md", *(ROOT / "docs").rglob("*.md")]
         for page in pages:
             for link in re.findall(r"\]\(([^)#]+)(?:#[^)]*)?\)", page.read_text(encoding="utf-8")):
                 if "://" not in link:
@@ -204,7 +249,7 @@ class Documentation(unittest.TestCase):
     def test_visuals_are_up_to_date(self):
         generated = [p for p in (ROOT / "docs/source").glob("*.md") if p.name != "original-specification.md"]
         files = [*(ROOT / "docs").rglob("*.svg"), ROOT / "docs/index.html", *generated]
-        self.assertEqual(len(files), 16 + 5 + 1 + 11)
+        self.assertEqual(len(files), 20 + 5 + 6 + 1 + 14)
         before = {f: f.read_bytes() for f in files}
         subprocess.run([sys.executable, str(ROOT / "tools/build_visuals.py")], check=True, capture_output=True)
         for f in files:

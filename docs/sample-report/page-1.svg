@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 1123" width="794" height="1123" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Sample report page 1: Title page</title><desc id="d">Sample layout with made-up data. Not a market report.</desc>
+<style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
+<rect x="1" y="1" width="792" height="1121" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<rect x="0" y="0" width="794" height="1123" rx="0" fill="#0B1F35" stroke="none" stroke-width="1.5"/>
+<rect x="532" y="44" width="218" height="26" rx="13" fill="#FFF4D8" stroke="#C9A44C" stroke-width="1.5"/>
+<text x="641" y="62" font-size="12" fill="#6B430B" font-weight="750" text-anchor="middle">SAMPLE · MADE-UP DATA</text>
+<rect x="44" y="1071" width="706" height="1" rx="0" fill="#C9A44C" stroke="none" stroke-width="1.5"/>
+<text x="44" y="1091" font-size="10" fill="#C5D0E0" font-weight="400" text-anchor="start">Bitcoin Intelligence Software — BIS · Prepared by Satender Kumar</text>
+<text x="750" y="1091" font-size="10" fill="#C5D0E0" font-weight="600" text-anchor="end">BIS-20300105-R01 · Page 1 of 6</text>
+<text x="44" y="1106" font-size="10" fill="#C5D0E0" font-weight="400" text-anchor="start">Conditional research intelligence. Final trading authority remains with the System Owner.</text>
+<rect x="26" y="26" width="742" height="1027" rx="0" fill="none" stroke="#C9A44C" stroke-width="1"/>
+<circle cx="397.0" cy="180" r="56" fill="#E8851A"/><g transform="translate(397.0 180) rotate(12)" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"><path d="M-14 -25V25M-22 -25H5a12 12 0 0 1 0 24H-14M-22 25H8a13 13 0 0 0 0 -26M-5 -35V-25M7 -35V-25M-5 25V35M7 25V35"/></g>
+<text x="397.0" y="300" font-size="46" fill="#FFFFFF" font-weight="750" text-anchor="middle">BTC/USD</text>
+<text x="397.0" y="330" font-size="14" fill="#E8D08A" font-weight="600" text-anchor="middle">BITCOIN INTELLIGENCE SOFTWARE</text>
+<text x="397.0" y="384" font-size="27" fill="#FFFFFF" font-weight="650" text-anchor="middle">Bitcoin Institutional Research</text>
+<text x="397.0" y="418" font-size="27" fill="#FFFFFF" font-weight="650" text-anchor="middle">&amp; Trading Intelligence</text>
+<text x="397.0" y="462" font-size="12" fill="#C5D0E0" font-weight="400" text-anchor="middle">Prepared by</text>
+<text x="397.0" y="486" font-size="20" fill="#E8D08A" font-weight="700" text-anchor="middle">Satender Kumar</text>
+<text x="397.0" y="507" font-size="13" fill="#FFFFFF" font-weight="400" text-anchor="middle">System Owner &amp; CEO</text>
+<rect x="74" y="540" width="270" height="118" rx="8" fill="#101A2C" stroke="#C9A44C" stroke-width="1.5"/>
+<text x="209" y="566" font-size="12" fill="#C5D0E0" font-weight="400" text-anchor="middle">Reference price</text>
+<text x="209" y="606" font-size="34" fill="#FFFFFF" font-weight="750" text-anchor="middle">$100,000</text>
+<text x="209" y="640" font-size="14" fill="#6FD3A8" font-weight="700" text-anchor="middle">+1.24% in 24 hours</text>
+<rect x="364" y="540" width="172" height="56" rx="6" fill="#101A2C" stroke="#40536F" stroke-width="1"/>
+<text x="376" y="561" font-size="11" fill="#C5D0E0" font-weight="400" text-anchor="start">24h high</text>
+<text x="376" y="583" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="start">$100,093</text>
+<rect x="544" y="540" width="172" height="56" rx="6" fill="#101A2C" stroke="#40536F" stroke-width="1"/>
+<text x="556" y="561" font-size="11" fill="#C5D0E0" font-weight="400" text-anchor="start">24h low</text>
+<text x="556" y="583" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="start">$98,227</text>
+<rect x="364" y="602" width="172" height="56" rx="6" fill="#101A2C" stroke="#40536F" stroke-width="1"/>
+<text x="376" y="623" font-size="11" fill="#C5D0E0" font-weight="400" text-anchor="start">24h range</text>
+<text x="376" y="645" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="start">$1,867</text>
+<rect x="544" y="602" width="172" height="56" rx="6" fill="#101A2C" stroke="#40536F" stroke-width="1"/>
+<text x="556" y="623" font-size="11" fill="#C5D0E0" font-weight="400" text-anchor="start">Market cap</text>
+<text x="556" y="645" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="start">UNAVAILABLE</text>
+<rect x="74" y="684" width="319" height="66" rx="6" fill="#101A2C" stroke="#40536F" stroke-width="1"/>
+<text x="88" y="705" font-size="11" fill="#E8D08A" font-weight="600" text-anchor="start">Data cutoff</text>
+<text x="88" y="724" font-size="13" fill="#FFFFFF" font-weight="600" text-anchor="start">05 Jan 2030, 10:00 EST</text>
+<text x="88" y="741" font-size="12" fill="#C5D0E0" font-weight="400" text-anchor="start">05 Jan 2030, 20:30 IST</text>
+<rect x="401" y="684" width="319" height="66" rx="6" fill="#101A2C" stroke="#40536F" stroke-width="1"/>
+<text x="415" y="705" font-size="11" fill="#E8D08A" font-weight="600" text-anchor="start">Report generated</text>
+<text x="415" y="724" font-size="13" fill="#FFFFFF" font-weight="600" text-anchor="start">05 Jan 2030, 10:06 EST</text>
+<text x="415" y="741" font-size="12" fill="#C5D0E0" font-weight="400" text-anchor="start">05 Jan 2030, 20:36 IST</text>
+<text x="74" y="786" font-size="14" fill="#E8D08A" font-weight="700" text-anchor="start">Research coverage</text>
+<text x="74" y="812" font-size="12.5" fill="#FFFFFF" font-weight="400" text-anchor="start">• 10 qualified metrics</text>
+<text x="292" y="812" font-size="12.5" fill="#FFFFFF" font-weight="400" text-anchor="start">• 2 manual observations</text>
+<text x="510" y="812" font-size="12.5" fill="#FFFFFF" font-weight="400" text-anchor="start">• 10 outside observations</text>
+<text x="74" y="836" font-size="12.5" fill="#FFFFFF" font-weight="400" text-anchor="start">• 9 specialist reports</text>
+<text x="292" y="836" font-size="12.5" fill="#FFFFFF" font-weight="400" text-anchor="start">• 3 manager reviews</text>
+<text x="510" y="836" font-size="12.5" fill="#FFFFFF" font-weight="400" text-anchor="start">• Roles simulated by simple rules</text>
+<text x="74" y="884" font-size="14" fill="#E8D08A" font-weight="700" text-anchor="start">Inside this report</text>
+<text x="74" y="911" font-size="13" fill="#E8D08A" font-weight="700" text-anchor="start">02</text>
+<text x="108" y="911" font-size="13" fill="#FFFFFF" font-weight="400" text-anchor="start">Analyst Review &amp; Departmental Intelligence</text>
+<text x="74" y="935" font-size="13" fill="#E8D08A" font-weight="700" text-anchor="start">03</text>
+<text x="108" y="935" font-size="13" fill="#FFFFFF" font-weight="400" text-anchor="start">Market Bias &amp; Priority Price Levels</text>
+<text x="74" y="959" font-size="13" fill="#E8D08A" font-weight="700" text-anchor="start">04</text>
+<text x="108" y="959" font-size="13" fill="#FFFFFF" font-weight="400" text-anchor="start">Liquidity Map &amp; Swing Structure</text>
+<text x="74" y="983" font-size="13" fill="#E8D08A" font-weight="700" text-anchor="start">05</text>
+<text x="108" y="983" font-size="13" fill="#FFFFFF" font-weight="400" text-anchor="start">CEO Trading Decision &amp; Trade Cards</text>
+<text x="74" y="1007" font-size="13" fill="#E8D08A" font-weight="700" text-anchor="start">06</text>
+<text x="108" y="1007" font-size="13" fill="#FFFFFF" font-weight="400" text-anchor="start">Executive Candlestick Chart &amp; Final Trading Terminal</text>
+</svg>

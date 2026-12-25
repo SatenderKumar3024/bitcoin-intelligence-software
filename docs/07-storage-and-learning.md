@@ -17,7 +17,7 @@ BIS should remember its work in files and a database, not in a chat conversation
 | 06 Nine Specialist Analysts | Sealed independent reports |
 | 07 Three Department Managers | Department reviews |
 | 08 CEO Decision Intelligence | Decision records |
-| 09 Final Research Reports | Five-page PDFs |
+| 09 Final Research Reports | Six-page PDFs |
 | 10 Historical Performance | Forecast outcomes and calibration records |
 
 | Technology | Job |
@@ -27,6 +27,12 @@ BIS should remember its work in files and a database, not in a chat conversation
 | Parquet | Compact market history |
 | Python | Mathematics and statistics |
 | Google Drive | Configuration and document backups |
+
+## Six sealed records
+
+![Evidence records](images/17-evidence-records.svg)
+
+Work moves through [six records](source/11-evidence-records.md): Repository A, Repository B, Q1, I1, D1 and Q2.
 
 ## How BIS learns
 

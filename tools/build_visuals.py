@@ -83,7 +83,7 @@ class Svg:
             self.parts.append(f'<path class="flow" d="{d}" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>')
 
     def pulse(self, d, color, seconds=3, begin=0):
-        self.parts.append(f'<circle class="pulse" r="5" fill="{color}"><animateMotion dur="{seconds}s" begin="{begin - seconds:.2f}s" repeatCount="indefinite" path="{d}"/></circle>')
+        self.parts.append(f'<circle class="pulse" r="5" fill="{color}"><animateMotion dur="{seconds}s" begin="{begin % seconds - seconds:.2f}s" repeatCount="indefinite" path="{d}"/></circle>')
 
     def status(self, x, y, key):
         color, label = STATUS[key]
@@ -100,13 +100,13 @@ class Svg:
 
 def glance():
     v = Svg("00-dashboard", 1000, 610, "Bitcoin Intelligence Software at a glance",
-            "Ten layers, 80 instruments, ten integrations, eight engines, nine analysts, three managers, one CEO engine, eight gates and five report pages. Today's only possible decision is stand aside.", True)
+            "Seven modules, nine analysts, three managers, 80 instruments, eight engines, 23 workflow steps, two repositories, six report pages and a market open 24/7. In the demo's strict policy, the answer is stand aside.", True)
     v.text(36, 54, "BITCOIN INTELLIGENCE SOFTWARE", 27, WHITE, 750)
     v.text(36, 82, "SATENDER KUMAR · SYSTEM OWNER & CEO", 14, PALE, 600)
-    v.text(964, 54, "Architecture stage", 15, "#f7c98b", 650, "end")
+    v.text(964, 54, "V1.0 architecture", 15, "#f7c98b", 650, "end")
     v.text(964, 78, "Not deployed · No trading accuracy established", 13, PALE, 400, "end")
-    stats = [(10, "System layers"), (80, "Unique instruments"), (10, "Integration groups"), (8, "Quant engines"), (9, "Specialist analysts"),
-             (3, "Department managers"), (1, "CEO engine"), (8, "Decision gates"), (5, "Report pages")]
+    stats = [(7, "Master modules"), (9, "Specialist analysts"), (3, "Department managers"), (80, "Unique instruments"), (8, "Quant engines"),
+             (23, "Workflow steps"), (2, "Repositories"), (6, "Report pages"), ("24/7", "Market framework")]
     for i, (n, label) in enumerate(stats):
         x, y = 36 + (i % 3) * 154, 110 + (i // 3) * 104
         v.rect(x, y, 142, 92, "#22335a", "#34487a")
@@ -130,8 +130,8 @@ def glance():
         v.icon(icon, x + 22, 453, WHITE)
         v.text(x + 58, 471, name, 17, WHITE, 700)
     v.parts.append('<rect class="beat" x="346" y="430" width="308" height="70" rx="13" fill="none" stroke="#ffd089" stroke-width="2"/>')
-    v.text(628, 471, "today", 14, "#ffd089", 650, "end")
-    v.text(500, 528, "BUY and SELL stay locked until a calibrated probability model passes Gate 6.", 15, WHITE, 500, "middle")
+    v.text(628, 471, "demo result", 14, "#ffd089", 650, "end")
+    v.text(500, 528, "Demo result under the strict policy: no validated probability model, so no BUY or SELL.", 15, WHITE, 500, "middle")
     v.text(500, 576, "Evidence-driven · Mathematically supported · Human-controlled", 14, PALE, 500, "middle")
     v.save()
 
@@ -182,7 +182,7 @@ def architecture():
         v.text(x + 100, y + 61, dept, 14, INK, 700, "middle")
         for j, who in enumerate(people):
             v.icon("people", x + 22, y + 72 + j * 34, COLOR["purple"], 22)
-            v.text(x + 54, y + 89 + j * 34, f"{i * 3 + j + 1}. {who}", 14)
+            v.text(x + 54, y + 89 + j * 34, f"{S['analyst_codes'][i * 3 + j]}  {who}", 14)
     side(S["layers"][5], y + 88)
     link(y + 192, "purple", 6)
     y += 216
@@ -214,10 +214,9 @@ def architecture():
         x, gy = X + 14 + (i % 4) * 154, y + 38 + (i // 4) * 38
         locked = g["id"] == 6
         v.rect(x, gy, 148, 31, TINT["orange" if locked else "slate"], COLOR["orange"] if locked else LINE, 7)
-        name = "Consistency" if g["id"] == 8 else g["name"]
-        v.text(x + 74, gy + 21, f"{g['id']}. {name}", 13, COLOR["orange"] if locked else INK, 650, "middle")
+        v.text(x + 74, gy + 21, f"{g['code']} {g['short']}", 13, COLOR["orange"] if locked else INK, 650, "middle")
     side(S["layers"][8], y + 44)
-    v.text(748, y + 98, "Gate 6 blocks every trade today", 13, COLOR["orange"], 650)
+    v.text(748, y + 98, "G06 depends on your policy", 13, COLOR["orange"], 650)
     link(y + 122, "slate", 9)
     y += 146
     for i, (name, icon, color) in enumerate((("BUY", "up", "green"), ("STAND ASIDE", "flat", "slate"), ("SELL", "down", "red"))):
@@ -230,8 +229,8 @@ def architecture():
     v.rect(X, y, W, 68, WHITE, COLOR["blue"])
     v.tile("doc", X + 16, y + 14, "blue")
     v.text(X + 72, y + 22, "LAYER 10", 12, COLOR["blue"], 700)
-    v.text(X + 72, y + 42, "Five-Page Bitcoin Intelligence Report", 17, INK, 700)
-    v.text(X + 72, y + 60, "Executive · Macro · Crypto · Quant · Final decision", 13, MUTED)
+    v.text(X + 72, y + 42, "Six-Page Bitcoin Intelligence Report", 17, INK, 700)
+    v.text(X + 72, y + 60, "Title · Analysts · Levels · Liquidity · Decision · Chart", 13, MUTED)
     side(S["layers"][9], y + 16)
     link(y + 68, "blue", 11)
     y += 92
@@ -270,9 +269,9 @@ def session():
 
 
 def data():
-    v = Svg("03-data", 1000, 560, "From raw data to a trusted snapshot", "Manual and external research pass through Bronze, nine checks, Silver and Gold. Rejected data is disclosed and never filled in.")
-    v.head("How raw data earns its place", "Nothing reaches an analyst before it passes nine checks.")
-    for y, title, sub, color, icon in ((110, "Your research", "PDF, charts, CSV", "blue", "folder"), (230, "External research", "Ten integrations", "purple", "globe")):
+    v = Svg("03-data", 1000, 560, "From raw data to a trusted snapshot", "Manual and external research pass through Bronze, 15 validation gates, Silver and Gold. Rejected data is disclosed and never filled in.")
+    v.head("How raw data earns its place", "Nothing reaches an analyst before it passes 15 validation gates.")
+    for y, title, sub, color, icon in ((110, "Repository A", "Your own research", "blue", "folder"), (230, "Repository B", "Independent research", "purple", "globe")):
         v.rect(32, y, 212, 92, WHITE, COLOR[color])
         v.tile(icon, 46, y + 26, color)
         v.text(98, y + 42, title, 15, INK, 700)
@@ -281,10 +280,10 @@ def data():
     v.text(363, 200, "BRONZE", 18, "#7a4312", 750, "middle")
     v.lines(363, 226, "Original evidence, unchanged", 18, 13, "#6a4a2c", 17, anchor="middle")
     v.rect(482, 98, 250, 312, NAVY, NAVY)
-    v.text(607, 126, "NINE CHECKS", 15, WHITE, 750, "middle")
-    for i, c in enumerate(S["quality_checks"]):
-        v.icon("shield", 500, 138 + i * 29, "#7fd6c8", 18)
-        v.text(528, 152 + i * 29, c, 14, WHITE)
+    v.text(607, 126, "15 VALIDATION GATES", 15, WHITE, 750, "middle")
+    for i, c in enumerate(S["firewall"]):
+        v.text(500, 146 + i * 18, c["code"], 12, "#7fd6c8", 700)
+        v.text(538, 146 + i * 18, c["name"], 13, WHITE)
     for y, name, sub, fill, ink in ((110, "SILVER", "Validated data", "#e8ecf2", "#46536b"), (230, "GOLD", "Computed features", "#fbf0c9", "#765600")):
         v.rect(780, y, 188, 92, fill, ink)
         v.text(874, y + 42, name, 18, ink, 750, "middle")
@@ -299,7 +298,7 @@ def data():
     v.text(607, 503, "Missing data stays missing", 13, COLOR["red"], 400, "middle")
     v.text(32, 474, "One bad number is stopped here,", 15, INK, 650)
     v.text(32, 497, "before nine analysts can repeat it.", 15, INK, 650)
-    v.text(780, 364, "Then to Layer 06", 14, MUTED)
+    v.text(780, 364, "Together they form Q1", 14, MUTED)
     v.save()
 
 
@@ -351,12 +350,12 @@ def organization():
             y = 214 + j * 76
             v.rect(x + 12, y, 276, 66)
             v.icon("people", x + 24, y + 20, COLOR[color], 26)
-            name = f"{a['id']}. {a['name']}"
+            name = f"{a['code']} {a['name']}"
             v.lines(x + 62, y + (29 if len(wrap(name, 27)) > 1 else 39), name, 27, 14, INK, 19, 650)
         v.arrow(f"M{m} 450V478")
         v.pulse(f"M{m} 450V477", COLOR[color], 2, .6 + i * .3)
         v.rect(x, 480, 300, 66, TINT["orange"], COLOR["orange"])
-        v.text(m, 506, f"MANAGER {d['id']}", 13, COLOR["orange"], 750, "middle")
+        v.text(m, 506, f"MANAGER {d['manager_code']}", 13, COLOR["orange"], 750, "middle")
         v.text(m, 529, d["manager"], 14, INK, 650, "middle")
         v.arrow(f"M{m} 546V588")
         v.pulse(f"M{m} 546V587", COLOR["orange"], 2, 1.2 + i * .3)
@@ -374,10 +373,10 @@ def gates():
         x, y = 34 + (i % 4) * 236, 108 + (i // 4) * 150
         lock = g["id"] == 6
         v.rect(x, y, 222, 126, TINT["orange"] if lock else WHITE, COLOR["orange"] if lock else LINE)
-        v.text(x + 16, y + 31, f"{g['id']}. {g['name']}", 16, COLOR["orange"] if lock else INK, 700)
+        v.text(x + 16, y + 31, f"{g['code']} {g['name']}", 13, COLOR["orange"] if lock else INK, 700)
         v.lines(x + 16, y + 56, g["question"], 27)
         if lock:
-            v.text(x + 16, y + 110, "Cannot pass yet: no model", 13, COLOR["orange"], 700)
+            v.text(x + 16, y + 110, "Depends on your policy", 13, COLOR["orange"], 700)
         if i % 4 < 3:
             v.arrow(f"M{x + 222} {y + 63}H{x + 235}")
     v.arrow("M853 234V246H145V256")
@@ -464,17 +463,19 @@ def roadmap():
 def dashboard():
     """Embed the config and real walkthrough output in one offline page."""
     runs = {}
-    for name, about in SCENARIOS.items():
+    cases = [(n, n, a, "strict") for n, a in SCENARIOS.items()]
+    cases.insert(1, ("qualitative", "default", "Clean data, but the owner allows a conditional call without a probability", "qualitative"))
+    for name, scenario, about, policy in cases:
         steps = []
-        for s, _, lines in run_session(name):
+        for s, _, lines in run_session(scenario, policy):
             steps.append(lines)
         runs[name] = {"about": about, "steps": steps, "decision": s.decision, "proposal": s.ceo["proposal"],
                       "views": [VIEW[r["view"]] for r in s.reports], "managers": [VIEW[m["view"]] for m in s.managers],
-                      "gates": [{"passed": g["passed"], "reason": g["reason"]} for g in s.gates]}
+                      "gates": [{"passed": g["passed"], "status": g["status"], "reason": g["reason"]} for g in s.gates]}
     template = (ROOT / "tools" / "dashboard_template.html").read_text(encoding="utf-8")
     for key, value in (("SYSTEM", S), ("RUNS", runs), ("ICONS", ICON),
                        ("FORMULAS", [{k: f[k] for k in ("name", "group", "plain", "means")} | {"example": example(f)} for f in FORMULAS]),
-                       ("INSTRUMENTS", load_config("instruments"))):
+                       ("INSTRUMENTS", load_config("instruments")), ("MODULES", load_config("modules")["modules"])):
         template = template.replace(f"/*{key}*/null", json.dumps(value, ensure_ascii=False).replace("</", "<\\/"))
     (ROOT / "docs" / "index.html").write_text(template, encoding="utf-8")
 
@@ -483,5 +484,9 @@ if __name__ == "__main__":
     for build in (glance, architecture, session, data, engines, organization, gates, learning, readiness, roadmap, dashboard):
         build()
     import build_extras
+    import build_report
     build_extras.build()
-    print("Built the diagrams, dashboard, visual guide and source files")
+    build_report.build()
+    import build_v1
+    build_v1.build()
+    print("Built the diagrams, dashboard, visual guide, sample report and source files")

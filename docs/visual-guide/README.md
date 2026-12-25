@@ -24,7 +24,7 @@ Eight analysts are bullish and one is neutral. Every manager agrees, so the CEO 
 
 ## Page 4: The eight gates
 
-Seven gates pass. Gate 6 fails because no calibrated probability model exists, so the answer is STAND ASIDE.
+Seven gates pass. G06 fails because the strict policy needs a validated probability model, so the answer is STAND ASIDE.
 
 ![Page 4: The eight gates](page-4.svg)
 

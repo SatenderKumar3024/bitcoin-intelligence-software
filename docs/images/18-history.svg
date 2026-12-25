@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">BIS version history</title><desc id="d">Ten design milestones from V0.1 to V1.0, followed by seven planned versions up to V2.0.</desc>
+<style>.flow{animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}.lit{opacity:0;animation:g 9s linear infinite}@keyframes g{0%,3%{opacity:1}13%,100%{opacity:0}}.beat{animation:b 2.4s ease-in-out infinite}@keyframes b{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.pulse,.flow,.lit{display:none}.beat{animation:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56607a"/></marker></defs>
+<rect x="1" y="1" width="998" height="598" rx="16" fill="#fbfbfd" stroke="#d5dae6"/>
+<text x="32" y="46" font-size="25" fill="#16203a" font-weight="750" text-anchor="start">From one prompt to a full system</text>
+<text x="32" y="74" font-size="15" fill="#56607a" font-weight="400" text-anchor="start">Design milestones reported by Satender Kumar, 25 December 2026.</text>
+<path d="M128 160H968V280H128" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M128 160H968V280H128" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="10s" begin="-10.00s" repeatCount="indefinite" path="M128 160H968V280H128"/></circle>
+<circle cx="128" cy="160" r="23" fill="#2f5be0" stroke="#ffffff" stroke-width="3"/>
+<text x="128" y="165" font-size="14" fill="#ffffff" font-weight="750" text-anchor="middle">V0.1</text>
+<text x="128" y="206" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">Five Expert Bitcoin</text>
+<text x="128" y="222" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">Mentor</text>
+<circle cx="312" cy="160" r="23" fill="#2f5be0" stroke="#ffffff" stroke-width="3"/>
+<text x="312" y="165" font-size="14" fill="#ffffff" font-weight="750" text-anchor="middle">V0.2</text>
+<text x="312" y="206" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">Nine analysts, three</text>
+<text x="312" y="222" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">managers</text>
+<circle cx="496" cy="160" r="23" fill="#2f5be0" stroke="#ffffff" stroke-width="3"/>
+<text x="496" y="165" font-size="14" fill="#ffffff" font-weight="750" text-anchor="middle">V0.3</text>
+<text x="496" y="206" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">Manual and</text>
+<text x="496" y="222" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">independent research</text>
+<circle cx="680" cy="160" r="23" fill="#2f5be0" stroke="#ffffff" stroke-width="3"/>
+<text x="680" y="165" font-size="14" fill="#ffffff" font-weight="750" text-anchor="middle">V0.4</text>
+<text x="680" y="206" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">TradingView</text>
+<text x="680" y="222" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">infrastructure</text>
+<circle cx="864" cy="160" r="23" fill="#2f5be0" stroke="#ffffff" stroke-width="3"/>
+<text x="864" y="165" font-size="14" fill="#ffffff" font-weight="750" text-anchor="middle">V0.5</text>
+<text x="864" y="206" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">Connector and API</text>
+<text x="864" y="222" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">testing</text>
+<circle cx="864" cy="280" r="23" fill="#2f5be0" stroke="#ffffff" stroke-width="3"/>
+<text x="864" y="285" font-size="14" fill="#ffffff" font-weight="750" text-anchor="middle">V0.6</text>
+<text x="864" y="326" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">Data engineering and</text>
+<text x="864" y="342" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">validation</text>
+<circle cx="680" cy="280" r="23" fill="#2f5be0" stroke="#ffffff" stroke-width="3"/>
+<text x="680" y="285" font-size="14" fill="#ffffff" font-weight="750" text-anchor="middle">V0.7</text>
+<text x="680" y="326" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">Quantitative</text>
+<text x="680" y="342" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">computing</text>
+<circle cx="496" cy="280" r="23" fill="#2f5be0" stroke="#ffffff" stroke-width="3"/>
+<text x="496" y="285" font-size="14" fill="#ffffff" font-weight="750" text-anchor="middle">V0.8</text>
+<text x="496" y="326" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">CEO decision</text>
+<text x="496" y="342" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">intelligence</text>
+<circle cx="312" cy="280" r="23" fill="#2f5be0" stroke="#ffffff" stroke-width="3"/>
+<text x="312" y="285" font-size="14" fill="#ffffff" font-weight="750" text-anchor="middle">V0.9</text>
+<text x="312" y="326" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">Visual reporting</text>
+<circle cx="128" cy="280" r="27" fill="#b4610f" stroke="#ffffff" stroke-width="3"/>
+<text x="128" y="285" font-size="14" fill="#ffffff" font-weight="750" text-anchor="middle">V1.0</text>
+<text x="128" y="326" font-size="13" fill="#16203a" font-weight="650" text-anchor="middle">Seven master modules</text>
+<text x="32" y="376" font-size="17" fill="#16203a" font-weight="750" text-anchor="start">Planned next</text>
+<path d="M40 432H960" fill="none" stroke="#56607a" stroke-width="1.8" marker-end="url(#a)"/>
+<path class="flow" d="M40 432H960" fill="none" stroke="#f0a030" stroke-width="2.6" stroke-dasharray="5 11" stroke-linecap="round"/>
+<circle class="pulse" r="5" fill="#f0a030"><animateMotion dur="8s" begin="-8.00s" repeatCount="indefinite" path="M40 432H960"/></circle>
+<rect x="55" y="414" width="70" height="36" rx="18" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="90" y="437" font-size="14" fill="#23796f" font-weight="750" text-anchor="middle">V1.0.1</text>
+<text x="90" y="474" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">Fix issues found</text>
+<text x="90" y="491" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">in integration</text>
+<text x="90" y="508" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">testing</text>
+<rect x="191" y="414" width="70" height="36" rx="18" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="226" y="437" font-size="14" fill="#23796f" font-weight="750" text-anchor="middle">V1.1</text>
+<text x="226" y="474" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">Persistent</text>
+<text x="226" y="491" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">database and</text>
+<text x="226" y="508" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">evidence</text>
+<text x="226" y="525" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">management</text>
+<rect x="327" y="414" width="70" height="36" rx="18" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="362" y="437" font-size="14" fill="#23796f" font-weight="750" text-anchor="middle">V1.2</text>
+<text x="362" y="474" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">Historical</text>
+<text x="362" y="491" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">forecasting and</text>
+<text x="362" y="508" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">model validation</text>
+<rect x="463" y="414" width="70" height="36" rx="18" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="498" y="437" font-size="14" fill="#23796f" font-weight="750" text-anchor="middle">V1.3</text>
+<text x="498" y="474" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">Programmatic</text>
+<text x="498" y="491" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">multi-agent</text>
+<text x="498" y="508" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">orchestration</text>
+<rect x="599" y="414" width="70" height="36" rx="18" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="634" y="437" font-size="14" fill="#23796f" font-weight="750" text-anchor="middle">V1.4</text>
+<text x="634" y="474" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">Automated PDF</text>
+<text x="634" y="491" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">pipeline</text>
+<rect x="735" y="414" width="70" height="36" rx="18" fill="#e6f4f2" stroke="#23796f" stroke-width="1.5"/>
+<text x="770" y="437" font-size="14" fill="#23796f" font-weight="750" text-anchor="middle">V1.5</text>
+<text x="770" y="474" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">Research</text>
+<text x="770" y="491" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">dashboard and</text>
+<text x="770" y="508" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">monitoring</text>
+<rect x="871" y="414" width="70" height="36" rx="18" fill="#f2ecff" stroke="#6d38d6" stroke-width="1.5"/>
+<text x="906" y="437" font-size="14" fill="#6d38d6" font-weight="750" text-anchor="middle">V2.0</text>
+<text x="906" y="474" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">Standalone</text>
+<text x="906" y="491" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">research</text>
+<text x="906" y="508" font-size="13" fill="#16203a" font-weight="500" text-anchor="middle">software</text>
+<text x="500" y="576" font-size="13" fill="#56607a" font-weight="400" text-anchor="middle">These labels describe design milestones. They are not Git commits, and no dates are set for later versions.</text>
+</svg>

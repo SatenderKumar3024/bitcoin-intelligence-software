@@ -51,7 +51,7 @@
       "status": "designed",
       "summary": "Extraction, normalization, quality firewall",
       "input": "Manual and external research",
-      "process": "Move data from Bronze (raw) to Silver (validated) to Gold (analytical) and apply nine quality checks.",
+      "process": "Move data from Bronze (raw) to Silver (validated) to Gold (analytical) and apply 15 validation gates.",
       "output": "One unified, validated snapshot. Missing data stays missing.",
       "color": "teal",
       "icon": "shield"
@@ -63,7 +63,7 @@
       "summary": "Python, DuckDB, statistics, mathematical models",
       "input": "The Gold dataset",
       "process": "Eight engines compute every number once, before any analyst starts.",
-      "output": "Compact feature packages, about 2,000 tokens per analyst (illustrative)",
+      "output": "Q1, the validated quantitative snapshot",
       "color": "teal",
       "icon": "calc"
     },
@@ -85,7 +85,7 @@
       "summary": "Second-level evidence and mathematical review",
       "input": "Only the three reports from the manager's own department",
       "process": "Verify evidence and maths, investigate contradictions, and remove double-counted evidence. Opinions are not averaged.",
-      "output": "Three department conclusions",
+      "output": "Three sealed reviews, combined with the nine reports into I1",
       "color": "orange",
       "icon": "badge"
     },
@@ -96,7 +96,7 @@
       "summary": "Evidence fusion, probability, contradiction analysis",
       "input": "All nine reports and all three management reports",
       "process": "Weight evidence quality, adjust for correlated signals, condition on regime, compare scenarios.",
-      "output": "A proposed decision with entry, invalidation and targets",
+      "output": "A proposed decision, with levels and scenarios",
       "color": "indigo",
       "icon": "brain"
     },
@@ -107,7 +107,7 @@
       "summary": "Eight mandatory decision gates",
       "input": "The proposed decision and its supporting evidence",
       "process": "Run eight gates. A critical failure means stand aside or investigate.",
-      "output": "BUY, SELL or STAND ASIDE",
+      "output": "D1, the sealed decision: BUY, SELL or STAND ASIDE",
       "color": "slate",
       "icon": "gate"
     },
@@ -115,10 +115,10 @@
       "id": 10,
       "name": "Report & Learning System",
       "status": "designed",
-      "summary": "Five-page report, archive, evaluate, calibrate, improve",
+      "summary": "Six-page report, archive, evaluate, calibrate, improve",
       "input": "The validated decision",
       "process": "Produce the report, archive the session, then score the forecast after it expires.",
-      "output": "A five-page PDF and a historical performance record",
+      "output": "A six-page PDF built from the frozen snapshot Q2, and a performance record",
       "color": "blue",
       "icon": "doc"
     }
@@ -128,73 +128,85 @@
       "id": 1,
       "command": "INITIALIZE BIS",
       "layer": 1,
-      "purpose": "Start a new research session"
+      "purpose": "Start a new research session",
+      "stage": 1
     },
     {
       "id": 2,
       "command": "INGEST PART N",
       "layer": 2,
-      "purpose": "Submit your research inputs"
+      "purpose": "Submit your research inputs",
+      "stage": 1
     },
     {
       "id": 3,
       "command": "LOCK MANUAL INPUTS",
       "layer": 2,
-      "purpose": "Finish manual data collection"
+      "purpose": "Finish manual data collection",
+      "stage": 1
     },
     {
       "id": 4,
       "command": "ACTIVATE EXTERNAL RESEARCH",
       "layer": 3,
-      "purpose": "Authorize independent data retrieval"
+      "purpose": "Authorize independent data retrieval",
+      "stage": 2
     },
     {
       "id": 5,
       "command": "VALIDATE AND CONSOLIDATE",
       "layer": 4,
-      "purpose": "Activate the data-quality firewall"
+      "purpose": "Activate the data-quality firewall",
+      "stage": 2
     },
     {
       "id": 6,
       "command": "RUN QUANTITATIVE ENGINE",
       "layer": 5,
-      "purpose": "Perform mathematical analysis"
+      "purpose": "Perform mathematical analysis",
+      "stage": 2
     },
     {
       "id": 7,
       "command": "ACTIVATE NINE SPECIALISTS",
       "layer": 6,
-      "purpose": "Run independent analyst research"
+      "purpose": "Run independent analyst research",
+      "stage": 3
     },
     {
       "id": 8,
       "command": "ACTIVATE THREE MANAGERS",
       "layer": 7,
-      "purpose": "Perform departmental review"
+      "purpose": "Perform departmental review",
+      "stage": 3
     },
     {
       "id": 9,
       "command": "ACTIVATE CEO INTELLIGENCE",
       "layer": 8,
-      "purpose": "Synthesize the complete intelligence"
+      "purpose": "Synthesize the complete intelligence",
+      "stage": 3
     },
     {
       "id": 10,
       "command": "VALIDATE FINAL DECISION",
       "layer": 9,
-      "purpose": "Execute final validation gates"
+      "purpose": "Execute final validation gates",
+      "stage": 3
     },
     {
       "id": 11,
-      "command": "GENERATE FIVE-PAGE PDF",
+      "command": "GENERATE SIX-PAGE PDF",
       "layer": 10,
-      "purpose": "Produce the final research report"
+      "purpose": "Produce the final research report",
+      "stage": 3
     },
     {
       "id": 12,
       "command": "ARCHIVE SESSION",
       "layer": 10,
-      "purpose": "Preserve research and forecast records"
+      "purpose": "Preserve research and forecast records",
+      "stage": 3
     }
   ],
   "departments": [
@@ -210,16 +222,20 @@
           "question": "Is the wider economy helping or hurting Bitcoin?",
           "sources": "FRED; TradingView Macro 20",
           "delivers": "Direction of liquidity, rates and the dollar",
-          "walkthrough_rule": "If the dollar index fell more than 0.25% in five days: bullish"
+          "walkthrough_rule": "If the dollar index fell more than 0.25% in five days: bullish",
+          "code": "A01",
+          "mandate": "Global Macroeconomics & Cross-Asset Intelligence"
         },
         {
           "id": 2,
           "name": "Institutional Capital Flow Analyst",
           "scope": "Bitcoin ETFs, stablecoin supply, institutional demand, capital rotation",
           "question": "Is large money entering or leaving?",
-          "sources": "DefiLlama; ETF flows have no source yet",
+          "sources": "DefiLlama; ETF issuers and fund-flow publications, found through Exa",
           "delivers": "Stablecoin growth and institutional demand",
-          "walkthrough_rule": "If stablecoin supply grew more than 0.25% in seven days: bullish"
+          "walkthrough_rule": "If stablecoin supply grew more than 0.25% in seven days: bullish",
+          "code": "A02",
+          "mandate": "Institutional Capital Flows & Liquidity Intelligence"
         },
         {
           "id": 3,
@@ -228,9 +244,12 @@
           "question": "Is there news that changes the picture?",
           "sources": "Bigdata.com; Exa",
           "delivers": "Dated events, their source and their risk",
-          "walkthrough_rule": "If the event score is above 0.3: bullish"
+          "walkthrough_rule": "If the event score is above 0.3: bullish",
+          "code": "A03",
+          "mandate": "News, Events, Geopolitics & Sentiment Intelligence"
         }
-      ]
+      ],
+      "manager_code": "MA"
     },
     {
       "id": "B",
@@ -244,7 +263,9 @@
           "question": "Are coins moving to or from exchanges?",
           "sources": "Coin Metrics",
           "delivers": "Exchange flows, activity and supply",
-          "walkthrough_rule": "If more than 1,000 BTC left exchanges: bullish"
+          "walkthrough_rule": "If more than 1,000 BTC left exchanges: bullish",
+          "code": "B04",
+          "mandate": "Blockchain, On-Chain & Supply-Demand Intelligence"
         },
         {
           "id": 5,
@@ -253,7 +274,9 @@
           "question": "How are futures and options traders positioned?",
           "sources": "Deribit; OKX and Gate",
           "delivers": "Open interest, funding, basis and skew",
-          "walkthrough_rule": "If basis is above 0.02% while open interest grows: bullish"
+          "walkthrough_rule": "If basis is above 0.02% while open interest grows: bullish",
+          "code": "B05",
+          "mandate": "Futures, Options & Derivatives Intelligence"
         },
         {
           "id": 6,
@@ -262,9 +285,12 @@
           "question": "Which side is stronger in the order book?",
           "sources": "OKX and Gate; your Bookmap images",
           "delivers": "Imbalance, absorption and taker flow",
-          "walkthrough_rule": "If order-book imbalance is above 0.2: bullish"
+          "walkthrough_rule": "If order-book imbalance is above 0.2: bullish",
+          "code": "B06",
+          "mandate": "Order Flow, Liquidity & Market Microstructure Intelligence"
         }
-      ]
+      ],
+      "manager_code": "MB"
     },
     {
       "id": "C",
@@ -278,7 +304,9 @@
           "question": "Is this move unusual, and in which regime?",
           "sources": "The quantitative engine",
           "delivers": "Volatility, regime and model quality",
-          "walkthrough_rule": "If the 12-hour return Z-score is above 0.5: bullish"
+          "walkthrough_rule": "If the 12-hour return Z-score is above 0.5: bullish",
+          "code": "C07",
+          "mandate": "Quantitative Finance, Statistics & Probability Intelligence"
         },
         {
           "id": 8,
@@ -287,7 +315,9 @@
           "question": "What is the price structure on each timeframe?",
           "sources": "TradingView",
           "delivers": "Structure from monthly to 15M, and invalidation",
-          "walkthrough_rule": "If price is more than 0.2% above its 48-hour average: bullish"
+          "walkthrough_rule": "If price is more than 0.2% above its 48-hour average: bullish",
+          "code": "C08",
+          "mandate": "Multi-Timeframe Technical & Price-Action Intelligence"
         },
         {
           "id": 9,
@@ -296,9 +326,12 @@
           "question": "Where did the most trading happen?",
           "sources": "TradingView",
           "delivers": "POC, value area, VWAP and liquidity zones",
-          "walkthrough_rule": "If price is more than 0.1% above VWAP: bullish"
+          "walkthrough_rule": "If price is more than 0.1% above VWAP: bullish",
+          "code": "C09",
+          "mandate": "Volume Profile, Auction-Market & Market-Structure Intelligence"
         }
-      ]
+      ],
+      "manager_code": "MC"
     }
   ],
   "engines": [
@@ -362,55 +395,60 @@
   "gates": [
     {
       "id": 1,
-      "name": "Data Integrity",
-      "question": "Are the instruments, metrics and units correct?"
+      "code": "G01",
+      "name": "Evidence Integrity",
+      "short": "Evidence",
+      "question": "Are sources, instruments and units correct and traceable?"
     },
     {
       "id": 2,
-      "name": "Freshness",
-      "question": "Is the data current, or correctly labelled as a last observation?"
+      "code": "G02",
+      "name": "Temporal Integrity",
+      "short": "Time",
+      "question": "Is the data fresh, and known before the cutoff?"
     },
     {
       "id": 3,
-      "name": "Mathematical",
-      "question": "Are the calculations and model inputs verified?"
+      "code": "G03",
+      "name": "Mathematical Integrity",
+      "short": "Mathematics",
+      "question": "Are the calculations verified?"
     },
     {
       "id": 4,
-      "name": "Independence",
-      "question": "Is the analyst evidence free of duplication and contamination?"
+      "code": "G04",
+      "name": "Institutional Independence",
+      "short": "Independence",
+      "question": "Did analysts work apart, with no double counting?"
     },
     {
       "id": 5,
-      "name": "Contradiction",
-      "question": "Are material conflicts resolved or disclosed?"
+      "code": "G05",
+      "name": "Contradictions & Regime",
+      "short": "Contradiction",
+      "question": "Are conflicts settled and does the regime fit?"
     },
     {
       "id": 6,
-      "name": "Probability",
-      "question": "Is the forecast method validated and calibrated?"
+      "code": "G06",
+      "name": "Predictive Probability",
+      "short": "Probability",
+      "question": "Is there a validated, calibrated model?"
     },
     {
       "id": 7,
-      "name": "Technical",
-      "question": "Are entry, invalidation and target defined?"
+      "code": "G07",
+      "name": "Technical Readiness",
+      "short": "Technical",
+      "question": "Are entry, invalidation and targets in order?"
     },
     {
       "id": 8,
-      "name": "Report Consistency",
-      "question": "Do the conclusions match the evidence?"
+      "code": "G08",
+      "name": "Executive Consistency",
+      "short": "Consistency",
+      "question": "Does the decision match the evidence?"
     }
-  ],
-  "quality_checks": [
-    "Instrument identity",
-    "Metric identity",
-    "Units",
-    "Freshness",
-    "Completeness",
-    "Source provenance",
-    "Independence",
-    "Reconciliation",
-    "Point-in-time integrity"
   ],
   "integrations": [
     {
@@ -467,28 +505,33 @@
   "report_pages": [
     {
       "id": 1,
-      "name": "CEO Executive Intelligence",
-      "content": "Market overview, reference price, session identity, data coverage, regime"
+      "name": "Bitcoin Institutional Research & Trading Intelligence",
+      "content": "Title page, reference price, times and research coverage"
     },
     {
       "id": 2,
-      "name": "Global Macro & Capital",
-      "content": "Analysts 1-3 and Manager A"
+      "name": "Analyst Review & Departmental Intelligence",
+      "content": "Nine analyst cards, direction matrix and three managers"
     },
     {
       "id": 3,
-      "name": "Crypto & Derivatives",
-      "content": "Analysts 4-6 and Manager B"
+      "name": "Market Bias & Priority Price Levels",
+      "content": "Eleven timeframes, ten domains, indicators and starred levels"
     },
     {
       "id": 4,
-      "name": "Quantitative & Technical",
-      "content": "Analysts 7-9 and Manager C"
+      "name": "Liquidity Map & Swing Structure",
+      "content": "Bullish and bearish maps, swing chart and level register"
     },
     {
       "id": 5,
-      "name": "CEO Final Decision",
-      "content": "Decision, entry, invalidation, targets, scenarios, evidence"
+      "name": "CEO Trading Decision & Trade Cards",
+      "content": "Decision, BUY and SELL cards, reward-to-risk table"
+    },
+    {
+      "id": 6,
+      "name": "Executive Candlestick Chart & Final Trading Terminal",
+      "content": "Candles with levels, eight gates and the final decision"
     }
   ],
   "completed_work": [
@@ -539,8 +582,8 @@
     {
       "id": 3,
       "phase": "Foundation",
-      "name": "Create the BIS master instructions",
-      "status": "pending"
+      "name": "Assemble the seven master modules",
+      "status": "partial"
     },
     {
       "id": 4,
@@ -627,7 +670,7 @@
       "source_wording": "Designed"
     },
     {
-      "name": "Automated five-page reporting",
+      "name": "Automated six-page reporting",
       "status": "designed",
       "source_wording": "Designed"
     },
@@ -659,5 +702,262 @@
     "CEO Decision Intelligence",
     "Final Research Reports",
     "Historical Performance"
+  ],
+  "version": "V1.0",
+  "secondary_timezone": "Asia/Kolkata",
+  "analyst_codes": [
+    "A01",
+    "A02",
+    "A03",
+    "B04",
+    "B05",
+    "B06",
+    "C07",
+    "C08",
+    "C09"
+  ],
+  "firewall": [
+    {
+      "code": "V01",
+      "name": "Source traceability",
+      "rejects": "A number nobody can trace",
+      "in_code": true
+    },
+    {
+      "code": "V02",
+      "name": "Instrument identity",
+      "rejects": "The wrong ticker, or a price labelled as open interest",
+      "in_code": true
+    },
+    {
+      "code": "V03",
+      "name": "Schema integrity",
+      "rejects": "Missing or malformed fields",
+      "in_code": true
+    },
+    {
+      "code": "V04",
+      "name": "Numerical validity",
+      "rejects": "Impossible or implausible values",
+      "in_code": true
+    },
+    {
+      "code": "V05",
+      "name": "Unit compatibility",
+      "rejects": "USD mixed with USDT, BTC or contracts",
+      "in_code": true
+    },
+    {
+      "code": "V06",
+      "name": "Time order",
+      "rejects": "Published before it was observed",
+      "in_code": true
+    },
+    {
+      "code": "V07",
+      "name": "Research cutoff",
+      "rejects": "Information from the future",
+      "in_code": true
+    },
+    {
+      "code": "V08",
+      "name": "Freshness",
+      "rejects": "Old data treated as current",
+      "in_code": true
+    },
+    {
+      "code": "V09",
+      "name": "Historical coverage",
+      "rejects": "Too little history for the calculation",
+      "in_code": false
+    },
+    {
+      "code": "V10",
+      "name": "Missing data",
+      "rejects": "Gaps hidden or turned into zero",
+      "in_code": true
+    },
+    {
+      "code": "V11",
+      "name": "Duplicates",
+      "rejects": "One source counted twice",
+      "in_code": true
+    },
+    {
+      "code": "V12",
+      "name": "Cross-source agreement",
+      "rejects": "Conflicts ignored or averaged away",
+      "in_code": true
+    },
+    {
+      "code": "V13",
+      "name": "Candle integrity",
+      "rejects": "Unfinished candles used as finished",
+      "in_code": true
+    },
+    {
+      "code": "V14",
+      "name": "Quarantine list",
+      "rejects": "Sources with known faults",
+      "in_code": true
+    },
+    {
+      "code": "V15",
+      "name": "Reproducible steps",
+      "rejects": "Changes nobody can repeat",
+      "in_code": false
+    }
+  ],
+  "stages": [
+    {
+      "id": 1,
+      "name": "Initialization & Manual Research",
+      "modules": [
+        1
+      ],
+      "unlock": "Satender Kumar starts BIS-01"
+    },
+    {
+      "id": 2,
+      "name": "Independent Research & Computing",
+      "modules": [
+        2,
+        3
+      ],
+      "unlock": "Satender Kumar authorizes Stage 02"
+    },
+    {
+      "id": 3,
+      "name": "Institutional Intelligence & Decision",
+      "modules": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "unlock": "Satender Kumar authorizes Stage 03"
+    }
+  ],
+  "records": [
+    {
+      "code": "A",
+      "name": "Repository A",
+      "made_by": "BIS-01",
+      "contains": "Your own research, exactly as submitted, with its source and time"
+    },
+    {
+      "code": "B",
+      "name": "Repository B",
+      "made_by": "BIS-02",
+      "contains": "Independently gathered evidence, kept separate from yours"
+    },
+    {
+      "code": "Q1",
+      "name": "Validated Quantitative Intelligence",
+      "made_by": "BIS-03",
+      "contains": "Checked data, calculated features and model status"
+    },
+    {
+      "code": "I1",
+      "name": "Consolidated Institutional Intelligence",
+      "made_by": "BIS-04",
+      "contains": "Nine sealed analyst reports and three manager reviews"
+    },
+    {
+      "code": "D1",
+      "name": "Executive Decision Intelligence",
+      "made_by": "BIS-05",
+      "contains": "The sealed decision, its reasons and eight gate results"
+    },
+    {
+      "code": "Q2",
+      "name": "Frozen Publication Snapshot",
+      "made_by": "BIS-07",
+      "contains": "One fixed version of everything, so every report page agrees"
+    }
+  ],
+  "domains": [
+    "News, events & sentiment",
+    "Global macro & cross-asset",
+    "Institutional capital & stablecoins",
+    "On-chain & exchange flows",
+    "Futures, options & derivatives",
+    "Higher-timeframe structure",
+    "Intraday price & momentum",
+    "Liquidity & swing structure",
+    "Order flow, volume profile & VWAP",
+    "Quant, volatility & regime"
+  ],
+  "versions": [
+    [
+      "V0.1",
+      "Five Expert Bitcoin Mentor"
+    ],
+    [
+      "V0.2",
+      "Nine analysts, three managers"
+    ],
+    [
+      "V0.3",
+      "Manual and independent research"
+    ],
+    [
+      "V0.4",
+      "TradingView infrastructure"
+    ],
+    [
+      "V0.5",
+      "Connector and API testing"
+    ],
+    [
+      "V0.6",
+      "Data engineering and validation"
+    ],
+    [
+      "V0.7",
+      "Quantitative computing"
+    ],
+    [
+      "V0.8",
+      "CEO decision intelligence"
+    ],
+    [
+      "V0.9",
+      "Visual reporting"
+    ],
+    [
+      "V1.0",
+      "Seven master modules"
+    ]
+  ],
+  "next_versions": [
+    [
+      "V1.0.1",
+      "Fix issues found in integration testing"
+    ],
+    [
+      "V1.1",
+      "Persistent database and evidence management"
+    ],
+    [
+      "V1.2",
+      "Historical forecasting and model validation"
+    ],
+    [
+      "V1.3",
+      "Programmatic multi-agent orchestration"
+    ],
+    [
+      "V1.4",
+      "Automated PDF pipeline"
+    ],
+    [
+      "V1.5",
+      "Research dashboard and monitoring"
+    ],
+    [
+      "V2.0",
+      "Standalone research software"
+    ]
   ]
 }

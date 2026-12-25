@@ -1,4 +1,4 @@
-[← Source index](README.md) · **Source 1 of 10** · [2. Instruments →](02-instruments.md)
+[← Source index](README.md) · **Source 1 of 13** · [2. Instruments →](02-instruments.md)
 
 # 1. System layers
 
@@ -33,7 +33,7 @@
 **Status:** Designed · **Command:** `VALIDATE AND CONSOLIDATE`
 
 - **Takes in:** Manual and external research
-- **Does:** Move data from Bronze (raw) to Silver (validated) to Gold (analytical) and apply nine quality checks.
+- **Does:** Move data from Bronze (raw) to Silver (validated) to Gold (analytical) and apply 15 validation gates.
 - **Passes on:** One unified, validated snapshot. Missing data stays missing.
 
 ## Layer 05: Quantitative Computing Engine
@@ -42,7 +42,7 @@
 
 - **Takes in:** The Gold dataset
 - **Does:** Eight engines compute every number once, before any analyst starts.
-- **Passes on:** Compact feature packages, about 2,000 tokens per analyst (illustrative)
+- **Passes on:** Q1, the validated quantitative snapshot
 
 ## Layer 06: Nine Specialist Analysts
 
@@ -58,7 +58,7 @@
 
 - **Takes in:** Only the three reports from the manager's own department
 - **Does:** Verify evidence and maths, investigate contradictions, and remove double-counted evidence. Opinions are not averaged.
-- **Passes on:** Three department conclusions
+- **Passes on:** Three sealed reviews, combined with the nine reports into I1
 
 ## Layer 08: CEO Decision Intelligence
 
@@ -66,7 +66,7 @@
 
 - **Takes in:** All nine reports and all three management reports
 - **Does:** Weight evidence quality, adjust for correlated signals, condition on regime, compare scenarios.
-- **Passes on:** A proposed decision with entry, invalidation and targets
+- **Passes on:** A proposed decision, with levels and scenarios
 
 ## Layer 09: Final Decision Validation
 
@@ -74,16 +74,16 @@
 
 - **Takes in:** The proposed decision and its supporting evidence
 - **Does:** Run eight gates. A critical failure means stand aside or investigate.
-- **Passes on:** BUY, SELL or STAND ASIDE
+- **Passes on:** D1, the sealed decision: BUY, SELL or STAND ASIDE
 
 ## Layer 10: Report & Learning System
 
-**Status:** Designed · **Command:** `GENERATE FIVE-PAGE PDF`, `ARCHIVE SESSION`
+**Status:** Designed · **Command:** `GENERATE SIX-PAGE PDF`, `ARCHIVE SESSION`
 
 - **Takes in:** The validated decision
 - **Does:** Produce the report, archive the session, then score the forecast after it expires.
-- **Passes on:** A five-page PDF and a historical performance record
+- **Passes on:** A six-page PDF built from the frozen snapshot Q2, and a performance record
 
 ---
 
-[← Source index](README.md) · **Source 1 of 10** · [2. Instruments →](02-instruments.md)
+[← Source index](README.md) · **Source 1 of 13** · [2. Instruments →](02-instruments.md)

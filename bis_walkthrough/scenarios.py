@@ -41,7 +41,7 @@ def observations(name="default"):
     if name not in SCENARIOS:
         raise ValueError(f"unknown scenario: {name}")
 
-    def obs(metric, instrument, value, unit, source, minutes=2, origin=None, **extra):
+    def obs(metric, instrument, value, unit, source, minutes=0.33, origin=None, **extra):
         when = CUTOFF - timedelta(minutes=minutes)
         return Observation(metric, instrument, value, unit, source, origin or source, when, when, **extra)
 
@@ -51,7 +51,7 @@ def observations(name="default"):
     ]
     external = [
         obs("spot_price", "BTC/USD", 100_000, "USD", "feed-a", origin="venue-1"),  # same origin as the chart
-        obs("spot_price", "BTC/USD", 100_040, "USD", "feed-b", origin="venue-2", minutes=3),
+        obs("spot_price", "BTC/USD", 100_040, "USD", "feed-b", origin="venue-2", minutes=0.75),
         obs("perp_price", "BTC-PERP", 100_050, "USD", "feed-c"),
         obs("open_interest", "BTC-PERP", 31_200, "BTC", "feed-c", 10),
         obs("open_interest_24h_ago", "BTC-PERP", 30_000, "BTC", "feed-c", 1450),
